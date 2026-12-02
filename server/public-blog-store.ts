@@ -1,16 +1,18 @@
+import { cmsArticleVersions } from './public-cms-sitemap';
 import { createHash } from 'node:crypto';
 import { readFileSync, existsSync, mkdirSync, writeFileSync, renameSync } from 'node:fs';
 import { join } from 'node:path';
 
 export const CMS_ORIGIN = 'https://api.upforex.com';
 export const STALE_REVIEW_AFTER_MS = 7 * 24 * 60 * 60 * 1000;
-const REFRESH_MS = 5 * 60 * 1000, RETRY_MS = 60 * 1000, MAX_BYTES = 8 * 1024 * 1024;
+const REFRESH_MS = 60 * 1000, RETRY_MS = 60 * 1000, MAX_BYTES = 8 * 1024 * 1024;
+const REFRESH_TIMEOUT_MS = 12000, PERSIST_MS = 5 * 60 * 1000, MISS_RECHECK_MS = 5000;
 export interface PublicArticle {
   _id: string; permaLink: string; title: string; metaTitle: string; description: string;
   content: string; createdAt: string; tags: string[]; categories: { _id: string; categoryName: string }[];
   [key: string]: unknown;
 }
-export interface BlogSnapshot { schema: 1; fetchedAt: string; source: string; articles: PublicArticle[]; sha256: string }
+export interface BlogSnapshot { schema: 1; fetchedAt: string; source: string; articles: PublicArticle[]; sha256: string; refreshSource?: 'sitemap-and-details' | 'legacy-list' }
 export class PublicCmsError extends Error { constructor(public status: number, message: string) { super(message); } }
 export function snapshotHash(articles: PublicArticle[]): string {
   return createHash('sha256').update(JSON.stringify(articles)).digest('hex');
@@ -52,6 +54,8 @@ export class PublicBlogStore {
   private lastError?: string;
   private lastAttemptAt?: string;
   private persisted = false;
+  private lastAttemptMs = -Infinity;
+  private lastPersistAt = 0;
   constructor(private options: { seed: string; cacheFile?: string; fetcher?: typeof fetch; now?: () => number }) {
     const snapshots: BlogSnapshot[] = [];
     for (const file of [options.seed, options.cacheFile]) if (file && existsSync(file)) {
@@ -66,54 +70,102 @@ export class PublicBlogStore {
     const age = this.snapshot ? Math.max(0, this.now() - Date.parse(this.snapshot.fetchedAt)) : undefined;
     return { mode: 'frontend-public-cms-cache', source: CMS_ORIGIN, fetchedAt: this.snapshot?.fetchedAt,
       reviewAfter: this.snapshot ? new Date(Date.parse(this.snapshot.fetchedAt) + STALE_REVIEW_AFTER_MS).toISOString() : undefined,
-      sourceSha256: this.snapshot?.sha256, articles: this.snapshot?.articles.length ?? 0,
+      sourceSha256: this.snapshot?.sha256, refreshSource: this.snapshot?.refreshSource, articles: this.snapshot?.articles.length ?? 0,
       usable: age !== undefined, needsCmsAttention: age === undefined || age >= STALE_REVIEW_AFTER_MS, stale: age === undefined || age >= REFRESH_MS,
       refreshing: !!this.pending, lastAttemptAt: this.lastAttemptAt, lastError: this.lastError, persisted: this.persisted };
   }
   /** Called by Express, outside Angular's request Zone. Never block cached SSR on refresh. */
-  refreshInBackground(): void {
-    if (this.pending || this.now() < this.nextRefresh) return;
+  refreshInBackground(recheckMissingArticle = false): void {
+    if (this.pending) return;
+    if (this.now() < this.nextRefresh && (!recheckMissingArticle || !!this.lastError || this.now() - this.lastAttemptMs < MISS_RECHECK_MS)) return;
+    this.lastAttemptMs = this.now();
     this.pending = this.refresh().catch(e => { this.lastError = (e as Error).message; this.nextRefresh = this.now() + RETRY_MS; })
       .finally(() => { this.pending = undefined; });
   }
   async waitForRefresh(): Promise<void> { await this.pending; }
+  private async readUpstream(url: string, signal: AbortSignal, budget: {bytes: number}, limit = MAX_BYTES): Promise<string> {
+    const response = await (this.options.fetcher ?? globalThis.fetch)(url,
+      { signal, headers: { accept: url.endsWith('/sitemap.xml') ? 'application/xml' : 'application/json' }, redirect: 'error' });
+    if (!response.ok) throw new Error('Public CMS HTTP ' + response.status);
+    const reader = response.body?.getReader(); if (!reader) throw new Error('Empty public CMS response');
+    const chunks: Uint8Array[] = []; let length = 0;
+    try {
+      while (true) {
+        const part = await reader.read(); if (part.done) break;
+        length += part.value.byteLength; budget.bytes += part.value.byteLength;
+        if (length > limit || budget.bytes > MAX_BYTES * 11) throw new Error('Public CMS response exceeds size limit');
+        chunks.push(part.value);
+      }
+    } catch (error) { await reader.cancel().catch(() => {}); throw error; }
+    return Buffer.concat(chunks).toString('utf8');
+  }
+  private async sitemapArticles(signal: AbortSignal, budget: {bytes: number}): Promise<PublicArticle[]> {
+    const inventory = cmsArticleVersions(await this.readUpstream(CMS_ORIGIN + '/sitemap.xml', signal, budget, 1024 * 1024));
+    const previous = new Map(this.snapshot?.articles.map(article => [article.permaLink, article]));
+    const articles: PublicArticle[] = new Array(inventory.length); let cursor = 0;
+    // Revalidate unchanged bodies by the locked backend's MongoDB updatedAt.
+    // Only new or edited records need their existing public detail endpoint.
+    const workers = await Promise.allSettled(Array.from({length: Math.min(3, inventory.length)}, async () => {
+      while (cursor < inventory.length) {
+        const index = cursor++, version = inventory[index], cached = previous.get(version.slug);
+        if (cached && typeof cached['updatedAt'] === 'string' && Date.parse(cached['updatedAt']) === Date.parse(version.modifiedAt)) {
+          articles[index] = cached; continue;
+        }
+        const response = JSON.parse(await this.readUpstream(CMS_ORIGIN + '/api/v1/blogs/web/' + encodeURIComponent(version.slug), signal, budget));
+        if (response.status !== true || !response.data || Array.isArray(response.data)) throw new Error('Public CMS article unavailable');
+        const article = validateArticles([response.data])[0];
+        if (article.permaLink !== version.slug || typeof article['updatedAt'] !== 'string' || Date.parse(article['updatedAt']) < Date.parse(version.modifiedAt) || !Number.isFinite(Date.parse(article['updatedAt']))) throw new Error('Public CMS article version mismatch');
+        articles[index] = article;
+      }
+    }));
+    const failed = workers.find((worker): worker is PromiseRejectedResult => worker.status === 'rejected');
+    if (failed) throw failed.reason;
+    return validateArticles(articles);
+  }
+  private async legacyArticles(signal: AbortSignal, budget: {bytes: number}): Promise<PublicArticle[]> {
+    const articles: PublicArticle[] = [];
+    for (let page = 1; page <= 11; page++) {
+      const result = JSON.parse(await this.readUpstream(CMS_ORIGIN + `/api/v1/blogs/web?pageNum=${page}&pageLimit=100&search=`, signal, budget));
+      if (result.status !== true || !Array.isArray(result.data)) throw new Error('Public CMS returned unsuccessful data');
+      if (result.data.length > 100) throw new Error('Public CMS ignored pagination');
+      articles.push(...result.data);
+      if (result.data.length < 100) break;
+      if (page === 11) throw new Error('Public CMS inventory exceeds limit');
+    }
+    return validateArticles(articles);
+  }
   private async refresh(): Promise<void> {
     this.lastAttemptAt = new Date(this.now()).toISOString();
-    const controller = new AbortController(), timer = setTimeout(() => controller.abort(), 8000);
-    timer.unref?.();
+    const controller = new AbortController(), timer = setTimeout(() => controller.abort(), REFRESH_TIMEOUT_MS);
+    timer.unref?.(); const budget = {bytes: 0};
     try {
-      const articles: PublicArticle[] = [];
-      // Existing backend ignores view=cards and reports document count as totalPage.
-      // Fetch full public records in bounded batches; finish on a short batch.
-      for (let page = 1; page <= 11; page++) {
-        const response = await (this.options.fetcher ?? globalThis.fetch)(CMS_ORIGIN + `/api/v1/blogs/web?pageNum=${page}&pageLimit=100&search=`,
-          { signal: controller.signal, headers: { accept: 'application/json' }, redirect: 'error' });
-        if (!response.ok) throw Error('Public CMS HTTP ' + response.status);
-        const reader = response.body?.getReader(); if (!reader) throw Error('Empty public CMS response');
-        const chunks: Uint8Array[] = []; let length = 0;
-        try { while (true) { const part = await reader.read(); if (part.done) break; length += part.value.byteLength;
-          if (length > MAX_BYTES) throw Error('Public CMS response exceeds size limit'); chunks.push(part.value); }
-        } catch (e) { await reader.cancel().catch(() => {}); throw e; }
-        const result = JSON.parse(Buffer.concat(chunks).toString('utf8'));
-        if (result.status !== true || !Array.isArray(result.data)) throw Error('Public CMS returned unsuccessful data');
-        if (result.data.length > 100) throw Error('Public CMS ignored pagination');
-        articles.push(...result.data);
-        if (result.data.length < 100) break;
-        if (page === 11) throw Error('Public CMS inventory exceeds limit');
+      let articles: PublicArticle[], refreshSource: BlogSnapshot['refreshSource'];
+      try { articles = await this.sitemapArticles(controller.signal, budget); refreshSource = 'sitemap-and-details'; }
+      catch (metadataError) {
+        if (controller.signal.aborted) throw metadataError;
+        try { articles = await this.legacyArticles(controller.signal, budget); refreshSource = 'legacy-list'; }
+        catch (listError) { throw new Error('CMS metadata refresh failed: ' + (metadataError as Error).message + '; list fallback failed: ' + (listError as Error).message); }
       }
-      validateArticles(articles);
-      // Match the current public newest-first listing, retaining all original fields/copy.
       articles.sort((a,b) => Date.parse(b.createdAt) - Date.parse(a.createdAt) || b._id.localeCompare(a._id));
+      const previousHash = this.snapshot?.sha256;
       const snapshot: BlogSnapshot = { schema: 1, fetchedAt: new Date(this.now()).toISOString(),
-        source: CMS_ORIGIN + '/api/v1/blogs/web', articles, sha256: snapshotHash(articles) };
+        source: CMS_ORIGIN + '/api/v1/blogs/web', articles, sha256: snapshotHash(articles), refreshSource };
       this.snapshot = snapshot; this.lastError = undefined; this.nextRefresh = this.now() + REFRESH_MS;
-      if (this.options.cacheFile) {
+      if (this.options.cacheFile && (previousHash !== snapshot.sha256 || this.now() - this.lastPersistAt >= PERSIST_MS)) {
         try { mkdirSync(join(this.options.cacheFile, '..'), { recursive: true });
           const temp = this.options.cacheFile + '.' + process.pid + '.tmp';
-          writeFileSync(temp, JSON.stringify(snapshot)); renameSync(temp, this.options.cacheFile); this.persisted = true;
+          writeFileSync(temp, JSON.stringify(snapshot)); renameSync(temp, this.options.cacheFile); this.persisted = true; this.lastPersistAt = this.now();
         } catch { this.lastError = 'Fresh cache is in memory; disk persistence unavailable'; }
       }
-    } finally { clearTimeout(timer); }
+    } finally { clearTimeout(timer); controller.abort(); }
+  }
+  /** Cached pages stay immediate; an absent record can join one bounded refresh. */
+  async readWithRefresh(path: string, params = new URLSearchParams()): Promise<ReturnType<PublicBlogStore['read']>> {
+    try { return this.read(path, params); }
+    catch (error) {
+      if (!(error instanceof PublicCmsError) || ![404,503].includes(error.status)) throw error;
+      this.refreshInBackground(true); await this.waitForRefresh(); return this.read(path, params);
+    }
   }
   read(path: string, params = new URLSearchParams()): { status: boolean; message: string; data: any; metaData?: any } {
     if (!this.status().usable) throw new PublicCmsError(503, 'Public CMS cache unavailable');

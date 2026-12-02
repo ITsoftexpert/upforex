@@ -1,0 +1,34 @@
+PUBLIC BLOG FRESHNESS FIX - 2 December 2026
+
+CONFIRMED ISSUE
+The admin saved posts successfully, but the public frontend served a 63-article snapshot fetched on 29 November. Its background bulk-list request repeatedly aborted. The original public bulk API timed out independently, including pageLimit=1. Public HTML/JSON responses were Cloudflare DYNAMIC, so a CDN purge was not the solution.
+Both missing posts were already readable with complete original content through the existing public article detail APIs. The existing backend sitemap listed all 65 current published article versions.
+
+FRONTEND FIX
+- Revalidate the published inventory through the existing backend sitemap and its updatedAt/lastmod metadata.
+- Reuse unchanged cached bodies; fetch only new or edited full records through the existing public detail endpoints.
+- Publish one complete validated inventory atomically; retain the prior cache on failure. Successful full discovery also removes deleted records.
+- Revalidate on traffic once per minute, coalesce simultaneous requests, and limit changed-record requests to three concurrent reads and a 12-second total background deadline.
+- Retain the original bulk-list route as a bounded compatibility fallback.
+- Keep cached page/card reads immediate. A missing article can join one bounded refresh before returning the cached 404; repeated misses are throttled and failures retain backoff.
+- Avoid rewriting an unchanged snapshot more often than five minutes.
+- Apply the same missing-record behavior to Express JSON and Angular SSR. Freshness headers are recorded after the read completes.
+
+PRESERVED
+Existing admin create/update/delete APIs, public URLs, website design, article copy, metadata, source snapshot and translation-completion manifest. No backend source changes, paid translation API or invented content.
+
+VALIDATION
+20 CMS regressions passed, including publication/edits/deletions, malformed/foreign metadata, unchanged-record reuse, missing detail recovery, concurrency, cold start and outage safety.
+Full build:ssr passed. Full test:i18n passed: 198 Angular ChromeHeadless tests plus 120 Node tests.
+The real public API test refreshed a 61-record seed to all 65 published records in 5.2 seconds without the stalled bulk API.
+Local initial HTML contained both new article cards and the exact complete original article bodies. Canonical/metadata checks passed; no untranslated language alternates were invented. Existing English/Hindi/Arabic homepage metadata and hreflang checks passed.
+Cached local card reads measured 12-17 ms. This is local API timing, not a live PageSpeed claim.
+Evidence: tmp/blog-freshness-20261202.
+
+OWNER DEPLOYMENT
+After this fix is on main, open the existing frontend Jenkins job:
+https://jenkins.upforex.com/job/Prod-Upforex-Frontend-Portal/
+Build with Parameters -> MODE=BUILD_AND_DEPLOY -> Build.
+Require SUCCESS. The configured pipeline builds/verifies on the server and switches a versioned frontend release with rollback. Do not rebuild inside the running live release or delete its dist directory.
+After deployment, reload /blogs and check /api/public-cms-status: refreshSource should be sitemap-and-details, fetchedAt recent, stale false and articles equal the current published inventory (65 at this check).
+No manual backend change or public-post content edit is required. This fix does not certify translations for newly published CMS articles.

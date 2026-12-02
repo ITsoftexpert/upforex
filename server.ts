@@ -77,11 +77,13 @@ export function app(options: { onI18nAudit?: (audit: SsrI18nAudit) => void } = {
     if (!/^\/api\/public\/blogs(?:\/|$)/.test(req.path)) return next();
     res.setHeader('Cache-Control', 'private, no-store');
     res.setHeader('Cloudflare-CDN-Cache-Control', 'no-store');
-    res.setHeader('X-Public-Cms-Fetched-At', blogs.status().fetchedAt || 'unavailable');
-    res.setHeader('X-Public-Cms-Stale', String(blogs.status().stale));
     try {
       const url = new URL(req.originalUrl, 'https://www.upforex.com');
-      await sendCompressedPublicJson(req, res, blogs.read(url.pathname.slice('/api/public/blogs'.length), url.searchParams));
+      const data = await blogs.readWithRefresh(url.pathname.slice('/api/public/blogs'.length), url.searchParams);
+      const status = blogs.status();
+      res.setHeader('X-Public-Cms-Fetched-At', status.fetchedAt || 'unavailable');
+      res.setHeader('X-Public-Cms-Stale', String(status.stale));
+      await sendCompressedPublicJson(req, res, data);
     } catch (e) { res.status(e instanceof PublicCmsError ? e.status : 503).json({ status: false, message: 'Unable to load public articles.', data: null }); }
   });
 
