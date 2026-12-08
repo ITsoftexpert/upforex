@@ -27,7 +27,7 @@ export class NativePageLoader {
     const file = nativePageFile(language, page);
     let loading = this.cache.get(file);
     if (!loading) {
-      loading = firstValueFrom(this.http.get<NativePageCatalog>('/' + file)).then(catalog => {
+      loading = firstValueFrom(this.http.get<NativePageCatalog>('/' + file + (page === '/contact-us' ? '?v=phone-20261208' : ''))).then(catalog => {
         if (catalog.__nativeI18nVersion !== NATIVE_I18N_VERSION || catalog.__nativePage !== page || !Array.isArray(catalog.__nativeSourceKeys) || !catalog.COPY) throw new Error('Stale native page catalog');
         return catalog;
       }).catch(error => { this.cache.delete(file); throw error; });

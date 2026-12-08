@@ -88579,6 +88579,38 @@
       "sources": [
         "SSR:/resources/introduction-to-forex"
       ]
+    },
+    {
+      "key": "t3d1202fa82f26be0",
+      "english": "Country code",
+      "kind": "text",
+      "sources": [
+        "src/app/components/contact-us/contact-us.component.html"
+      ]
+    },
+    {
+      "key": "t6414288edfb967d2",
+      "english": "Enter phone number",
+      "kind": "text",
+      "sources": [
+        "src/app/components/contact-us/contact-us.component.html"
+      ]
+    },
+    {
+      "key": "tf027257d1b7452a5",
+      "english": "Please enter a valid phone number.",
+      "kind": "text",
+      "sources": [
+        "src/app/components/contact-us/contact-us.component.html"
+      ]
+    },
+    {
+      "key": "tf25088d82a2fe15a",
+      "english": "Phone Number",
+      "kind": "text",
+      "sources": [
+        "src/app/components/contact-us/contact-us.component.html"
+      ]
     }
   ]
 }

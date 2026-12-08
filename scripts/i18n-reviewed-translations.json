@@ -4110,6 +4110,46 @@
       "reviewSnapshot": "scripts/i18n-review-snapshots/merge-main-new-copy-hi.json",
       "reviewSnapshotSha256": "450339efe41ded120b61308c84a2e863788ca35b10a02a35de51f058bdeeaf8c",
       "note": "Assistant compared complete source and target; preserve source meaning, values, names and structure. Source regulatory claims are not independently certified."
+    },
+    "tf25088d82a2fe15a": {
+      "english": "Phone Number",
+      "translation": "फ़ोन नंबर",
+      "reviewed": true,
+      "humanReviewed": false,
+      "reviewMethod": "assistant-reviewed-form-labels",
+      "reviewSnapshot": "scripts/i18n-review-snapshots/contact-phone-labels-20261208.json",
+      "reviewSnapshotSha256": "bda964e917e8ba3b6d8e2904f8fb20e0f2d64ca4c17ab8f705c9a9aec6d740d6",
+      "note": "Form label or validation instruction only; preserves the exact English meaning."
+    },
+    "t3d1202fa82f26be0": {
+      "english": "Country code",
+      "translation": "देश का कॉलिंग कोड",
+      "reviewed": true,
+      "humanReviewed": false,
+      "reviewMethod": "assistant-reviewed-form-labels",
+      "reviewSnapshot": "scripts/i18n-review-snapshots/contact-phone-labels-20261208.json",
+      "reviewSnapshotSha256": "bda964e917e8ba3b6d8e2904f8fb20e0f2d64ca4c17ab8f705c9a9aec6d740d6",
+      "note": "Form label or validation instruction only; preserves the exact English meaning."
+    },
+    "t6414288edfb967d2": {
+      "english": "Enter phone number",
+      "translation": "फ़ोन नंबर दर्ज करें",
+      "reviewed": true,
+      "humanReviewed": false,
+      "reviewMethod": "assistant-reviewed-form-labels",
+      "reviewSnapshot": "scripts/i18n-review-snapshots/contact-phone-labels-20261208.json",
+      "reviewSnapshotSha256": "bda964e917e8ba3b6d8e2904f8fb20e0f2d64ca4c17ab8f705c9a9aec6d740d6",
+      "note": "Form label or validation instruction only; preserves the exact English meaning."
+    },
+    "tf027257d1b7452a5": {
+      "english": "Please enter a valid phone number.",
+      "translation": "कृपया मान्य फ़ोन नंबर दर्ज करें।",
+      "reviewed": true,
+      "humanReviewed": false,
+      "reviewMethod": "assistant-reviewed-form-labels",
+      "reviewSnapshot": "scripts/i18n-review-snapshots/contact-phone-labels-20261208.json",
+      "reviewSnapshotSha256": "bda964e917e8ba3b6d8e2904f8fb20e0f2d64ca4c17ab8f705c9a9aec6d740d6",
+      "note": "Form label or validation instruction only; preserves the exact English meaning."
     }
   },
   "ar": {
@@ -12165,6 +12205,46 @@
       "reviewSnapshot": "scripts/i18n-review-snapshots/merge-main-new-copy-ar.json",
       "reviewSnapshotSha256": "17cbe676abca43e3ef38c66b5010fe77d16ce114614102a72d3dfe80f1ab7258",
       "note": "Assistant compared complete source and target; preserve source meaning, values, names and structure. Source regulatory claims are not independently certified."
+    },
+    "tf25088d82a2fe15a": {
+      "english": "Phone Number",
+      "translation": "رقم الهاتف",
+      "reviewed": true,
+      "humanReviewed": false,
+      "reviewMethod": "assistant-reviewed-form-labels",
+      "reviewSnapshot": "scripts/i18n-review-snapshots/contact-phone-labels-20261208.json",
+      "reviewSnapshotSha256": "bda964e917e8ba3b6d8e2904f8fb20e0f2d64ca4c17ab8f705c9a9aec6d740d6",
+      "note": "Form label or validation instruction only; preserves the exact English meaning."
+    },
+    "t3d1202fa82f26be0": {
+      "english": "Country code",
+      "translation": "رمز الاتصال الدولي",
+      "reviewed": true,
+      "humanReviewed": false,
+      "reviewMethod": "assistant-reviewed-form-labels",
+      "reviewSnapshot": "scripts/i18n-review-snapshots/contact-phone-labels-20261208.json",
+      "reviewSnapshotSha256": "bda964e917e8ba3b6d8e2904f8fb20e0f2d64ca4c17ab8f705c9a9aec6d740d6",
+      "note": "Form label or validation instruction only; preserves the exact English meaning."
+    },
+    "t6414288edfb967d2": {
+      "english": "Enter phone number",
+      "translation": "أدخل رقم الهاتف",
+      "reviewed": true,
+      "humanReviewed": false,
+      "reviewMethod": "assistant-reviewed-form-labels",
+      "reviewSnapshot": "scripts/i18n-review-snapshots/contact-phone-labels-20261208.json",
+      "reviewSnapshotSha256": "bda964e917e8ba3b6d8e2904f8fb20e0f2d64ca4c17ab8f705c9a9aec6d740d6",
+      "note": "Form label or validation instruction only; preserves the exact English meaning."
+    },
+    "tf027257d1b7452a5": {
+      "english": "Please enter a valid phone number.",
+      "translation": "يرجى إدخال رقم هاتف صحيح.",
+      "reviewed": true,
+      "humanReviewed": false,
+      "reviewMethod": "assistant-reviewed-form-labels",
+      "reviewSnapshot": "scripts/i18n-review-snapshots/contact-phone-labels-20261208.json",
+      "reviewSnapshotSha256": "bda964e917e8ba3b6d8e2904f8fb20e0f2d64ca4c17ab8f705c9a9aec6d740d6",
+      "note": "Form label or validation instruction only; preserves the exact English meaning."
     }
   },
   "zh-CN": {
@@ -38861,6 +38941,46 @@
       "reviewSnapshot": "scripts/i18n-review-snapshots/merge-main-new-copy-zh-CN.json",
       "reviewSnapshotSha256": "1f5cf28a51f35c8414190f8ab82d15ccb64ebe54fcc18a1794d6cc93c2e37440",
       "note": "Assistant compared complete source and target; preserve source meaning, values, names and structure. Source regulatory claims are not independently certified."
+    },
+    "tf25088d82a2fe15a": {
+      "english": "Phone Number",
+      "translation": "电话号码",
+      "reviewed": true,
+      "humanReviewed": false,
+      "reviewMethod": "assistant-reviewed-form-labels",
+      "reviewSnapshot": "scripts/i18n-review-snapshots/contact-phone-labels-20261208.json",
+      "reviewSnapshotSha256": "bda964e917e8ba3b6d8e2904f8fb20e0f2d64ca4c17ab8f705c9a9aec6d740d6",
+      "note": "Form label or validation instruction only; preserves the exact English meaning."
+    },
+    "t3d1202fa82f26be0": {
+      "english": "Country code",
+      "translation": "国家/地区代码",
+      "reviewed": true,
+      "humanReviewed": false,
+      "reviewMethod": "assistant-reviewed-form-labels",
+      "reviewSnapshot": "scripts/i18n-review-snapshots/contact-phone-labels-20261208.json",
+      "reviewSnapshotSha256": "bda964e917e8ba3b6d8e2904f8fb20e0f2d64ca4c17ab8f705c9a9aec6d740d6",
+      "note": "Form label or validation instruction only; preserves the exact English meaning."
+    },
+    "t6414288edfb967d2": {
+      "english": "Enter phone number",
+      "translation": "请输入电话号码",
+      "reviewed": true,
+      "humanReviewed": false,
+      "reviewMethod": "assistant-reviewed-form-labels",
+      "reviewSnapshot": "scripts/i18n-review-snapshots/contact-phone-labels-20261208.json",
+      "reviewSnapshotSha256": "bda964e917e8ba3b6d8e2904f8fb20e0f2d64ca4c17ab8f705c9a9aec6d740d6",
+      "note": "Form label or validation instruction only; preserves the exact English meaning."
+    },
+    "tf027257d1b7452a5": {
+      "english": "Please enter a valid phone number.",
+      "translation": "请输入有效的电话号码。",
+      "reviewed": true,
+      "humanReviewed": false,
+      "reviewMethod": "assistant-reviewed-form-labels",
+      "reviewSnapshot": "scripts/i18n-review-snapshots/contact-phone-labels-20261208.json",
+      "reviewSnapshotSha256": "bda964e917e8ba3b6d8e2904f8fb20e0f2d64ca4c17ab8f705c9a9aec6d740d6",
+      "note": "Form label or validation instruction only; preserves the exact English meaning."
     }
   },
   "fr": {
@@ -54409,6 +54529,46 @@
       "reviewSnapshot": "scripts/i18n-review-snapshots/merge-main-new-copy-fr.json",
       "reviewSnapshotSha256": "ed21376db3804ea676a50d827b5085c3fa401d71729c0bf8690d93bdbd713ee9",
       "note": "Assistant compared complete source and target; preserve source meaning, values, names and structure. Source regulatory claims are not independently certified."
+    },
+    "tf25088d82a2fe15a": {
+      "english": "Phone Number",
+      "translation": "Numéro de téléphone",
+      "reviewed": true,
+      "humanReviewed": false,
+      "reviewMethod": "assistant-reviewed-form-labels",
+      "reviewSnapshot": "scripts/i18n-review-snapshots/contact-phone-labels-20261208.json",
+      "reviewSnapshotSha256": "bda964e917e8ba3b6d8e2904f8fb20e0f2d64ca4c17ab8f705c9a9aec6d740d6",
+      "note": "Form label or validation instruction only; preserves the exact English meaning."
+    },
+    "t3d1202fa82f26be0": {
+      "english": "Country code",
+      "translation": "Indicatif du pays",
+      "reviewed": true,
+      "humanReviewed": false,
+      "reviewMethod": "assistant-reviewed-form-labels",
+      "reviewSnapshot": "scripts/i18n-review-snapshots/contact-phone-labels-20261208.json",
+      "reviewSnapshotSha256": "bda964e917e8ba3b6d8e2904f8fb20e0f2d64ca4c17ab8f705c9a9aec6d740d6",
+      "note": "Form label or validation instruction only; preserves the exact English meaning."
+    },
+    "t6414288edfb967d2": {
+      "english": "Enter phone number",
+      "translation": "Saisissez votre numéro de téléphone",
+      "reviewed": true,
+      "humanReviewed": false,
+      "reviewMethod": "assistant-reviewed-form-labels",
+      "reviewSnapshot": "scripts/i18n-review-snapshots/contact-phone-labels-20261208.json",
+      "reviewSnapshotSha256": "bda964e917e8ba3b6d8e2904f8fb20e0f2d64ca4c17ab8f705c9a9aec6d740d6",
+      "note": "Form label or validation instruction only; preserves the exact English meaning."
+    },
+    "tf027257d1b7452a5": {
+      "english": "Please enter a valid phone number.",
+      "translation": "Veuillez saisir un numéro de téléphone valide.",
+      "reviewed": true,
+      "humanReviewed": false,
+      "reviewMethod": "assistant-reviewed-form-labels",
+      "reviewSnapshot": "scripts/i18n-review-snapshots/contact-phone-labels-20261208.json",
+      "reviewSnapshotSha256": "bda964e917e8ba3b6d8e2904f8fb20e0f2d64ca4c17ab8f705c9a9aec6d740d6",
+      "note": "Form label or validation instruction only; preserves the exact English meaning."
     }
   },
   "es": {
@@ -77598,6 +77758,46 @@
       "reviewSnapshot": "scripts/i18n-review-snapshots/merge-main-new-copy-es.json",
       "reviewSnapshotSha256": "9bd2acc9f1840170a2ac1798f40fd19b86eb7a544a1c7d3a3b021dcea4616bf9",
       "note": "Assistant compared complete source and target; preserve source meaning, values, names and structure. Source regulatory claims are not independently certified."
+    },
+    "tf25088d82a2fe15a": {
+      "english": "Phone Number",
+      "translation": "Número de teléfono",
+      "reviewed": true,
+      "humanReviewed": false,
+      "reviewMethod": "assistant-reviewed-form-labels",
+      "reviewSnapshot": "scripts/i18n-review-snapshots/contact-phone-labels-20261208.json",
+      "reviewSnapshotSha256": "bda964e917e8ba3b6d8e2904f8fb20e0f2d64ca4c17ab8f705c9a9aec6d740d6",
+      "note": "Form label or validation instruction only; preserves the exact English meaning."
+    },
+    "t3d1202fa82f26be0": {
+      "english": "Country code",
+      "translation": "Código de país",
+      "reviewed": true,
+      "humanReviewed": false,
+      "reviewMethod": "assistant-reviewed-form-labels",
+      "reviewSnapshot": "scripts/i18n-review-snapshots/contact-phone-labels-20261208.json",
+      "reviewSnapshotSha256": "bda964e917e8ba3b6d8e2904f8fb20e0f2d64ca4c17ab8f705c9a9aec6d740d6",
+      "note": "Form label or validation instruction only; preserves the exact English meaning."
+    },
+    "t6414288edfb967d2": {
+      "english": "Enter phone number",
+      "translation": "Introduce tu número de teléfono",
+      "reviewed": true,
+      "humanReviewed": false,
+      "reviewMethod": "assistant-reviewed-form-labels",
+      "reviewSnapshot": "scripts/i18n-review-snapshots/contact-phone-labels-20261208.json",
+      "reviewSnapshotSha256": "bda964e917e8ba3b6d8e2904f8fb20e0f2d64ca4c17ab8f705c9a9aec6d740d6",
+      "note": "Form label or validation instruction only; preserves the exact English meaning."
+    },
+    "tf027257d1b7452a5": {
+      "english": "Please enter a valid phone number.",
+      "translation": "Introduce un número de teléfono válido.",
+      "reviewed": true,
+      "humanReviewed": false,
+      "reviewMethod": "assistant-reviewed-form-labels",
+      "reviewSnapshot": "scripts/i18n-review-snapshots/contact-phone-labels-20261208.json",
+      "reviewSnapshotSha256": "bda964e917e8ba3b6d8e2904f8fb20e0f2d64ca4c17ab8f705c9a9aec6d740d6",
+      "note": "Form label or validation instruction only; preserves the exact English meaning."
     }
   },
   "de": {
@@ -89876,6 +90076,46 @@
       "reviewSnapshot": "scripts/i18n-review-snapshots/merge-main-new-copy-de.json",
       "reviewSnapshotSha256": "1d3d85a1083bd731209cc23ddfeb1e1c5788b4dc2ac7bf749cbcfa380bb32cc8",
       "note": "Assistant compared complete source and target; preserve source meaning, values, names and structure. Source regulatory claims are not independently certified."
+    },
+    "tf25088d82a2fe15a": {
+      "english": "Phone Number",
+      "translation": "Telefonnummer",
+      "reviewed": true,
+      "humanReviewed": false,
+      "reviewMethod": "assistant-reviewed-form-labels",
+      "reviewSnapshot": "scripts/i18n-review-snapshots/contact-phone-labels-20261208.json",
+      "reviewSnapshotSha256": "bda964e917e8ba3b6d8e2904f8fb20e0f2d64ca4c17ab8f705c9a9aec6d740d6",
+      "note": "Form label or validation instruction only; preserves the exact English meaning."
+    },
+    "t3d1202fa82f26be0": {
+      "english": "Country code",
+      "translation": "Ländervorwahl",
+      "reviewed": true,
+      "humanReviewed": false,
+      "reviewMethod": "assistant-reviewed-form-labels",
+      "reviewSnapshot": "scripts/i18n-review-snapshots/contact-phone-labels-20261208.json",
+      "reviewSnapshotSha256": "bda964e917e8ba3b6d8e2904f8fb20e0f2d64ca4c17ab8f705c9a9aec6d740d6",
+      "note": "Form label or validation instruction only; preserves the exact English meaning."
+    },
+    "t6414288edfb967d2": {
+      "english": "Enter phone number",
+      "translation": "Telefonnummer eingeben",
+      "reviewed": true,
+      "humanReviewed": false,
+      "reviewMethod": "assistant-reviewed-form-labels",
+      "reviewSnapshot": "scripts/i18n-review-snapshots/contact-phone-labels-20261208.json",
+      "reviewSnapshotSha256": "bda964e917e8ba3b6d8e2904f8fb20e0f2d64ca4c17ab8f705c9a9aec6d740d6",
+      "note": "Form label or validation instruction only; preserves the exact English meaning."
+    },
+    "tf027257d1b7452a5": {
+      "english": "Please enter a valid phone number.",
+      "translation": "Bitte geben Sie eine gültige Telefonnummer ein.",
+      "reviewed": true,
+      "humanReviewed": false,
+      "reviewMethod": "assistant-reviewed-form-labels",
+      "reviewSnapshot": "scripts/i18n-review-snapshots/contact-phone-labels-20261208.json",
+      "reviewSnapshotSha256": "bda964e917e8ba3b6d8e2904f8fb20e0f2d64ca4c17ab8f705c9a9aec6d740d6",
+      "note": "Form label or validation instruction only; preserves the exact English meaning."
     }
   },
   "zh-TW": {
@@ -102423,6 +102663,46 @@
       "reviewSnapshot": "scripts/i18n-review-snapshots/merge-main-new-copy-zh-TW.json",
       "reviewSnapshotSha256": "e2d46cf00f17c16628fe306082f5e0c960649901e578518f602eaaccb2c34cea",
       "note": "Assistant compared complete source and target; preserve source meaning, values, names and structure. Source regulatory claims are not independently certified."
+    },
+    "tf25088d82a2fe15a": {
+      "english": "Phone Number",
+      "translation": "電話號碼",
+      "reviewed": true,
+      "humanReviewed": false,
+      "reviewMethod": "assistant-reviewed-form-labels",
+      "reviewSnapshot": "scripts/i18n-review-snapshots/contact-phone-labels-20261208.json",
+      "reviewSnapshotSha256": "bda964e917e8ba3b6d8e2904f8fb20e0f2d64ca4c17ab8f705c9a9aec6d740d6",
+      "note": "Form label or validation instruction only; preserves the exact English meaning."
+    },
+    "t3d1202fa82f26be0": {
+      "english": "Country code",
+      "translation": "國家／地區代碼",
+      "reviewed": true,
+      "humanReviewed": false,
+      "reviewMethod": "assistant-reviewed-form-labels",
+      "reviewSnapshot": "scripts/i18n-review-snapshots/contact-phone-labels-20261208.json",
+      "reviewSnapshotSha256": "bda964e917e8ba3b6d8e2904f8fb20e0f2d64ca4c17ab8f705c9a9aec6d740d6",
+      "note": "Form label or validation instruction only; preserves the exact English meaning."
+    },
+    "t6414288edfb967d2": {
+      "english": "Enter phone number",
+      "translation": "請輸入電話號碼",
+      "reviewed": true,
+      "humanReviewed": false,
+      "reviewMethod": "assistant-reviewed-form-labels",
+      "reviewSnapshot": "scripts/i18n-review-snapshots/contact-phone-labels-20261208.json",
+      "reviewSnapshotSha256": "bda964e917e8ba3b6d8e2904f8fb20e0f2d64ca4c17ab8f705c9a9aec6d740d6",
+      "note": "Form label or validation instruction only; preserves the exact English meaning."
+    },
+    "tf027257d1b7452a5": {
+      "english": "Please enter a valid phone number.",
+      "translation": "請輸入有效的電話號碼。",
+      "reviewed": true,
+      "humanReviewed": false,
+      "reviewMethod": "assistant-reviewed-form-labels",
+      "reviewSnapshot": "scripts/i18n-review-snapshots/contact-phone-labels-20261208.json",
+      "reviewSnapshotSha256": "bda964e917e8ba3b6d8e2904f8fb20e0f2d64ca4c17ab8f705c9a9aec6d740d6",
+      "note": "Form label or validation instruction only; preserves the exact English meaning."
     }
   },
   "ja": {
@@ -127115,6 +127395,46 @@
       "reviewSnapshot": "scripts/i18n-review-snapshots/merge-main-new-copy-ja.json",
       "reviewSnapshotSha256": "18113c557e58c7f73cc934d87d87bc208f38dfe14f4568deebb7f836dbbbb909",
       "note": "Assistant compared complete source and target; preserve source meaning, values, names and structure. Source regulatory claims are not independently certified."
+    },
+    "tf25088d82a2fe15a": {
+      "english": "Phone Number",
+      "translation": "電話番号",
+      "reviewed": true,
+      "humanReviewed": false,
+      "reviewMethod": "assistant-reviewed-form-labels",
+      "reviewSnapshot": "scripts/i18n-review-snapshots/contact-phone-labels-20261208.json",
+      "reviewSnapshotSha256": "bda964e917e8ba3b6d8e2904f8fb20e0f2d64ca4c17ab8f705c9a9aec6d740d6",
+      "note": "Form label or validation instruction only; preserves the exact English meaning."
+    },
+    "t3d1202fa82f26be0": {
+      "english": "Country code",
+      "translation": "国番号",
+      "reviewed": true,
+      "humanReviewed": false,
+      "reviewMethod": "assistant-reviewed-form-labels",
+      "reviewSnapshot": "scripts/i18n-review-snapshots/contact-phone-labels-20261208.json",
+      "reviewSnapshotSha256": "bda964e917e8ba3b6d8e2904f8fb20e0f2d64ca4c17ab8f705c9a9aec6d740d6",
+      "note": "Form label or validation instruction only; preserves the exact English meaning."
+    },
+    "t6414288edfb967d2": {
+      "english": "Enter phone number",
+      "translation": "電話番号を入力してください",
+      "reviewed": true,
+      "humanReviewed": false,
+      "reviewMethod": "assistant-reviewed-form-labels",
+      "reviewSnapshot": "scripts/i18n-review-snapshots/contact-phone-labels-20261208.json",
+      "reviewSnapshotSha256": "bda964e917e8ba3b6d8e2904f8fb20e0f2d64ca4c17ab8f705c9a9aec6d740d6",
+      "note": "Form label or validation instruction only; preserves the exact English meaning."
+    },
+    "tf027257d1b7452a5": {
+      "english": "Please enter a valid phone number.",
+      "translation": "有効な電話番号を入力してください。",
+      "reviewed": true,
+      "humanReviewed": false,
+      "reviewMethod": "assistant-reviewed-form-labels",
+      "reviewSnapshot": "scripts/i18n-review-snapshots/contact-phone-labels-20261208.json",
+      "reviewSnapshotSha256": "bda964e917e8ba3b6d8e2904f8fb20e0f2d64ca4c17ab8f705c9a9aec6d740d6",
+      "note": "Form label or validation instruction only; preserves the exact English meaning."
     }
   },
   "pt": {
@@ -145677,6 +145997,46 @@
       "reviewSnapshot": "scripts/i18n-review-snapshots/merge-main-new-copy-pt.json",
       "reviewSnapshotSha256": "8419af152ab3cedc5126fa98f59e4177288bd29741a808e21a737322fb6d5e7b",
       "note": "Assistant compared complete source and target; preserve source meaning, values, names and structure. Source regulatory claims are not independently certified."
+    },
+    "tf25088d82a2fe15a": {
+      "english": "Phone Number",
+      "translation": "Número de telefone",
+      "reviewed": true,
+      "humanReviewed": false,
+      "reviewMethod": "assistant-reviewed-form-labels",
+      "reviewSnapshot": "scripts/i18n-review-snapshots/contact-phone-labels-20261208.json",
+      "reviewSnapshotSha256": "bda964e917e8ba3b6d8e2904f8fb20e0f2d64ca4c17ab8f705c9a9aec6d740d6",
+      "note": "Form label or validation instruction only; preserves the exact English meaning."
+    },
+    "t3d1202fa82f26be0": {
+      "english": "Country code",
+      "translation": "Código do país",
+      "reviewed": true,
+      "humanReviewed": false,
+      "reviewMethod": "assistant-reviewed-form-labels",
+      "reviewSnapshot": "scripts/i18n-review-snapshots/contact-phone-labels-20261208.json",
+      "reviewSnapshotSha256": "bda964e917e8ba3b6d8e2904f8fb20e0f2d64ca4c17ab8f705c9a9aec6d740d6",
+      "note": "Form label or validation instruction only; preserves the exact English meaning."
+    },
+    "t6414288edfb967d2": {
+      "english": "Enter phone number",
+      "translation": "Introduza o número de telefone",
+      "reviewed": true,
+      "humanReviewed": false,
+      "reviewMethod": "assistant-reviewed-form-labels",
+      "reviewSnapshot": "scripts/i18n-review-snapshots/contact-phone-labels-20261208.json",
+      "reviewSnapshotSha256": "bda964e917e8ba3b6d8e2904f8fb20e0f2d64ca4c17ab8f705c9a9aec6d740d6",
+      "note": "Form label or validation instruction only; preserves the exact English meaning."
+    },
+    "tf027257d1b7452a5": {
+      "english": "Please enter a valid phone number.",
+      "translation": "Introduza um número de telefone válido.",
+      "reviewed": true,
+      "humanReviewed": false,
+      "reviewMethod": "assistant-reviewed-form-labels",
+      "reviewSnapshot": "scripts/i18n-review-snapshots/contact-phone-labels-20261208.json",
+      "reviewSnapshotSha256": "bda964e917e8ba3b6d8e2904f8fb20e0f2d64ca4c17ab8f705c9a9aec6d740d6",
+      "note": "Form label or validation instruction only; preserves the exact English meaning."
     }
   },
   "ru": {
@@ -159416,6 +159776,46 @@
       "reviewSnapshot": "scripts/i18n-review-snapshots/merge-main-new-copy-ru.json",
       "reviewSnapshotSha256": "9b3115431059d9978312853b8f01a5e868579ed5de95b3f66381ede9b8f93384",
       "note": "Assistant compared complete source and target; preserve source meaning, values, names and structure. Source regulatory claims are not independently certified."
+    },
+    "tf25088d82a2fe15a": {
+      "english": "Phone Number",
+      "translation": "Номер телефона",
+      "reviewed": true,
+      "humanReviewed": false,
+      "reviewMethod": "assistant-reviewed-form-labels",
+      "reviewSnapshot": "scripts/i18n-review-snapshots/contact-phone-labels-20261208.json",
+      "reviewSnapshotSha256": "bda964e917e8ba3b6d8e2904f8fb20e0f2d64ca4c17ab8f705c9a9aec6d740d6",
+      "note": "Form label or validation instruction only; preserves the exact English meaning."
+    },
+    "t3d1202fa82f26be0": {
+      "english": "Country code",
+      "translation": "Код страны",
+      "reviewed": true,
+      "humanReviewed": false,
+      "reviewMethod": "assistant-reviewed-form-labels",
+      "reviewSnapshot": "scripts/i18n-review-snapshots/contact-phone-labels-20261208.json",
+      "reviewSnapshotSha256": "bda964e917e8ba3b6d8e2904f8fb20e0f2d64ca4c17ab8f705c9a9aec6d740d6",
+      "note": "Form label or validation instruction only; preserves the exact English meaning."
+    },
+    "t6414288edfb967d2": {
+      "english": "Enter phone number",
+      "translation": "Введите номер телефона",
+      "reviewed": true,
+      "humanReviewed": false,
+      "reviewMethod": "assistant-reviewed-form-labels",
+      "reviewSnapshot": "scripts/i18n-review-snapshots/contact-phone-labels-20261208.json",
+      "reviewSnapshotSha256": "bda964e917e8ba3b6d8e2904f8fb20e0f2d64ca4c17ab8f705c9a9aec6d740d6",
+      "note": "Form label or validation instruction only; preserves the exact English meaning."
+    },
+    "tf027257d1b7452a5": {
+      "english": "Please enter a valid phone number.",
+      "translation": "Введите действительный номер телефона.",
+      "reviewed": true,
+      "humanReviewed": false,
+      "reviewMethod": "assistant-reviewed-form-labels",
+      "reviewSnapshot": "scripts/i18n-review-snapshots/contact-phone-labels-20261208.json",
+      "reviewSnapshotSha256": "bda964e917e8ba3b6d8e2904f8fb20e0f2d64ca4c17ab8f705c9a9aec6d740d6",
+      "note": "Form label or validation instruction only; preserves the exact English meaning."
     }
   }
 }

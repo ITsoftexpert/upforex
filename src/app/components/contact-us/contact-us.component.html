@@ -57,7 +57,7 @@
     <div class="tw-flex tw-justify-center tw-flex-col md:tw-flex-row tw-p-0 tw-gap-8 tw-px-6 sm:tw-px-6 ms:tw-px-0">
       <div class="tw-w-full md:tw-w-1/2 tw-p-0">
         <form class="tw-max-w-sm tw-mx-auto" [formGroup]="contactForm" (ngSubmit)="onSubmit()">
-          <label for="full-name" class="tw-block tw-mb-2 tw-text-lg tw-font-medium tw-text-white">{{ 'Full Name' | localize }}</label>
+          <label for="full-name" class="tw-block tw-mb-2 tw-text-lg tw-font-medium tw-text-white">{{ 'Full Name' | localize }} <span aria-hidden="true">*</span></label>
           <div class="tw-flex">
             <span
               class="tw-inline-flex tw-items-center tw-px-3 tw-text-sm tw-border tw-border-e-0 tw-rounded-s-md tw-bg-black">
@@ -71,7 +71,7 @@
                 {{ (initial) | localize }}
               </option>
             </select>
-            <input type="text" id="full-name"
+            <input type="text" id="full-name" name="name" autocomplete="name" required
               class="tw-rounded-none tw-outline-none tw-text-white tw-rounded-e-lg tw-border tw-border-s-0 tw-block tw-flex-1 tw-min-w-0 tw-w-full tw-text-sm tw-p-2.5 tw-bg-black"
               [attr.placeholder]="'Enter Full Name' | localize" formControlName="fullName" />
           </div>
@@ -81,13 +81,13 @@
             ">
              {{ 'This field is required.' | localize }} </p>
 
-          <label for="email" class="tw-block tw-mt-6 tw-mb-2 tw-text-lg tw-font-medium tw-text-white">{{ 'Email' | localize }}</label>
+          <label for="email" class="tw-block tw-mt-6 tw-mb-2 tw-text-lg tw-font-medium tw-text-white">{{ 'Email' | localize }} <span aria-hidden="true">*</span></label>
           <div class="tw-flex">
             <span
               class="tw-inline-flex tw-items-center tw-px-3 tw-text-sm tw-border tw-border-e-0 tw-rounded-s-md tw-bg-black">
               <ng-icon color="#3cff19" name="matMail" size="22" />
             </span>
-            <input type="text" id="email"
+            <input type="email" id="email" name="email" autocomplete="email" required
               class="tw-rounded-none tw-outline-none tw-text-white tw-rounded-e-lg tw-border tw-block tw-flex-1 tw-min-w-0 tw-w-full tw-text-sm tw-p-2.5 tw-bg-black"
               [attr.placeholder]="'Enter Email' | localize" formControlName="email" />
           </div>
@@ -107,6 +107,34 @@
               " class="tw-mt-2 tw-text-sm tw-font-semibold tw-text-red-600">
                {{ 'Please enter a valid email address.' | localize }} </p>
           </ng-template>
+
+          <label for="phone" class="tw-block tw-mt-6 tw-mb-2 tw-text-lg tw-font-medium tw-text-white">{{ 'Phone Number' | localize }} <span aria-hidden="true">*</span></label>
+          <div class="tw-flex" dir="ltr">
+            <span class="tw-inline-flex tw-items-center tw-px-3 tw-text-sm tw-border tw-border-e-0 tw-rounded-s-md tw-bg-black">
+              <ng-icon color="#3cff19" name="matPhone" size="22" />
+            </span>
+            <label for="phone-country" class="tw-sr-only">{{ 'Country code' | localize }}</label>
+            <select id="phone-country" name="phoneCountry" formControlName="phoneCountry" required
+              autocomplete="tel-country-code" aria-describedby="phone-error"
+              [attr.aria-invalid]="contactForm.get('phoneCountry')?.touched && contactForm.get('phoneCountry')?.invalid"
+              class="tw-w-28 tw-min-w-0 tw-px-2 tw-text-sm tw-border tw-border-e-0 tw-bg-black tw-text-white tw-outline-none">
+              <option value="">{{ 'Country code' | localize }}</option>
+              <option *ngFor="let country of phoneCountries" [value]="country.iso2" [label]="country.iso2 + ' (' + country.callingCode + ')'">{{ country.callingCode }}</option>
+            </select>
+            <input type="tel" id="phone" name="phone" inputmode="tel" autocomplete="tel-national" required maxlength="32"
+              formControlName="phone" aria-describedby="phone-error"
+              [attr.aria-invalid]="contactForm.get('phone')?.touched && (contactForm.get('phone')?.invalid || contactForm.hasError('phoneInvalid'))"
+              [attr.placeholder]="'Enter phone number' | localize"
+              class="tw-rounded-none tw-outline-none tw-text-white tw-rounded-e-lg tw-border tw-block tw-flex-1 tw-min-w-0 tw-w-full tw-text-sm tw-p-2.5 tw-bg-black" />
+          </div>
+          <p id="phone-error" class="tw-mt-2 tw-text-sm tw-font-semibold tw-text-red-600" aria-live="polite">
+            <ng-container *ngIf="(contactForm.get('phoneCountry')?.touched || contactForm.get('phone')?.touched) && (contactForm.get('phoneCountry')?.hasError('required') || contactForm.get('phone')?.hasError('required')); else phoneFormatError">
+              {{ 'This field is required.' | localize }}
+            </ng-container>
+            <ng-template #phoneFormatError>
+              <ng-container *ngIf="contactForm.get('phone')?.touched && contactForm.hasError('phoneInvalid')">{{ 'Please enter a valid phone number.' | localize }}</ng-container>
+            </ng-template>
+          </p>
 
           <label for="subject" class="tw-block tw-mt-6 tw-mb-2 tw-text-lg tw-font-medium tw-text-white">{{ 'Subject' | localize }}</label>
           <div class="tw-flex">
@@ -136,7 +164,7 @@
               contactForm.get('message')?.touched
             ">
              {{ 'This field is required.' | localize }} </p>
-          <button class="btn btn-md tw-w-full tw-mt-4 text-white tw-mb-4 navbar-button-invert"
+          <button type="submit" class="btn btn-md tw-w-full tw-mt-4 text-white tw-mb-4 navbar-button-invert"
             [ngClass]="contactForm.invalid ? 'btn-disabled' : 'btn-enabled'"
             [disabled]="contactForm.invalid || isLoading">
             {{ (buttonName) | localize }}

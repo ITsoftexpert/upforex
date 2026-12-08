@@ -1,0 +1,8 @@
+{
+  "extends": "./tsconfig.spec.json",
+  "include": [
+    "src/app/components/contact-us/contact-us.component.spec.ts",
+    "src/services/sendmail.service.spec.ts",
+    "src/**/*.d.ts"
+  ]
+}

@@ -1,0 +1,247 @@
+{
+  "method": "assistant-reviewed-form-labels",
+  "humanReviewed": false,
+  "page": "/contact-us",
+  "rows": [
+    {
+      "language": "hi",
+      "key": "tf25088d82a2fe15a",
+      "english": "Phone Number",
+      "translation": "फ़ोन नंबर"
+    },
+    {
+      "language": "hi",
+      "key": "t3d1202fa82f26be0",
+      "english": "Country code",
+      "translation": "देश का कॉलिंग कोड"
+    },
+    {
+      "language": "hi",
+      "key": "t6414288edfb967d2",
+      "english": "Enter phone number",
+      "translation": "फ़ोन नंबर दर्ज करें"
+    },
+    {
+      "language": "hi",
+      "key": "tf027257d1b7452a5",
+      "english": "Please enter a valid phone number.",
+      "translation": "कृपया मान्य फ़ोन नंबर दर्ज करें।"
+    },
+    {
+      "language": "ar",
+      "key": "tf25088d82a2fe15a",
+      "english": "Phone Number",
+      "translation": "رقم الهاتف"
+    },
+    {
+      "language": "ar",
+      "key": "t3d1202fa82f26be0",
+      "english": "Country code",
+      "translation": "رمز الاتصال الدولي"
+    },
+    {
+      "language": "ar",
+      "key": "t6414288edfb967d2",
+      "english": "Enter phone number",
+      "translation": "أدخل رقم الهاتف"
+    },
+    {
+      "language": "ar",
+      "key": "tf027257d1b7452a5",
+      "english": "Please enter a valid phone number.",
+      "translation": "يرجى إدخال رقم هاتف صحيح."
+    },
+    {
+      "language": "fr",
+      "key": "tf25088d82a2fe15a",
+      "english": "Phone Number",
+      "translation": "Numéro de téléphone"
+    },
+    {
+      "language": "fr",
+      "key": "t3d1202fa82f26be0",
+      "english": "Country code",
+      "translation": "Indicatif du pays"
+    },
+    {
+      "language": "fr",
+      "key": "t6414288edfb967d2",
+      "english": "Enter phone number",
+      "translation": "Saisissez votre numéro de téléphone"
+    },
+    {
+      "language": "fr",
+      "key": "tf027257d1b7452a5",
+      "english": "Please enter a valid phone number.",
+      "translation": "Veuillez saisir un numéro de téléphone valide."
+    },
+    {
+      "language": "es",
+      "key": "tf25088d82a2fe15a",
+      "english": "Phone Number",
+      "translation": "Número de teléfono"
+    },
+    {
+      "language": "es",
+      "key": "t3d1202fa82f26be0",
+      "english": "Country code",
+      "translation": "Código de país"
+    },
+    {
+      "language": "es",
+      "key": "t6414288edfb967d2",
+      "english": "Enter phone number",
+      "translation": "Introduce tu número de teléfono"
+    },
+    {
+      "language": "es",
+      "key": "tf027257d1b7452a5",
+      "english": "Please enter a valid phone number.",
+      "translation": "Introduce un número de teléfono válido."
+    },
+    {
+      "language": "de",
+      "key": "tf25088d82a2fe15a",
+      "english": "Phone Number",
+      "translation": "Telefonnummer"
+    },
+    {
+      "language": "de",
+      "key": "t3d1202fa82f26be0",
+      "english": "Country code",
+      "translation": "Ländervorwahl"
+    },
+    {
+      "language": "de",
+      "key": "t6414288edfb967d2",
+      "english": "Enter phone number",
+      "translation": "Telefonnummer eingeben"
+    },
+    {
+      "language": "de",
+      "key": "tf027257d1b7452a5",
+      "english": "Please enter a valid phone number.",
+      "translation": "Bitte geben Sie eine gültige Telefonnummer ein."
+    },
+    {
+      "language": "zh-CN",
+      "key": "tf25088d82a2fe15a",
+      "english": "Phone Number",
+      "translation": "电话号码"
+    },
+    {
+      "language": "zh-CN",
+      "key": "t3d1202fa82f26be0",
+      "english": "Country code",
+      "translation": "国家/地区代码"
+    },
+    {
+      "language": "zh-CN",
+      "key": "t6414288edfb967d2",
+      "english": "Enter phone number",
+      "translation": "请输入电话号码"
+    },
+    {
+      "language": "zh-CN",
+      "key": "tf027257d1b7452a5",
+      "english": "Please enter a valid phone number.",
+      "translation": "请输入有效的电话号码。"
+    },
+    {
+      "language": "zh-TW",
+      "key": "tf25088d82a2fe15a",
+      "english": "Phone Number",
+      "translation": "電話號碼"
+    },
+    {
+      "language": "zh-TW",
+      "key": "t3d1202fa82f26be0",
+      "english": "Country code",
+      "translation": "國家／地區代碼"
+    },
+    {
+      "language": "zh-TW",
+      "key": "t6414288edfb967d2",
+      "english": "Enter phone number",
+      "translation": "請輸入電話號碼"
+    },
+    {
+      "language": "zh-TW",
+      "key": "tf027257d1b7452a5",
+      "english": "Please enter a valid phone number.",
+      "translation": "請輸入有效的電話號碼。"
+    },
+    {
+      "language": "ja",
+      "key": "tf25088d82a2fe15a",
+      "english": "Phone Number",
+      "translation": "電話番号"
+    },
+    {
+      "language": "ja",
+      "key": "t3d1202fa82f26be0",
+      "english": "Country code",
+      "translation": "国番号"
+    },
+    {
+      "language": "ja",
+      "key": "t6414288edfb967d2",
+      "english": "Enter phone number",
+      "translation": "電話番号を入力してください"
+    },
+    {
+      "language": "ja",
+      "key": "tf027257d1b7452a5",
+      "english": "Please enter a valid phone number.",
+      "translation": "有効な電話番号を入力してください。"
+    },
+    {
+      "language": "pt",
+      "key": "tf25088d82a2fe15a",
+      "english": "Phone Number",
+      "translation": "Número de telefone"
+    },
+    {
+      "language": "pt",
+      "key": "t3d1202fa82f26be0",
+      "english": "Country code",
+      "translation": "Código do país"
+    },
+    {
+      "language": "pt",
+      "key": "t6414288edfb967d2",
+      "english": "Enter phone number",
+      "translation": "Introduza o número de telefone"
+    },
+    {
+      "language": "pt",
+      "key": "tf027257d1b7452a5",
+      "english": "Please enter a valid phone number.",
+      "translation": "Introduza um número de telefone válido."
+    },
+    {
+      "language": "ru",
+      "key": "tf25088d82a2fe15a",
+      "english": "Phone Number",
+      "translation": "Номер телефона"
+    },
+    {
+      "language": "ru",
+      "key": "t3d1202fa82f26be0",
+      "english": "Country code",
+      "translation": "Код страны"
+    },
+    {
+      "language": "ru",
+      "key": "t6414288edfb967d2",
+      "english": "Enter phone number",
+      "translation": "Введите номер телефона"
+    },
+    {
+      "language": "ru",
+      "key": "tf027257d1b7452a5",
+      "english": "Please enter a valid phone number.",
+      "translation": "Введите действительный номер телефона."
+    }
+  ]
+}
