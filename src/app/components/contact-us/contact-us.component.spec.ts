@@ -234,7 +234,10 @@ describe('Contact form rendered controls', () => {
     picker.dispatchEvent(new MouseEvent('mousedown', {bubbles:true})); fixture.detectChanges();
     expect(page.querySelector('ng-dropdown-panel')).not.toBeNull();
     fixture.componentInstance.contactForm.patchValue({phoneCountry:'IN'}); fixture.detectChanges();
-    expect(page.querySelector('.country-selected')?.textContent).toContain('IN +91');
+    expect(page.querySelector('.country-selected')?.textContent?.trim()).toBe('+91');
+    expect(getComputedStyle(page.querySelector('ng-select .ng-placeholder')!).display).toBe('none');
+    fixture.componentInstance.contactForm.patchValue({phoneCountry:''}); fixture.detectChanges();
+    expect(getComputedStyle(page.querySelector('ng-select .ng-placeholder')!).display).not.toBe('none');
   });
 
   it('enables submission only after the actual required controls are valid', () => {

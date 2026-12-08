@@ -99,6 +99,7 @@ button {
   .ng-select-container { min-height:42px; height:100%; align-items:center; border:0; border-radius:0; color:#fff; background:transparent; box-shadow:none; }
   .ng-value-container { min-height:42px; align-items:center; padding-left:10px; }
   .ng-placeholder { color:#e3e7e3; }
+  &.country-chosen .ng-placeholder { display:none !important; }
   .ng-input { top:50% !important; transform:translateY(-50%); padding-left:10px !important; padding-right:22px !important; }
   .ng-input > input { color:#fff; font-size:14px; }
   .country-selected { font-size:13px; white-space:nowrap; }
