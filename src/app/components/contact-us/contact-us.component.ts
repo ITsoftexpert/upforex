@@ -1,4 +1,5 @@
-import { Component, OnDestroy } from '@angular/core';
+import { TranslateService } from '@ngx-translate/core';
+import { Component, OnDestroy, Optional } from '@angular/core';
 import { HttpErrorResponse } from '@angular/common/http';
 import { FormControl, FormGroup, Validators } from '@angular/forms';
 import { ReCaptchaV3Service } from 'ng-recaptcha-2';
@@ -26,14 +27,28 @@ export class ContactUsComponent implements OnDestroy {
     private mailService: SendmailService,
     private toastr: ToastrService,
     private store: Store,
-    private recaptchaV3Service: ReCaptchaV3Service
+    private recaptchaV3Service: ReCaptchaV3Service,
+    @Optional() private translations?: TranslateService
   ) {
     this.s3URL = this.store.s3BaseUrl();
   }
 
   buttonName = 'Send Message';
   isLoading = false;
-  readonly phoneCountries = PHONE_COUNTRIES;
+  private countryLanguage = '';
+  private localizedCountries: {iso2: string; callingCode: string; name: string; searchLabel: string}[] = [];
+  get countryOptions() {
+    const language = this.translations?.currentLang || 'en';
+    if (this.countryLanguage !== language) {
+      const names = new Intl.DisplayNames([language], {type: 'region'});
+      this.localizedCountries = PHONE_COUNTRIES.map(country => {
+        const name = names.of(country.iso2) || country.iso2;
+        return {...country, name, searchLabel: `${name} ${country.iso2} ${country.callingCode}`};
+      }).sort((a, b) => a.name.localeCompare(b.name, language));
+      this.countryLanguage = language;
+    }
+    return this.localizedCountries;
+  }
   contactForm: FormGroup = new FormGroup({
     fullName: new FormControl('', [Validators.required, Validators.pattern(/\S/)]),
     email: new FormControl('', [Validators.required, Validators.email]),

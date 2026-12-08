@@ -1,3 +1,4 @@
+import { NgSelectModule } from '@ng-select/ng-select';
 import { CommonModule } from '@angular/common';
 import { ReactiveFormsModule } from '@angular/forms';
 import { NO_ERRORS_SCHEMA, Pipe, PipeTransform } from '@angular/core';
@@ -208,7 +209,7 @@ describe('Contact form rendered controls', () => {
     recaptcha = jasmine.createSpyObj('ReCaptchaV3Service', ['execute']);
     recaptcha.execute.and.returnValue(new Subject<string>());
     TestBed.configureTestingModule({
-      imports: [CommonModule, ReactiveFormsModule], declarations: [ContactUsComponent, ContactTestLocalizePipe],
+      imports: [CommonModule, ReactiveFormsModule, NgSelectModule], declarations: [ContactUsComponent, ContactTestLocalizePipe],
       schemas: [NO_ERRORS_SCHEMA], providers: [
         { provide: ReCaptchaV3Service, useValue: recaptcha },
         { provide: SendmailService, useValue: jasmine.createSpyObj('mail', ['sendMail']) },
@@ -222,14 +223,18 @@ describe('Contact form rendered controls', () => {
 
   it('renders required name, email, phone and country-code controls using the existing form', () => {
     const page: HTMLElement = fixture.nativeElement;
-    for (const id of ['full-name', 'email', 'phone', 'phone-country']) expect(page.querySelector('#' + id)?.hasAttribute('required')).toBeTrue();
+    for (const id of ['full-name', 'email', 'phone']) expect(page.querySelector('#' + id)?.hasAttribute('required')).toBeTrue();
     expect(page.querySelector<HTMLInputElement>('#phone')?.type).toBe('tel');
     expect(page.querySelector<HTMLInputElement>('#phone')?.autocomplete).toBe('tel-national');
-    const options = Array.from(page.querySelectorAll<HTMLOptionElement>('#phone-country option'));
-    expect(options.length).toBe(246);
-    expect(options.find(option => option.value === 'IN')?.label).toBe('IN (+91)');
-    expect(options.find(option => option.value === 'AE')?.label).toBe('AE (+971)');
-    expect(options.find(option => option.value === 'US')?.label).toBe('US (+1)');
+    expect(page.querySelector('ng-select')?.hasAttribute('required')).toBeTrue();
+    expect(page.querySelector('ng-select .ng-placeholder')?.textContent).toContain('Country');
+    expect(fixture.componentInstance.countryOptions.length).toBe(245);
+    expect(fixture.componentInstance.countryOptions.find(option => option.iso2 === 'IN')?.name).toBe('India');
+    const picker = page.querySelector<HTMLElement>('ng-select .ng-select-container')!;
+    picker.dispatchEvent(new MouseEvent('mousedown', {bubbles:true})); fixture.detectChanges();
+    expect(page.querySelector('ng-dropdown-panel')).not.toBeNull();
+    fixture.componentInstance.contactForm.patchValue({phoneCountry:'IN'}); fixture.detectChanges();
+    expect(page.querySelector('.country-selected')?.textContent).toContain('IN +91');
   });
 
   it('enables submission only after the actual required controls are valid', () => {
@@ -246,7 +251,7 @@ describe('Updated contact catalog cache revision', () => {
     TestBed.configureTestingModule({ imports: [HttpClientTestingModule] });
     const loader = TestBed.inject(NativePageLoader), http = TestBed.inject(HttpTestingController);
     const contact = loader.load('hi', '/contact-us');
-    http.expectOne('/assets/i18n/native/' + NATIVE_I18N_VERSION + '/hi/' + contentKey('/contact-us') + '.json?v=phone-20261208').flush({ __nativeI18nVersion: NATIVE_I18N_VERSION, __nativePage: '/contact-us', __nativeSourceKeys: [], COPY: {} });
+    http.expectOne('/assets/i18n/native/' + NATIVE_I18N_VERSION + '/hi/' + contentKey('/contact-us') + '.json?v=country-ui-20261208').flush({ __nativeI18nVersion: NATIVE_I18N_VERSION, __nativePage: '/contact-us', __nativeSourceKeys: [], COPY: {} });
     await contact;
     const other = loader.load('hi', '/about-us');
     http.expectOne('/assets/i18n/native/' + NATIVE_I18N_VERSION + '/hi/' + contentKey('/about-us') + '.json').flush({ __nativeI18nVersion: NATIVE_I18N_VERSION, __nativePage: '/about-us', __nativeSourceKeys: [], COPY: {} });

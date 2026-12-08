@@ -88,3 +88,30 @@ button {
   transition: all 0.3s ease-in-out;
   font-weight: 700;
 }
+
+// Keep the popup local to this form, below the field and within the viewport.
+.contact-phone-row { display:flex; min-width:0; border:1px solid #e6e6e6; border-radius:8px; background:#080b09; transition:border-color .15s, box-shadow .15s; }
+.contact-phone-row:focus-within { border-color:#3cff19; box-shadow:0 0 0 3px rgba(60,255,25,.10); }
+.contact-phone-icon { display:flex; align-items:center; justify-content:center; flex:0 0 44px; }
+.contact-phone-input { flex:1; min-width:0; width:100%; padding:10px; border:0; border-radius:0 8px 8px 0; outline:none; color:white; background:transparent; font-size:14px; }
+:host ::ng-deep .contact-country {
+  flex:0 0 126px; width:126px; min-width:0; border-inline:1px solid #424842; position:relative;
+  .ng-select-container { min-height:42px; height:100%; align-items:center; border:0; border-radius:0; color:#fff; background:transparent; box-shadow:none; }
+  .ng-value-container { min-height:42px; align-items:center; padding-left:10px; }
+  .ng-placeholder { color:#e3e7e3; }
+  .ng-input { top:50% !important; transform:translateY(-50%); padding-left:10px !important; padding-right:22px !important; }
+  .ng-input > input { color:#fff; font-size:14px; }
+  .country-selected { font-size:13px; white-space:nowrap; }
+  .ng-arrow-wrapper { width:22px; padding-right:8px; }
+  .ng-arrow { border-color:#a7b4a7 transparent transparent; border-width:5px 4px 0; border-style:solid; }
+  .ng-dropdown-panel { width:min(340px, calc(100vw - 72px)); left:-44px; top:calc(100% + 9px); z-index:1050; padding:6px; border:1px solid #344334; border-radius:10px; background:#131b16; box-shadow:0 12px 30px rgba(0,0,0,.5); }
+  .ng-dropdown-panel-items { max-height:224px; scrollbar-width:thin; scrollbar-color:#4a684a #131b16; }
+  .ng-option { display:flex; align-items:center; justify-content:space-between; gap:12px; min-height:40px; padding:9px 10px; color:#edf3ed; border-radius:6px; font-size:13px; }
+  .country-option-row { display:flex; width:100%; align-items:center; justify-content:space-between; gap:12px; }
+  .ng-option-marked { background:#233926; }
+  .ng-option-selected { background:#294d25; }
+  .country-option-name { overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+  .country-option-name small { color:#92a492; margin-inline-start:4px; font-size:10px; }
+  .country-option-code { color:#79ff61; font-variant-numeric:tabular-nums; white-space:nowrap; }
+}
+@media (max-width:400px) { :host ::ng-deep .contact-country { flex-basis:114px; width:114px; } .contact-phone-icon {flex-basis:38px;} :host ::ng-deep .contact-country .ng-dropdown-panel {left:-38px;} }

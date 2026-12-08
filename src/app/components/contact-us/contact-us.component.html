@@ -109,23 +109,24 @@
           </ng-template>
 
           <label for="phone" class="tw-block tw-mt-6 tw-mb-2 tw-text-lg tw-font-medium tw-text-white">{{ 'Phone Number' | localize }} <span aria-hidden="true">*</span></label>
-          <div class="tw-flex" dir="ltr">
-            <span class="tw-inline-flex tw-items-center tw-px-3 tw-text-sm tw-border tw-border-e-0 tw-rounded-s-md tw-bg-black">
-              <ng-icon color="#3cff19" name="matPhone" size="22" />
-            </span>
-            <label for="phone-country" class="tw-sr-only">{{ 'Country code' | localize }}</label>
-            <select id="phone-country" name="phoneCountry" formControlName="phoneCountry" required
-              autocomplete="tel-country-code" aria-describedby="phone-error"
-              [attr.aria-invalid]="contactForm.get('phoneCountry')?.touched && contactForm.get('phoneCountry')?.invalid"
-              class="tw-w-28 tw-min-w-0 tw-px-2 tw-text-sm tw-border tw-border-e-0 tw-bg-black tw-text-white tw-outline-none">
-              <option value="">{{ 'Country code' | localize }}</option>
-              <option *ngFor="let country of phoneCountries" [value]="country.iso2" [label]="country.iso2 + ' (' + country.callingCode + ')'">{{ country.callingCode }}</option>
-            </select>
+          <div class="contact-phone-row" dir="ltr">
+            <span class="contact-phone-icon"><ng-icon color="#3cff19" name="matPhone" size="22" /></span>
+            <label for="phone-country" class="tw-sr-only">{{ 'Country' | localize }}</label>
+            <ng-select class="contact-country" labelForId="phone-country" formControlName="phoneCountry" required
+              [items]="countryOptions" bindValue="iso2" bindLabel="searchLabel"
+              [placeholder]="'Country' | localize" [searchable]="true" [clearable]="false"
+              [virtualScroll]="true" dropdownPosition="bottom"
+              [notFoundText]="'Country' | localize" [attr.aria-label]="'Country' | localize">
+              <ng-template ng-label-tmp let-item="item"><span class="country-selected">{{ item.iso2 }} {{ item.callingCode }}</span></ng-template>
+              <ng-template ng-option-tmp let-item="item">
+                <div class="country-option-row"><span class="country-option-name">{{ item.name }} <small>{{ item.iso2 }}</small></span>
+                <span class="country-option-code">{{ item.callingCode }}</span></div>
+              </ng-template>
+            </ng-select>
             <input type="tel" id="phone" name="phone" inputmode="tel" autocomplete="tel-national" required maxlength="32"
               formControlName="phone" aria-describedby="phone-error"
               [attr.aria-invalid]="contactForm.get('phone')?.touched && (contactForm.get('phone')?.invalid || contactForm.hasError('phoneInvalid'))"
-              [attr.placeholder]="'Enter phone number' | localize"
-              class="tw-rounded-none tw-outline-none tw-text-white tw-rounded-e-lg tw-border tw-block tw-flex-1 tw-min-w-0 tw-w-full tw-text-sm tw-p-2.5 tw-bg-black" />
+              [attr.placeholder]="'Enter phone number' | localize" class="contact-phone-input" />
           </div>
           <p id="phone-error" class="tw-mt-2 tw-text-sm tw-font-semibold tw-text-red-600" aria-live="polite">
             <ng-container *ngIf="(contactForm.get('phoneCountry')?.touched || contactForm.get('phone')?.touched) && (contactForm.get('phoneCountry')?.hasError('required') || contactForm.get('phone')?.hasError('required')); else phoneFormatError">

@@ -1,3 +1,4 @@
+import { NgSelectModule } from '@ng-select/ng-select';
 import { NgModule } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { ComponentsRoutingModule } from './components-routing.module';
@@ -87,6 +88,7 @@ import { SingaporeForexComponent } from './country-pages/singapore-forex/singapo
     ReactiveFormsModule,
     CommonModules,
     NgbCarouselModule,
+    NgSelectModule,
   ],
 })
 export class ComponentsModule {}

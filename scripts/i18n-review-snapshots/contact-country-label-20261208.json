@@ -1,0 +1,66 @@
+{
+  "method": "assistant-reviewed-form-label",
+  "humanReviewed": false,
+  "rows": [
+    {
+      "language": "hi",
+      "key": "t04f4fe71dbabc50d",
+      "english": "Country",
+      "translation": "देश"
+    },
+    {
+      "language": "ar",
+      "key": "t04f4fe71dbabc50d",
+      "english": "Country",
+      "translation": "الدولة"
+    },
+    {
+      "language": "fr",
+      "key": "t04f4fe71dbabc50d",
+      "english": "Country",
+      "translation": "Pays"
+    },
+    {
+      "language": "es",
+      "key": "t04f4fe71dbabc50d",
+      "english": "Country",
+      "translation": "País"
+    },
+    {
+      "language": "de",
+      "key": "t04f4fe71dbabc50d",
+      "english": "Country",
+      "translation": "Land"
+    },
+    {
+      "language": "zh-CN",
+      "key": "t04f4fe71dbabc50d",
+      "english": "Country",
+      "translation": "国家/地区"
+    },
+    {
+      "language": "zh-TW",
+      "key": "t04f4fe71dbabc50d",
+      "english": "Country",
+      "translation": "國家／地區"
+    },
+    {
+      "language": "ja",
+      "key": "t04f4fe71dbabc50d",
+      "english": "Country",
+      "translation": "国"
+    },
+    {
+      "language": "pt",
+      "key": "t04f4fe71dbabc50d",
+      "english": "Country",
+      "translation": "País"
+    },
+    {
+      "language": "ru",
+      "key": "t04f4fe71dbabc50d",
+      "english": "Country",
+      "translation": "Страна"
+    }
+  ]
+}

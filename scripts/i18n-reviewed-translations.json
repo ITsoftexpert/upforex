@@ -4150,6 +4150,15 @@
       "reviewSnapshot": "scripts/i18n-review-snapshots/contact-phone-labels-20261208.json",
       "reviewSnapshotSha256": "bda964e917e8ba3b6d8e2904f8fb20e0f2d64ca4c17ab8f705c9a9aec6d740d6",
       "note": "Form label or validation instruction only; preserves the exact English meaning."
+    },
+    "t04f4fe71dbabc50d": {
+      "english": "Country",
+      "translation": "देश",
+      "reviewed": true,
+      "humanReviewed": false,
+      "reviewMethod": "assistant-reviewed-form-label",
+      "reviewSnapshot": "scripts/i18n-review-snapshots/contact-country-label-20261208.json",
+      "reviewSnapshotSha256": "e371c4974ad20d147111cdba45e454268bb3fa9be74c8617be9c01d66d646db3"
     }
   },
   "ar": {
@@ -12245,6 +12254,15 @@
       "reviewSnapshot": "scripts/i18n-review-snapshots/contact-phone-labels-20261208.json",
       "reviewSnapshotSha256": "bda964e917e8ba3b6d8e2904f8fb20e0f2d64ca4c17ab8f705c9a9aec6d740d6",
       "note": "Form label or validation instruction only; preserves the exact English meaning."
+    },
+    "t04f4fe71dbabc50d": {
+      "english": "Country",
+      "translation": "الدولة",
+      "reviewed": true,
+      "humanReviewed": false,
+      "reviewMethod": "assistant-reviewed-form-label",
+      "reviewSnapshot": "scripts/i18n-review-snapshots/contact-country-label-20261208.json",
+      "reviewSnapshotSha256": "e371c4974ad20d147111cdba45e454268bb3fa9be74c8617be9c01d66d646db3"
     }
   },
   "zh-CN": {
@@ -38981,6 +38999,15 @@
       "reviewSnapshot": "scripts/i18n-review-snapshots/contact-phone-labels-20261208.json",
       "reviewSnapshotSha256": "bda964e917e8ba3b6d8e2904f8fb20e0f2d64ca4c17ab8f705c9a9aec6d740d6",
       "note": "Form label or validation instruction only; preserves the exact English meaning."
+    },
+    "t04f4fe71dbabc50d": {
+      "english": "Country",
+      "translation": "国家/地区",
+      "reviewed": true,
+      "humanReviewed": false,
+      "reviewMethod": "assistant-reviewed-form-label",
+      "reviewSnapshot": "scripts/i18n-review-snapshots/contact-country-label-20261208.json",
+      "reviewSnapshotSha256": "e371c4974ad20d147111cdba45e454268bb3fa9be74c8617be9c01d66d646db3"
     }
   },
   "fr": {
@@ -54569,6 +54596,15 @@
       "reviewSnapshot": "scripts/i18n-review-snapshots/contact-phone-labels-20261208.json",
       "reviewSnapshotSha256": "bda964e917e8ba3b6d8e2904f8fb20e0f2d64ca4c17ab8f705c9a9aec6d740d6",
       "note": "Form label or validation instruction only; preserves the exact English meaning."
+    },
+    "t04f4fe71dbabc50d": {
+      "english": "Country",
+      "translation": "Pays",
+      "reviewed": true,
+      "humanReviewed": false,
+      "reviewMethod": "assistant-reviewed-form-label",
+      "reviewSnapshot": "scripts/i18n-review-snapshots/contact-country-label-20261208.json",
+      "reviewSnapshotSha256": "e371c4974ad20d147111cdba45e454268bb3fa9be74c8617be9c01d66d646db3"
     }
   },
   "es": {
@@ -77798,6 +77834,15 @@
       "reviewSnapshot": "scripts/i18n-review-snapshots/contact-phone-labels-20261208.json",
       "reviewSnapshotSha256": "bda964e917e8ba3b6d8e2904f8fb20e0f2d64ca4c17ab8f705c9a9aec6d740d6",
       "note": "Form label or validation instruction only; preserves the exact English meaning."
+    },
+    "t04f4fe71dbabc50d": {
+      "english": "Country",
+      "translation": "País",
+      "reviewed": true,
+      "humanReviewed": false,
+      "reviewMethod": "assistant-reviewed-form-label",
+      "reviewSnapshot": "scripts/i18n-review-snapshots/contact-country-label-20261208.json",
+      "reviewSnapshotSha256": "e371c4974ad20d147111cdba45e454268bb3fa9be74c8617be9c01d66d646db3"
     }
   },
   "de": {
@@ -90116,6 +90161,15 @@
       "reviewSnapshot": "scripts/i18n-review-snapshots/contact-phone-labels-20261208.json",
       "reviewSnapshotSha256": "bda964e917e8ba3b6d8e2904f8fb20e0f2d64ca4c17ab8f705c9a9aec6d740d6",
       "note": "Form label or validation instruction only; preserves the exact English meaning."
+    },
+    "t04f4fe71dbabc50d": {
+      "english": "Country",
+      "translation": "Land",
+      "reviewed": true,
+      "humanReviewed": false,
+      "reviewMethod": "assistant-reviewed-form-label",
+      "reviewSnapshot": "scripts/i18n-review-snapshots/contact-country-label-20261208.json",
+      "reviewSnapshotSha256": "e371c4974ad20d147111cdba45e454268bb3fa9be74c8617be9c01d66d646db3"
     }
   },
   "zh-TW": {
@@ -102703,6 +102757,15 @@
       "reviewSnapshot": "scripts/i18n-review-snapshots/contact-phone-labels-20261208.json",
       "reviewSnapshotSha256": "bda964e917e8ba3b6d8e2904f8fb20e0f2d64ca4c17ab8f705c9a9aec6d740d6",
       "note": "Form label or validation instruction only; preserves the exact English meaning."
+    },
+    "t04f4fe71dbabc50d": {
+      "english": "Country",
+      "translation": "國家／地區",
+      "reviewed": true,
+      "humanReviewed": false,
+      "reviewMethod": "assistant-reviewed-form-label",
+      "reviewSnapshot": "scripts/i18n-review-snapshots/contact-country-label-20261208.json",
+      "reviewSnapshotSha256": "e371c4974ad20d147111cdba45e454268bb3fa9be74c8617be9c01d66d646db3"
     }
   },
   "ja": {
@@ -127435,6 +127498,15 @@
       "reviewSnapshot": "scripts/i18n-review-snapshots/contact-phone-labels-20261208.json",
       "reviewSnapshotSha256": "bda964e917e8ba3b6d8e2904f8fb20e0f2d64ca4c17ab8f705c9a9aec6d740d6",
       "note": "Form label or validation instruction only; preserves the exact English meaning."
+    },
+    "t04f4fe71dbabc50d": {
+      "english": "Country",
+      "translation": "国",
+      "reviewed": true,
+      "humanReviewed": false,
+      "reviewMethod": "assistant-reviewed-form-label",
+      "reviewSnapshot": "scripts/i18n-review-snapshots/contact-country-label-20261208.json",
+      "reviewSnapshotSha256": "e371c4974ad20d147111cdba45e454268bb3fa9be74c8617be9c01d66d646db3"
     }
   },
   "pt": {
@@ -146037,6 +146109,15 @@
       "reviewSnapshot": "scripts/i18n-review-snapshots/contact-phone-labels-20261208.json",
       "reviewSnapshotSha256": "bda964e917e8ba3b6d8e2904f8fb20e0f2d64ca4c17ab8f705c9a9aec6d740d6",
       "note": "Form label or validation instruction only; preserves the exact English meaning."
+    },
+    "t04f4fe71dbabc50d": {
+      "english": "Country",
+      "translation": "País",
+      "reviewed": true,
+      "humanReviewed": false,
+      "reviewMethod": "assistant-reviewed-form-label",
+      "reviewSnapshot": "scripts/i18n-review-snapshots/contact-country-label-20261208.json",
+      "reviewSnapshotSha256": "e371c4974ad20d147111cdba45e454268bb3fa9be74c8617be9c01d66d646db3"
     }
   },
   "ru": {
@@ -159816,6 +159897,15 @@
       "reviewSnapshot": "scripts/i18n-review-snapshots/contact-phone-labels-20261208.json",
       "reviewSnapshotSha256": "bda964e917e8ba3b6d8e2904f8fb20e0f2d64ca4c17ab8f705c9a9aec6d740d6",
       "note": "Form label or validation instruction only; preserves the exact English meaning."
+    },
+    "t04f4fe71dbabc50d": {
+      "english": "Country",
+      "translation": "Страна",
+      "reviewed": true,
+      "humanReviewed": false,
+      "reviewMethod": "assistant-reviewed-form-label",
+      "reviewSnapshot": "scripts/i18n-review-snapshots/contact-country-label-20261208.json",
+      "reviewSnapshotSha256": "e371c4974ad20d147111cdba45e454268bb3fa9be74c8617be9c01d66d646db3"
     }
   }
 }
