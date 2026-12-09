@@ -1,0 +1,559 @@
+{
+  "jenkinsCore": "2.503",
+  "javaMajor": 17,
+  "source": "Official Jenkins plugin version metadata; dependency versions validated by Jenkins VersionNumber",
+  "plugins": [
+    {
+      "name": "ant",
+      "version": "513.vde9e7b_a_0da_0f",
+      "requiredCore": "2.479.1",
+      "sha256Base64": "q9ofJ3pDEf7SrDBXpMmwb2MTwvC0i04lclb6mpqOQ/s="
+    },
+    {
+      "name": "antisamy-markup-formatter",
+      "version": "173.v680e3a_b_69ff3",
+      "requiredCore": "2.479.1",
+      "sha256Base64": "KbR2V5fybERXSicy3fnX2Y6gKDKVNSSX3Z7vhK7QEC8="
+    },
+    {
+      "name": "apache-httpcomponents-client-4-api",
+      "version": "4.5.14-269.vfa_2321039a_83",
+      "requiredCore": "2.479.1",
+      "sha256Base64": "zqL2HMcokLli/Ut2fDF3jGyzABW0qHWLTCa2LlHKlTM="
+    },
+    {
+      "name": "asm-api",
+      "version": "9.11.1-226.vff833a_e4c58e",
+      "requiredCore": "2.492.3",
+      "sha256Base64": "ujFf5ye+AxHNURUgWgmiq7VQtzKHzE7gevX372UC8fg="
+    },
+    {
+      "name": "bootstrap5-api",
+      "version": "5.3.8-890.v1c5cf4fa_178e",
+      "requiredCore": "2.496",
+      "sha256Base64": "P2Qbq8bffGwISmOJ0zqj2i94eA9LP2jLr7Ipn5AUYPc="
+    },
+    {
+      "name": "bouncycastle-api",
+      "version": "2.30.1.86.2-310.v4655f6742752",
+      "requiredCore": "2.479.1",
+      "sha256Base64": "V8xc8Vhfmo8pxaHjmF8H2s5dU1lUXXiOcuyqNjZRWlg="
+    },
+    {
+      "name": "branch-api",
+      "version": "2.1214.v3f652804588d",
+      "requiredCore": "2.479.1",
+      "sha256Base64": "rThNgYowHESmNOKiOmcW6I9h056xomEKVQvmnSyussk="
+    },
+    {
+      "name": "build-timeout",
+      "version": "1.37",
+      "requiredCore": "2.479.1",
+      "sha256Base64": "iiBHrQ93ULFt44kQKnK8A0HNeFP70MDL04eRuYzSeUg="
+    },
+    {
+      "name": "caffeine-api",
+      "version": "3.3.1-214.v18eb_56b_34920",
+      "requiredCore": "2.479.1",
+      "sha256Base64": "do7QV3TxLYW/js/11QnwN4ENE1nei0+xOFYk9vVHyQs="
+    },
+    {
+      "name": "checks-api",
+      "version": "367.v18b_7f530e54a_",
+      "requiredCore": "2.479.3",
+      "sha256Base64": "6UmQtL2qf+N1TYl6BFLC0Hm0WNif/XxNZlZQ+WorHFY="
+    },
+    {
+      "name": "cloudbees-folder",
+      "version": "6.1026.ve06dfa_cf31c3",
+      "requiredCore": "2.479.1",
+      "sha256Base64": "7yhV6ydIgpuW4b1Lpi1BQwPiZkvlkN6h4ZUzRGk3LNo="
+    },
+    {
+      "name": "commons-lang3-api",
+      "version": "3.21.0-122.v6a_ea_4fd34049",
+      "requiredCore": "2.479.3",
+      "sha256Base64": "TWGU+NOz8raSZPBAP+WlGEYjakH042P2quRfgvd2Flc="
+    },
+    {
+      "name": "commons-text-api",
+      "version": "1.15.0-218.va_61573470393",
+      "requiredCore": "2.479.3",
+      "sha256Base64": "riq9+VdpT0qjm5ugtTntq8OE89ondVGHnjT/si+xN2Q="
+    },
+    {
+      "name": "config-file-provider",
+      "version": "988.v0461fcc2b_9d1",
+      "requiredCore": "2.479.1",
+      "sha256Base64": "cHp74ei/IEj0hLSmAZWs6CqKm6Ow/Zt+eYfB9qnm06I="
+    },
+    {
+      "name": "credentials",
+      "version": "1453.v9b_a_29777a_b_fd",
+      "requiredCore": "2.479.1",
+      "sha256Base64": "Ln5jMAwVRKwo2ASSj2W23JSNMw3E8GEa4UuMGjtPXLo="
+    },
+    {
+      "name": "credentials-binding",
+      "version": "728.v902a_273b_8947",
+      "requiredCore": "2.479.3",
+      "sha256Base64": "vX0aGH41yOK2YZzVDy+MXSiq/E74/Z3lcvss+kZPRm0="
+    },
+    {
+      "name": "dark-theme",
+      "version": "524.vd675b_22b_30cb_",
+      "requiredCore": "2.479.1",
+      "sha256Base64": "IXgZMseOtQknrwCmYHFvWVkgoAG/JMTY3GQVgEKhBpY="
+    },
+    {
+      "name": "display-url-api",
+      "version": "2.209.v582ed814ff2f",
+      "requiredCore": "2.479",
+      "sha256Base64": "QTB1+Vu5N2lwil1NZgykVPEABfEK8m9SE/eI6XUOaCU="
+    },
+    {
+      "name": "durable-task",
+      "version": "587.v84b_877235b_45",
+      "requiredCore": "2.479.1",
+      "sha256Base64": "9Epdhldn+/izfGjJ9/9fomrnaWR4Tx4uQmrF4ta5ObQ="
+    },
+    {
+      "name": "echarts-api",
+      "version": "5.6.0-2",
+      "requiredCore": "2.479.3",
+      "sha256Base64": "JKnPKxaWUZViGN+sHfZVPasQmbkLiZbP4B1Iinpk7/o="
+    },
+    {
+      "name": "eddsa-api",
+      "version": "0.3.0.1-19.vc432d923e5ee",
+      "requiredCore": "2.479.1",
+      "sha256Base64": "NcfeyywIrMuWp6TVTKx9CvZxPCQhkhQtrVbOxQlJFDo="
+    },
+    {
+      "name": "email-ext",
+      "version": "1876.v28d8d38315b_d",
+      "requiredCore": "2.479.1",
+      "sha256Base64": "wPxrNLEz/SyNKT2dApM89BDF03/O7KKafDUfaS2AYWg="
+    },
+    {
+      "name": "font-awesome-api",
+      "version": "7.0.1-859.v128d3a_efb_6e5",
+      "requiredCore": "2.479.3",
+      "sha256Base64": "x3JUx7djWtPGUNL02TrKAY9rkvRFjsfXaD1w1eCWNDk="
+    },
+    {
+      "name": "git",
+      "version": "5.7.0",
+      "requiredCore": "2.479.1",
+      "sha256Base64": "IPcSG3z9odMbDER7PjWY3J5fBP1f5+nnhBIqSWwuXOo="
+    },
+    {
+      "name": "git-client",
+      "version": "6.1.2",
+      "requiredCore": "2.479.1",
+      "sha256Base64": "h3ZCQi55JHlWv44M6FcTKiumChSC+ugit2mjIzxIT0k="
+    },
+    {
+      "name": "github",
+      "version": "1.42.0",
+      "requiredCore": "2.479.1",
+      "sha256Base64": "6o8RKN5UgUrWq4dAMyHIAFhq954BNWAtcfMVbVb9pkA="
+    },
+    {
+      "name": "github-api",
+      "version": "1.321-486.vd7fa_ef919b_48",
+      "requiredCore": "2.479.1",
+      "sha256Base64": "NbKkaNlDUP/IvMpdR4cjB2tF0wgdJcN5byqUzlwpDUA="
+    },
+    {
+      "name": "github-branch-source",
+      "version": "1815.v9152b_2ff7a_1b_",
+      "requiredCore": "2.479.1",
+      "sha256Base64": "0av9SdYIcK8M8ytRsq2UNiYv+S5JbN0ZHAn6gGkXBQ0="
+    },
+    {
+      "name": "gradle",
+      "version": "2.14.1",
+      "requiredCore": "2.440.3",
+      "sha256Base64": "T4uRmPhUyjN+kXX4LOaa0uZ0SP/FTdKfFsH7bepJ81Q="
+    },
+    {
+      "name": "gson-api",
+      "version": "2.12.1-113.v347686d6729f",
+      "requiredCore": "2.479.1",
+      "sha256Base64": "gx1cy0CPX2RusI+j3EzhaVj8xy2jwn7SsachZCh5Uk0="
+    },
+    {
+      "name": "instance-identity",
+      "version": "203.v15e81a_1b_7a_38",
+      "requiredCore": "2.479.3",
+      "sha256Base64": "3ysyBaYXckjxKylGUKYEBfZbos1QPKlZmy3LcsHeUBg="
+    },
+    {
+      "name": "ionicons-api",
+      "version": "88.va_4187cb_eddf1",
+      "requiredCore": "2.479.1",
+      "sha256Base64": "LW6kClh1cr0Nv2AFDwpsBGjmbxKzXzymXN/OUEQN+m8="
+    },
+    {
+      "name": "jackson2-api",
+      "version": "2.18.3-402.v74c4eb_f122b_2",
+      "requiredCore": "2.479.1",
+      "sha256Base64": "fKLWh1TES3nIE3+2DfPIm5uctCNCpCR3sbJtvkeQMng="
+    },
+    {
+      "name": "jakarta-activation-api",
+      "version": "2.1.3-2",
+      "requiredCore": "2.479.1",
+      "sha256Base64": "eEiHqVSG39w3wx+3pnU5/S7VX89fDRPM8wBIjit3Z1M="
+    },
+    {
+      "name": "jakarta-mail-api",
+      "version": "2.1.3-2",
+      "requiredCore": "2.479.1",
+      "sha256Base64": "he0ykl2eSspPfiO3PGHHyaZDoKzPF/m98/QjhSF+NMI="
+    },
+    {
+      "name": "javax-activation-api",
+      "version": "1.2.0-8",
+      "requiredCore": "2.479.1",
+      "sha256Base64": "6W6IxS7fB7oA+0WybMQRp6lfo9RJGqoaXTZjdmWIBWA="
+    },
+    {
+      "name": "jaxb",
+      "version": "2.3.9-133.vb_ec76a_73f706",
+      "requiredCore": "2.479.1",
+      "sha256Base64": "Yu3fd3XltymEGpaXYlzNGlE051TMR2oAmLU7ZOBZHug="
+    },
+    {
+      "name": "jjwt-api",
+      "version": "0.11.5-120.v0268cf544b_89",
+      "requiredCore": "2.479.1",
+      "sha256Base64": "yIvL11c8yzHtnYGe4mEesBnXM6nVHNG3CtU6Yar1JIk="
+    },
+    {
+      "name": "joda-time-api",
+      "version": "2.13.1-115.va_6b_5f8efb_1d8",
+      "requiredCore": "2.479.1",
+      "sha256Base64": "Yqu/PmM8lMtpM0E0qpC4ZQ9ZoSM8dvV5+D2dQFpYG1c="
+    },
+    {
+      "name": "jquery3-api",
+      "version": "3.7.1-3",
+      "requiredCore": "2.479.3",
+      "sha256Base64": "GCPzKJUBO4x1rfqXUmVIKWihKq12jHHGa2mWCpblKjQ="
+    },
+    {
+      "name": "json-api",
+      "version": "20250107-125.v28b_a_ffa_eb_f01",
+      "requiredCore": "2.479.1",
+      "sha256Base64": "cayRWGI8onA89Aj5DMPYxaoYBvrKsJZCIBSNEniG6jg="
+    },
+    {
+      "name": "json-path-api",
+      "version": "2.9.0-148.v22a_7ffe323ce",
+      "requiredCore": "2.479.1",
+      "sha256Base64": "k/zB9GtsKS38RlrkXwlNXg63rTemCpl2rUPw9LW1WZE="
+    },
+    {
+      "name": "junit",
+      "version": "1319.v000471ca_e5e2",
+      "requiredCore": "2.479.1",
+      "sha256Base64": "Wa+Ma3m/BuHqI+eJYDXrsjgQ16dy8q5hLh2b4Gm1K0w="
+    },
+    {
+      "name": "ldap",
+      "version": "780.vcb_33c9a_e4332",
+      "requiredCore": "2.479.1",
+      "sha256Base64": "5bI6jDWn3+IzSl5Q/C8pyLPRAdFG79qQi17vWw4VDPw="
+    },
+    {
+      "name": "mailer",
+      "version": "489.vd4b_25144138f",
+      "requiredCore": "2.479",
+      "sha256Base64": "HYNv4wxlFfORj5UdEqT0qtHZEI7qoFn/i+quXkRSfaA="
+    },
+    {
+      "name": "matrix-auth",
+      "version": "3.2.5",
+      "requiredCore": "2.479.1",
+      "sha256Base64": "UDEm8247za6oUFvpRFLCPdvlrwWFuS5u2Cv+oVztKsA="
+    },
+    {
+      "name": "matrix-project",
+      "version": "847.v88a_f90ff9f20",
+      "requiredCore": "2.479.1",
+      "sha256Base64": "9KSurfUOLoZJKHPLX/NfEVvSs8bx6bwiezc8JJpkJRE="
+    },
+    {
+      "name": "metrics",
+      "version": "4.2.21-464.vc9fa_a_0d6265d",
+      "requiredCore": "2.479.1",
+      "sha256Base64": "Pyvnh79QXJepLpHEMROdmAD0AdUKfRWzo6JfA5VDJz4="
+    },
+    {
+      "name": "mina-sshd-api-common",
+      "version": "2.14.0-143.v2b_362fc39576",
+      "requiredCore": "2.426.3",
+      "sha256Base64": "fjdx0wKptP9/hP7bYgiBc6LNB+Dx9nmtmiz0RcWmW2U="
+    },
+    {
+      "name": "mina-sshd-api-core",
+      "version": "2.14.0-143.v2b_362fc39576",
+      "requiredCore": "2.426.3",
+      "sha256Base64": "I10PYCvls54/U/YOJedDe6fho2oRYShRMmmfMSEKHUU="
+    },
+    {
+      "name": "nodejs",
+      "version": "1.6.6",
+      "requiredCore": "2.479.3",
+      "sha256Base64": "DfP8AdvWR6Tm1xaS9AExYFB/H42VTB1ijuBpS07FWEw="
+    },
+    {
+      "name": "okhttp-api",
+      "version": "4.11.0-183.va_87fc7a_89810",
+      "requiredCore": "2.479.1",
+      "sha256Base64": "ou2b139wmDVftH5sH3YNGRC2wsSZhCVHnLbZ7t2CPFs="
+    },
+    {
+      "name": "pam-auth",
+      "version": "1.12",
+      "requiredCore": "2.479.1",
+      "sha256Base64": "4Q9l6TO1Uek/JA1bw0B2zQgduSZrGGYdSGL/1slmDoU="
+    },
+    {
+      "name": "pipeline-build-step",
+      "version": "557.v95d96f77b_2b_8",
+      "requiredCore": "2.479.1",
+      "sha256Base64": "1fky/BQBMvCanDa+DGHf17jMaXJz4I3bRKu383/GAFE="
+    },
+    {
+      "name": "pipeline-github-lib",
+      "version": "65.v203688e7727e",
+      "requiredCore": "2.479.1",
+      "sha256Base64": "xiF25hI79ORhGhlPwZGjw5/Vy2c9M4LMAi670tzN/i0="
+    },
+    {
+      "name": "pipeline-graph-analysis",
+      "version": "235.vb_a_a_36b_f248c2",
+      "requiredCore": "2.479.1",
+      "sha256Base64": "EkaleFUZONzxS6nZFn8M3cwYh6TkUsA/YlSFOotMgFM="
+    },
+    {
+      "name": "pipeline-graph-view",
+      "version": "423.v765c49ca_da_3f",
+      "requiredCore": "2.479.1",
+      "sha256Base64": "R1hVNvbhQSmc/5dG55aHdova5Aq3/WpnssX9yGxakrc="
+    },
+    {
+      "name": "pipeline-groovy-lib",
+      "version": "752.vdddedf804e72",
+      "requiredCore": "2.479.1",
+      "sha256Base64": "7RUNCNrNZ6vuu5CpmW7OuOJhDdtUSt/VcUjQcp65l9w="
+    },
+    {
+      "name": "pipeline-input-step",
+      "version": "517.vf8e782ee645c",
+      "requiredCore": "2.479.1",
+      "sha256Base64": "U0oCyx3PuFnm7Ws7cVD0n7ZvDX23U1NS9ucstx0lsJk="
+    },
+    {
+      "name": "pipeline-milestone-step",
+      "version": "127.vb_52887ca_3b_6d",
+      "requiredCore": "2.479.1",
+      "sha256Base64": "ip89ALJPknMkoiXbtKWPoXRmoWKclTpjbGWdvVaAlDk="
+    },
+    {
+      "name": "pipeline-model-api",
+      "version": "2.2247.va_423189a_7dff",
+      "requiredCore": "2.479.3",
+      "sha256Base64": "DV5Zp1vpZhtArlMSGXPQDFLE6a4ipFRcdMVbKNqYqhk="
+    },
+    {
+      "name": "pipeline-model-definition",
+      "version": "2.2247.va_423189a_7dff",
+      "requiredCore": "2.479.3",
+      "sha256Base64": "hDqcDNrzW7WeVfUHtEUW5jYVTl/eWk84KcwH+Gttkt0="
+    },
+    {
+      "name": "pipeline-model-extensions",
+      "version": "2.2247.va_423189a_7dff",
+      "requiredCore": "2.479.3",
+      "sha256Base64": "0anFoLwFserS5fsx8dixGMaVuGEIyLkduHK4nngmD9I="
+    },
+    {
+      "name": "pipeline-rest-api",
+      "version": "2.37",
+      "requiredCore": "2.479.1",
+      "sha256Base64": "c9slE67i0jB+1SRhokdlWHTl3Rd9VNfd7AG7X/WClWw="
+    },
+    {
+      "name": "pipeline-stage-step",
+      "version": "322.vecffa_99f371c",
+      "requiredCore": "2.479.1",
+      "sha256Base64": "5O1kOP9gcxVrxCadNiEps0CZoNp/Krsnmy4559wKdco="
+    },
+    {
+      "name": "pipeline-stage-tags-metadata",
+      "version": "2.2247.va_423189a_7dff",
+      "requiredCore": "2.479.3",
+      "sha256Base64": "PC4uC2bdTMGC+Kqo6D39l0W1DiJAdDVWOAGizQJt5uo="
+    },
+    {
+      "name": "pipeline-stage-view",
+      "version": "2.37",
+      "requiredCore": "2.479.1",
+      "sha256Base64": "XIJAgDji66MPR3qoeg8Uo4rOTNOm7c7gz3F0NLxmcm4="
+    },
+    {
+      "name": "plain-credentials",
+      "version": "199.v9f8e1f741799",
+      "requiredCore": "2.479.3",
+      "sha256Base64": "teXjXPk607gYqYORbLzfP3hmaZQQpN+SPmopaOzDpEg="
+    },
+    {
+      "name": "plugin-util-api",
+      "version": "6.1167.v022176c7e0ca_",
+      "requiredCore": "2.479.3",
+      "sha256Base64": "QIdImkQpwTPtU5J7RKWd35br0weIdtP/M5I+rbREIvk="
+    },
+    {
+      "name": "resource-disposer",
+      "version": "0.25",
+      "requiredCore": "2.479.1",
+      "sha256Base64": "J5TIccxHntN/0EqF/o1PSqf+4ceSnER8i4+iOVSOO/I="
+    },
+    {
+      "name": "scm-api",
+      "version": "709.v6c27075a_b_1c7",
+      "requiredCore": "2.479.1",
+      "sha256Base64": "Ju0gOLpzwyV7TWNUK/HyRYwam5ApuBqP0iv5oAai9cY="
+    },
+    {
+      "name": "script-security",
+      "version": "1436.v1082791135e4",
+      "requiredCore": "2.479.3",
+      "sha256Base64": "wikuIAxXlmdcFtGTJUaarEpUYMetI5dJUrmCP2IGb2o="
+    },
+    {
+      "name": "snakeyaml-api",
+      "version": "2.3-125.v4d77857a_b_402",
+      "requiredCore": "2.479.3",
+      "sha256Base64": "iZXyKefhVY/YSCIp7RMjU8uzJYAJ87nxhF1hfwrBfkI="
+    },
+    {
+      "name": "ssh-credentials",
+      "version": "372.va_250881b_08cd",
+      "requiredCore": "2.479.1",
+      "sha256Base64": "e00DWwWzMQOPPfqZ3f7wyrus7ejwrSpsqWEfsIRBCKk="
+    },
+    {
+      "name": "ssh-slaves",
+      "version": "3.1031.v72c6b_883b_869",
+      "requiredCore": "2.479.1",
+      "sha256Base64": "lL9Q8VsY3zoMQwKbdHMJUQOqsoRMXZQALI2PxsGw8Hw="
+    },
+    {
+      "name": "structs",
+      "version": "362.va_b_695ef4fdf9",
+      "requiredCore": "2.479.3",
+      "sha256Base64": "oKXbRPLLCCqexlcsCINAUh8DP/+MNR/H66nvfwfbv40="
+    },
+    {
+      "name": "theme-manager",
+      "version": "278.v2e3c063e42cc",
+      "requiredCore": "2.479.3",
+      "sha256Base64": "U2Bt+p/CQ3eqeM+8qSVagXjfDK7YkOS0nAx1xwi3eqI="
+    },
+    {
+      "name": "timestamper",
+      "version": "1.28",
+      "requiredCore": "2.479.1",
+      "sha256Base64": "rnDwAfJv7wMtC/7nEERDcSstguh86KdRfND45yGsV+4="
+    },
+    {
+      "name": "token-macro",
+      "version": "477.vd4f0dc3cb_cf1",
+      "requiredCore": "2.492.3",
+      "sha256Base64": "75jke0Z1ceeWiSWs4cQNEQO67+Iw9dTPRCUHabe2tCs="
+    },
+    {
+      "name": "trilead-api",
+      "version": "2.192.vc50a_d147e369",
+      "requiredCore": "2.479.1",
+      "sha256Base64": "3SnZjtAuTb57CqsMEX60YOOGZXxQ4+v0WbsiOs+IY6c="
+    },
+    {
+      "name": "variant",
+      "version": "70.va_d9f17f859e0",
+      "requiredCore": "2.479.1",
+      "sha256Base64": "EuIU6mlEaaRGG1WIHstAdK5d+wR5fbwNrTkPb0vHWq8="
+    },
+    {
+      "name": "workflow-aggregator",
+      "version": "608.v67378e9d3db_1",
+      "requiredCore": "2.479.3",
+      "sha256Base64": "e5QifBr6AbsmLBSRmtSjM0EvG1HZR8DyGQnsLa/zV9w="
+    },
+    {
+      "name": "workflow-api",
+      "version": "1373.v7b_813f10efa_b_",
+      "requiredCore": "2.479.1",
+      "sha256Base64": "9WdyzuZLvm10RKLYUj7dKOq032n7uH/Dbb4E2vsNJrA="
+    },
+    {
+      "name": "workflow-basic-steps",
+      "version": "1079.vce64b_a_929c5a_",
+      "requiredCore": "2.479.1",
+      "sha256Base64": "ShLB3liVMY94rwtUfyBAWnne5iygX8PdbOUsR5xdEYI="
+    },
+    {
+      "name": "workflow-cps",
+      "version": "4050.v8b_a_69b_587c39",
+      "requiredCore": "2.479.3",
+      "sha256Base64": "Bg2iwOv2B3BtmcaqBP/ZkX10pO2vItSA5Bsswzspwys="
+    },
+    {
+      "name": "workflow-durable-task-step",
+      "version": "1405.v1fcd4a_d00096",
+      "requiredCore": "2.479.1",
+      "sha256Base64": "gvG34tXIY9CqIEARNzuNwJI78vZOPnUYhNPtGdRj4nU="
+    },
+    {
+      "name": "workflow-job",
+      "version": "1549.vc8d7f497b_22f",
+      "requiredCore": "2.479.1",
+      "sha256Base64": "IcZrlSsSoSu7aYtUjyrlDEZZguTKKJjRcvTfjnUEQfI="
+    },
+    {
+      "name": "workflow-multibranch",
+      "version": "803.v08103b_87c280",
+      "requiredCore": "2.479.1",
+      "sha256Base64": "42B0xWZzFYLXxxocLUfpNR9T8alevGEScxOgqlP942c="
+    },
+    {
+      "name": "workflow-scm-step",
+      "version": "437.v05a_f66b_e5ef8",
+      "requiredCore": "2.479.1",
+      "sha256Base64": "cv6cuZ9I0NEjOygShZGZWSM7e2D6xirzOhE3MlojUBY="
+    },
+    {
+      "name": "workflow-step-api",
+      "version": "724.v538c2362b_dfb_",
+      "requiredCore": "2.479.3",
+      "sha256Base64": "iHSR3kRBdCKEcZk7Cy25WNsuf7V3hXyFFsWOlhgEmJY="
+    },
+    {
+      "name": "workflow-support",
+      "version": "976.vb_d9493c2eb_09",
+      "requiredCore": "2.479.3",
+      "sha256Base64": "HGzgMEyNvy0QS0RPv0AEY91gdlZl6WLptAr795noN2k="
+    },
+    {
+      "name": "ws-cleanup",
+      "version": "0.48",
+      "requiredCore": "2.479.1",
+      "sha256Base64": "oPC4cafCqolNUp+iIuvvjlkcf0GP9l8WTzzrC4dt2YM="
+    }
+  ]
+}

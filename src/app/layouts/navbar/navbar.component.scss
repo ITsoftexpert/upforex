@@ -33,10 +33,7 @@
     line-height: 2 !important;
 
     .toggle-button {
-      background: linear-gradient(to right, #4454a1, #3cff19);
-      color: transparent;
-      -webkit-background-clip: text;
-      background-clip: text;
+      color: #3cff19;
       outline: none !important;
       box-shadow: none !important;
     }
@@ -106,6 +103,20 @@
 
     &:hover {
       color: #3cff19;
+    }
+
+    &:focus {
+      outline: none;
+      box-shadow: none !important;
+    }
+
+    &:focus-visible {
+      outline: none !important;
+      box-shadow: none !important;
+    }
+
+    &:focus-visible::before {
+      width: 100%;
     }
 
     &:hover::before,
@@ -193,6 +204,15 @@
 @media (max-width: 991px) {
 
   .navbar-color {
+    .navbar-toggler {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 44px;
+      height: 44px;
+      padding: 0;
+      border: 0;
+    }
 
     /* collapse container */
     .navbar-collapse {

@@ -36,7 +36,7 @@ export const partnershipPrograms = [
       },
       {
         heading: 'Interested in Joining?',
-        text: 'Complete the form below or reach out to us at ib@upforex.com. Let’s work together to achieve success!',
+        text: 'Complete the form below or reach out to us at marketing@upforex.com. Let’s work together to achieve success!',
         buttonText: 'Apply Now',
         buttonRouterLink: '',
         list: null,
@@ -111,7 +111,7 @@ export const partnershipPrograms = [
       },
       {
         heading: 'Interested in Joining?',
-        text: 'Explore our tailored solutions for asset management professionals. Complete the form below or contact us at ib@upforex.com to get started.',
+        text: 'Explore our tailored solutions for asset management professionals. Complete the form below or contact us at marketing@upforex.com to get started.',
         buttonText: 'Apply Now',
         buttonRouterLink: '',
         list: null,
@@ -162,7 +162,7 @@ export const partnershipPrograms = [
       },
       {
         heading: 'Interested in Partnering?',
-        text: "Fill out the form below or reach out to us at ib@upforex.com. Let's build a partnership that drives growth and knowledge!",
+        text: "Fill out the form below or reach out to us at marketing@upforex.com. Let's build a partnership that drives growth and knowledge!",
         buttonText: 'Apply Now',
         buttonRouterLink: '',
         list: null,
@@ -210,7 +210,7 @@ export const partnershipPrograms = [
       },
       {
         heading: 'Interested in Partnering?',
-        text: "Complete the form below or contact us at ib@upforex.com. Let's create content that inspires and educates!",
+        text: "Complete the form below or contact us at marketing@upforex.com. Let's create content that inspires and educates!",
         buttonText: 'Apply Now',
         buttonRouterLink: '',
         list: null,
@@ -267,7 +267,7 @@ export const partnershipPrograms = [
       },
       {
         heading: 'Interested in Becoming a Country Partner?',
-        text: 'Complete the form below or contact us at ib@upforex.com to explore this opportunity.',
+        text: 'Complete the form below or contact us at marketing@upforex.com to explore this opportunity.',
         buttonText: 'Apply Now',
         buttonRouterLink: '',
         list: null,
@@ -313,7 +313,7 @@ export const partnershipPrograms = [
       },
       {
         heading: 'Interested in Our Institutional Services?',
-        text: 'Fill out the form below or contact us at ib@upforex.com to learn more.',
+        text: 'Fill out the form below or contact us at marketing@upforex.com to learn more.',
         buttonText: 'Apply Now',
         buttonRouterLink: '',
         list: null,
@@ -391,7 +391,7 @@ export const partnershipPrograms = [
       },
       {
         heading: 'Interested in Joining?',
-        text: 'Complete the form below or contact us at ib@upforex.com to get started.',
+        text: 'Complete the form below or contact us at marketing@upforex.com to get started.',
         buttonText: 'Apply Now',
         buttonRouterLink: '',
         list: null,

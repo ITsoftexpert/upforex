@@ -1,10 +1,7 @@
-// Build-only pipeline: this file does not deploy or change PM2 processes.
-// Configure the NodeJS tool upforex-node-24.18.0 once in Manage Jenkins > Tools.
+// Build-only pipeline. Does not require the Jenkins NodeJS plugin.
+// Does not deploy or change any PM2 process.
 pipeline {
     agent any
-    tools {
-        nodejs 'upforex-node-24.18.0'
-    }
     options {
         skipDefaultCheckout(true)
         disableConcurrentBuilds()
@@ -15,32 +12,76 @@ pipeline {
                 git branch: 'main', credentialsId: 'Github', url: 'https://github.com/ITsoftexpert/upforex.git'
             }
         }
-        stage('Verify Node') {
+        stage('Prepare Node without plugin') {
             steps {
                 sh '''
                     set -eu
-                    node --version
-                    npm --version
-                    node scripts/check-runtime.cjs
-                    node --test tests/runtime-compatibility.test.cjs tests/frontend-runtime-inspection.test.cjs
+                    version=24.18.0
+                    test "$(tr -d '\\r\\n' < .nvmrc)" = "$version"
+                    case "$(uname -s):$(uname -m)" in
+                        Linux:x86_64)
+                            arch=x64
+                            checksum=783130984963db7ba9cbd01089eaf2c2efb055c7c1693c943174b967b3050cb8
+                            ;;
+                        Linux:aarch64|Linux:arm64)
+                            arch=arm64
+                            checksum=6b4484c2190274175df9aa8f28e2d758a819cb1c1fe6ab481e2f95b463ab8508
+                            ;;
+                        *)
+                            echo "This pipeline requires a Linux x64 or arm64 agent." >&2
+                            exit 1
+                            ;;
+                    esac
+                    for dependency in curl tar sha256sum; do
+                        command -v "$dependency" >/dev/null || {
+                            echo "Missing agent command: $dependency" >&2
+                            exit 1
+                        }
+                    done
+                    node_dir="$WORKSPACE/tmp/jenkins-node-$version"
+                    archive="$WORKSPACE/tmp/node-v$version-linux-$arch.tar.gz"
+                    mkdir -p "$node_dir"
+                    if ! printf '%s  %s\\n' "$checksum" "$archive" | sha256sum -c - >/dev/null 2>&1; then
+                        curl --proto '=https' --tlsv1.2 -fsSL --retry 3 --connect-timeout 20 --max-time 300 \\
+                            "https://nodejs.org/download/release/v$version/node-v$version-linux-$arch.tar.gz" \\
+                            -o "$archive.part"
+                        printf '%s  %s\\n' "$checksum" "$archive.part" | sha256sum -c -
+                        mv -f "$archive.part" "$archive"
+                    fi
+                    tar -xzf "$archive" --strip-components=1 -C "$node_dir"
+                    "$node_dir/bin/node" --version
                 '''
+                script {
+                    env.FRONTEND_NODE_BIN = "${env.WORKSPACE}/tmp/jenkins-node-24.18.0/bin"
+                }
             }
         }
         stage('Install Dependencies') {
             steps {
-                sh 'npm ci --include=dev'
+                withEnv(["PATH+FRONTEND_NODE=${env.FRONTEND_NODE_BIN}"]) {
+                    sh '''
+                        set -eu
+                        node --version
+                        npm --version
+                        node scripts/check-runtime.cjs
+                        npm ci --include=dev
+                    '''
+                }
             }
         }
         stage('Build Application') {
             steps {
-                sh '''
-                    set -eu
-                    npm run build:ssr
-                    test -s dist/upforex_Frontend/server/main.js
-                    test -s dist/upforex_Frontend/server/data/public-blog-snapshot.json
-                    test -s dist/upforex_Frontend/browser/webfonts/fa-solid-900.woff2
-                    test -s dist/upforex_Frontend/browser/webfonts/fa-brands-400.woff2
-                '''
+                withEnv(["PATH+FRONTEND_NODE=${env.FRONTEND_NODE_BIN}"]) {
+                    sh '''
+                        set -eu
+                        node --test tests/runtime-compatibility.test.cjs tests/frontend-runtime-inspection.test.cjs
+                        npm run build:ssr
+                        test -s dist/upforex_Frontend/server/main.js
+                        test -s dist/upforex_Frontend/server/data/public-blog-snapshot.json
+                        test -s dist/upforex_Frontend/browser/webfonts/fa-solid-900.woff2
+                        test -s dist/upforex_Frontend/browser/webfonts/fa-brands-400.woff2
+                    '''
+                }
             }
         }
     }

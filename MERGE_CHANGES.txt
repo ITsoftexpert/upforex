@@ -1,3 +1,7 @@
+HISTORICAL MERGE NOTES
+The active frontend now lives directly in the upforex1-main project root.
+Older folder names below describe the earlier merge; see START_HERE.txt for current paths.
+
 CURRENT FRONTEND-ONLY UPDATE (23 Nov 2026)
 Use FRONTEND_ONLY_RELEASE.txt and the fresh LOCAL_COMPLETION_REPORT.txt. Older backend-first integration instructions below are historical. No backend deployment is required for the frontend public cache.
 

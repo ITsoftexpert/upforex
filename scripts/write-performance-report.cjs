@@ -20,7 +20,7 @@ const report = { checkedAt: new Date().toISOString(), localMeasurementPassed, sc
   evidence: ['tmp/performance/before.json', 'tmp/performance/after-final.json', 'tmp/performance/preservation.json', 'tmp/performance/screenshot-comparison.json', 'tmp/performance/optimized-media.json', 'tmp/security-remediation/browser-verification.json', 'tmp/release-test-performance.log'] };
 fs.writeFileSync('tmp/performance/comparison.json', JSON.stringify(report, null, 2) + '\n');
 const lines = [
-  'LOCAL SPEED OPTIMIZATION - merged-upforex', 'Updated: ' + report.checkedAt,
+  'LOCAL SPEED OPTIMIZATION - upforex1-main', 'Updated: ' + report.checkedAt,
   '', 'RESULT (LOCAL LAB, NOT A NEW LIVE PAGESPEED SCORE)',
   '3 cold-cache samples each; Chrome 390x844, 4x CPU slowdown, 150 ms latency, 1.6 Mbps download, same machine.',
   'Median homepage LCP: ' + (medians.before.lcpMs / 1000).toFixed(2) + 's -> ' + (medians.after.lcpMs / 1000).toFixed(2) + 's.',
@@ -74,7 +74,7 @@ fs.writeFileSync('MEDIA_OPTIMIZATION_REQUESTS.txt', [
   'Examples, largest first:',
   ...media.imagesOver150KB.slice(0,10).map(row => '- ' + (row.bytes / 1e6).toFixed(2) + ' MB | ' + row.url + '\n  Page: ' + row.pages[0]),
   '', '3. WHERE TO PUT FILES',
-  'Put optimized copies in merged-upforex/media-optimization-input/. Keep the original filename recognizable.',
+  'Put optimized copies in media-optimization-input/. Keep the original filename recognizable.',
   'Original files and remote URLs are retained until the replacement is reviewed and integrated.',
   'These remote images come from S3/CMS. Their production replacement requires owner upload/reference changes.',
   '', '4. EXISTING HOSTING / TRACKING SETTINGS',

@@ -59,7 +59,7 @@ const summary=['FRONTEND-ONLY LOCAL RELEASE REVIEW',`Checked: ${report.checkedAt
  'Earlier public API reads timed out/returned 522. A later full public refresh succeeded; all 61 records match the bundled source except category array order. Freshness proof: tmp/frontend-only/live-source-equivalence.json. The cache covers intermittent outages; it cannot restore the backend.',
  'Contact/auth/admin remain on the original backend; real live writes were not tested. Hosting/Cloudflare edge must be checked after owner deployment.',
  '', 'OWNER RUN / HOSTING',
- 'Inside merged-upforex: npm ci; npm run build:ssr; npm run serve:ssr. Open http://localhost:4000.',
+ 'From the upforex1-main project root: npm ci; npm run build:ssr; npm run serve:ssr. Open http://localhost:4000.',
  'Keep the Node SSR server and matching browser/server output together. Forward /api/public/blogs and /api/public-cms-status to this frontend process. Browser-only static upload does not provide the native SSR/gateway.',
  'Full instructions: FRONTEND_ONLY_RELEASE.txt. Treat this as a locally verified frontend with cached source, not a guarantee that all live services are healthy.',
  ...failures.map(f=>'LOCAL HOLD: '+f),'No paid API requests, backend edits, Git push, Jenkins run or live deployment.'];

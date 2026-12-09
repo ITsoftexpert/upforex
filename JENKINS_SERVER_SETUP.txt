@@ -1,0 +1,61 @@
+UPFOREX SERVER-ONLY JENKINS SETUP
+
+Job: https://jenkins.upforex.com/job/Prod-Upforex-Frontend-Portal/
+Pipeline source: Jenkinsfile.server (installed as the job's inline Pipeline).
+Helpers: devops/jenkins, installed under /var/lib/jenkins/upforex-ci-tools/v7.
+The local CI files have not been pushed to Git. Changing Jenkinsfile.server in Git alone does not replace the saved inline Pipeline or installed versioned helpers.
+
+HOW TO DEPLOY
+1. Push reviewed frontend source to main using the normal repository workflow.
+2. Open the frontend Jenkins job and choose Build with Parameters.
+3. MODE=BUILD_AND_DEPLOY runs main checkout, npm ci, build:ssr, 15 runtime/release-guard tests, both strict pinned-source HTML audits, candidate checks, frontend switch and real public checks. The total job timeout is 45 minutes.
+4. MODE=VERIFY_LIVE checks the running release and public domain without building, deploying or restarting apps.
+5. Require a SUCCESS result. If public verification is pending or a resource guard fails, inspect the console rather than assuming deployment succeeded.
+
+SERVER PROTECTION
+- Source/build runs only in /var/lib/jenkins/workspace/Upforex-Frontend-CI/ci-runs/BUILD_NUMBER.
+- Running frontend releases are under /var/www/Upforex/releases; no live dist cleanup occurs.
+- Dedicated Node 24.18.0 runtime is /var/www/Upforex/runtimes/node-v24.18.0; global Node and the backend runtime are unchanged.
+- Jenkins refreshes its existing disk monitors after this frontend job completes. The startup hook is /var/lib/jenkins/init.groovy.d/upforex-frontend-disk-monitor-refresh.groovy (reviewed source: devops/jenkins/refresh-node-monitors.groovy). Both 1 GiB emergency thresholds remain enabled and unchanged; operator offline decisions are preserved. This prevents a stale low-disk result from blocking the next build after successful temporary-file cleanup.
+- Jenkins has one executor on this 4 GB host: builds queue instead of competing for production RAM. This does not limit website/backend request handling.
+- Each build runs as jenkins in a disposable systemd cgroup: 1792 MiB maximum RAM, 1792 MiB MemoryHigh, no swap, one CPU, one Angular worker, OOMScoreAdjust=1000 for the build only, 25-minute build-unit timeout. Strict checks run sequentially in a second unit with the same RAM/CPU limits and a 35-minute timeout.
+- The build has no privilege escalation, a private temp directory and a mostly read-only filesystem. Only its numbered checkout and existing npm cache are writable.
+- Before heavy work, a bounded JDK diagnostic can return unused controller heap (MinHeapFreeRatio=20, MaxHeapFreeRatio=40); maximum heap and service startup configuration are unchanged. Minimum 2048 MiB available RAM and free-disk guards stop before unsafe work. New release extraction also has a free-space guard.
+- The approved metadata CSV is restored only to its existing SHA256-matching LF/CRLF representation before validation. Real CSV content changes are rejected; approved titles/descriptions and hash checks are not changed. The local .gitattributes pins the current approved CRLF checkout format.
+- npm ci uses the existing npm cache. Disposable Angular cache is removed immediately after build:ssr. Each completed passing audit retains every HTML SHA256 before reclaiming its duplicate temporary HTML. Both checksum inventories are embedded in the archived release manifest; original audit reports remain unchanged. Build dependencies and archived CI folders are removed only from the validated numbered CI folder after their respective work/log upload.
+- Existing legacy frontend rollback files, existing node_modules, backend workspace/process and shared npm cache are preserved.
+- Byte-identical immutable browser/assets files can share hardlinks with the previous release after SHA256 comparison. Changed assets and server code remain independent. Previous root hashed JS/CSS files are retained so already-open browser sessions can still load their previous chunks. Never edit files inside a deployed release in place.
+- Artifacts are retained for the two most recent builds; VERIFY_LIVE builds also count. Build records/logs are not capped by this configuration.
+
+DEPLOYMENT AND ROLLBACK
+- Matching browser/server files and CMS seed data are packaged together with a per-file SHA256 manifest and source commit.
+- A temporary-port candidate must pass before the frontend is switched.
+- 22 initial SSR homepage/IB pages across 11 languages, self-canonical/reciprocal hreflang, translated H1, current JS/CSS bytes and fonts are checked locally and publicly.
+- Full strict verification checks every declared completed page/language combination against the unchanged versioned English CMS seed before packaging; it does not accept English fallback as completion. This second unit has PrivateNetwork=yes (loopback HTTP works, external traffic cannot alter the pinned test inputs). No backend is changed, proxied or replaced.
+- The real candidate/origin/public sitemap must contain every versioned canonical URL. Additional URLs must be actual English CMS articles: real gateway identity, full initial English body, canonical and no invented translated alternates are verified. New CMS content is reported separately with its outstanding translation languages; these pages are never added to completed coverage.
+- The existing runtime public CMS cache is checksum/provenance validated and carried into the new release, or an existing shared cache path is preserved, so a deploy does not discard already published real articles.
+- Only Upforex-Portal is replaced in PM2; other process PIDs and paths are checked unchanged.
+- Its original config is private under /home/ubuntu/upforex-release-operations/ci-TIMESTAMP. A rollback command is printed in the console.
+- Failed local switch checks automatically restore the prior frontend. If local checks pass but public HTTPS fails, the healthy local release is kept and the job reports failure/public verification pending.
+- PM2 save persists the successful frontend configuration for reboot. The shared daemon and backend are never restarted.
+
+VALIDATION SCOPE
+- Server Chrome/Chromium is not installed, so this pipeline does not claim to run the Angular ChromeHeadless test suite. A fresh local test:i18n run passed 198 Angular ChromeHeadless tests plus 112 Node tests; the server pipeline runs runtime tests and both full pinned-source initial-HTML release checks. A separate seven-test suite verifies the real sitemap guard rejects missing/foreign URLs, localized fallbacks, title-only bodies and false translation claims.
+- No paid translation API or marketing-content changes are involved.
+- Jenkins core remains 2.503 with Java 17. Compatible plugin versions are recorded in devops/jenkins/plugins-jenkins-2.503.lock.json. This is compatibility recovery, not a Jenkins core/security upgrade; do not install plugin versions that require newer core without a planned core/Java upgrade.
+
+BACKUPS AND EVIDENCE
+Jenkins-side original backup: /var/lib/jenkins/repair-backups/upforex-20261124T131246Z
+Local private reports: tmp/jenkins-fix-20261124
+25 November 2026: BUILD_AND_DEPLOY #207 SUCCESS (30.35 minutes), VERIFY_LIVE #208 SUCCESS. Current remote main c4076444efd86fe62131d0be47195a382d5eee12 is deployed. Both unchanged pinned-source strict audits passed 1,110/1,110 translated bodies, 0 missing, 0 failures; 312 sheet metadata rows verified. Candidate/origin/public health checks passed. Node online; queue empty; backend PID 946 unchanged.
+Reports: tmp/jenkins-fix-20261124/final-report.json, coverage-report.json, missing-translation-report.json, final-artifacts. Full live multilingual SEO remains limited by the separately documented current CMS additions/fallbacks.
+
+CREDENTIALS
+Never put API tokens in source, Jenkinsfile or public artifacts. The temporary chat-shared Jenkins token should be revoked/rotated when this work is complete.
+
+LIVE CMS CONTENT SCOPE OBSERVATION - 25 November 2026
+The approved main commit inventories 111 English pages and 1,110 translation combinations.
+The real CMS has subsequently published /blogs/what-should-you-look-for-in-a-metatrader-5-broker-in-dubai.
+Its English initial body/canonical are verified; its 10 language translations are not certified.
+Read-only checks on /hi/blogs, /ar/blogs and /fr/blogs currently return the application's protected English fallback (English lang/canonical, no hreflang). All ten localized blog listings were checked and show this protected English fallback. The live sitemap still advertises their versioned localized URLs.
+This is a separately recorded live-content/translation-sitemap issue, not a failed Jenkins compiler or a claim that live multilingual SEO is complete. The Jenkins repair does not change application code or certify this new CMS content.

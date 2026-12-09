@@ -1,3 +1,51 @@
+CURRENT SERVER REPAIR - 25 November 2026
+The saved production job now uses Jenkinsfile.server and versioned devops/jenkins helpers.
+Read JENKINS_SERVER_SETUP.txt for the active server-only deployment/verification modes, resource limits, rollback and evidence.
+Compatible plugin recovery restored both original jobs without a Jenkins service restart.
+Jenkinsfile.build below is a historical BUILD-ONLY alternative, not the active production deployment configuration.
+Do not copy the old destructive workspace cleanup or replace the active job with that build-only example.
+Server deployment #207 and read-only verification #208 both finished SUCCESS. The final report records the actual proof and separate known live CMS translation/sitemap limitation.
+
+HISTORICAL INCIDENT NOTES FOLLOW
+==========================================================================
+CURRENT PLUGIN-FREE ALTERNATIVE - 24 November 2026
+The latest Console Output stops at Groovy compilation with:
+Invalid tool type "nodejs".
+The NodeJS plugin is not loaded. Defining a tool name or pushing code cannot
+register that missing tool type.
+
+Jenkinsfile.build now uses no NodeJS plugin. It downloads official Node 24.18.0
+for Linux x64/arm64 into this job's workspace tmp folder, verifies pinned official
+SHA-256 before extraction, caches the verified archive, and uses withEnv to select
+that Node for BOTH npm ci and build:ssr. No sudo/system Node installation is used.
+Prerequisites on the agent: curl, tar, sha256sum, supported glibc Linux runtime,
+and HTTPS access to nodejs.org and the npm registry.
+The file is BUILD ONLY. It does not replace the owner's production Deploy stage.
+Do not keep the old tools { nodejs ... } block with this alternative.
+Do not keep rm -rf dist: the supplied build uses the existing Angular build cleanup.
+The historical plugin-based steps below remain an alternative only AFTER all
+plugin dependencies are resolved.
+
+Before the existing owner-managed PM2 reload, run the existing read-only inspector:
+  sudo -u ubuntu node scripts/inspect-frontend-runtime.cjs --require-supported
+A supported Jenkins build Node does not update the running frontend interpreter.
+If the inspector fails or requiresChildRuntimeCheck is true, hold the reload and
+inspect the actual frontend configuration; do not change the locked backend or
+restart/update shared PM2 globally.
+
+Local checks for this alternative:
+- 3 decoded shell blocks passed Bash syntax checks.
+- 9 mocked bootstrap scenarios passed, including real SHA-256 mismatch rejection,
+  verified cache reuse, failed download/extraction, architecture and version drift.
+- Existing runtime/inspection regression tests: 8 passed.
+- Checksums cross-checked against the official Node 24.18.0 SHASUMS256.txt.
+- These checks do not prove Linux binary compatibility on the actual agent or
+  Jenkins Pipeline compilation/execution. Actual Jenkins rerun is still required.
+- Existing clean Node 24 install/build proof is dated 23 November 2026; a full
+  application build was not repeated for this build-configuration-only change.
+Evidence: tmp/jenkins-plugin-free/verification.json
+
+==========================================================================
 JENKINS NODE BUILD FIX - reviewed against the supplied failed log and Pipeline
 
 CONFIRMED CAUSE

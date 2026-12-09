@@ -1,11 +1,20 @@
 button {
   animation: scale-up-bottom 0.4s cubic-bezier(0.39, 0.575, 0.565, 1) both;
   background-color: #3cff19 !important;
-  color: white;
+  color: #0d0d0d !important;
   border: 2px solid #3cff19 !important;
+  border-radius: 6px;
+  min-height: 44px;
+  padding: 0.6rem 1.25rem;
   transition: all 0.2s ease-in;
-  font-weight: 500;
+  font-size: 1rem;
+  font-weight: 700;
   &:hover {
-    background-color: transparent !important;
+    background-color: #30d915 !important;
+    border-color: #30d915 !important;
+  }
+  &:focus-visible {
+    outline: 2px solid #3cff19;
+    outline-offset: 3px;
   }
 }

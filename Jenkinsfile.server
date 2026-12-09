@@ -1,0 +1,98 @@
+// Server-only frontend pipeline. The running release is outside this workspace.
+pipeline {
+    agent {
+        node {
+            label 'built-in'
+            customWorkspace '/var/lib/jenkins/workspace/Upforex-Frontend-CI'
+        }
+    }
+    options {
+        skipDefaultCheckout(true)
+        disableConcurrentBuilds()
+        timeout(time: 45, unit: 'MINUTES')
+        buildDiscarder(logRotator(artifactNumToKeepStr: '2'))
+    }
+    parameters {
+        choice(name: 'MODE', choices: ['BUILD_AND_DEPLOY', 'VERIFY_LIVE'], description: 'BUILD_AND_DEPLOY builds main, verifies translations/SEO and switches the frontend. VERIFY_LIVE checks the current release without restarting it.')
+    }
+    environment {
+        UPFOREX_CI_TOOLS = '/var/lib/jenkins/upforex-ci-tools/v7'
+        FRONTEND_NODE = '/var/www/Upforex/runtimes/node-v24.18.0/bin/node'
+    }
+    stages {
+        stage('Prepare dedicated Node 24') {
+            steps {
+                sh 'sudo -n -u ubuntu /bin/bash "$UPFOREX_CI_TOOLS/install-runtime.sh"'
+            }
+        }
+        stage('Verify current live release') {
+            when { expression { params.MODE == 'VERIFY_LIVE' } }
+            steps {
+                sh 'sudo -n -u ubuntu /bin/bash "$UPFOREX_CI_TOOLS/verify-live.sh"'
+            }
+        }
+        stage('Server resource preflight') {
+            when { expression { params.MODE == 'BUILD_AND_DEPLOY' } }
+            steps {
+                sh '''
+                    set -eu
+                    test "$WORKSPACE" = /var/lib/jenkins/workspace/Upforex-Frontend-CI
+                    test -f /sys/fs/cgroup/cgroup.controllers
+                    free_kib=$(df -Pk "$WORKSPACE" | awk 'NR==2 {print $4}')
+                    test "$free_kib" -ge 1572864 || { echo 'STOP: need 1536 MiB disk before checkout. Live release unchanged.'; exit 1; }
+                    "$UPFOREX_CI_TOOLS/memory-preflight.sh"
+                    available=$(awk '/^MemAvailable:/ {print $2}' /proc/meminfo)
+                    test "$available" -ge 2097152 || { echo 'STOP: need 2048 MiB available RAM. Live release unchanged.'; exit 1; }
+                '''
+            }
+        }
+        stage('Checkout main in isolated folder') {
+            when { expression { params.MODE == 'BUILD_AND_DEPLOY' } }
+            steps {
+                dir("ci-runs/${env.BUILD_NUMBER}") {
+                    checkout([$class: 'GitSCM', branches: [[name: '*/main']], userRemoteConfigs: [[credentialsId: 'Github', url: 'https://github.com/ITsoftexpert/upforex.git']], extensions: [[$class: 'CloneOption', shallow: true, depth: 1, noTags: true, timeout: 10]]])
+                    script {
+                        env.SOURCE_COMMIT = sh(script: 'git rev-parse HEAD', returnStdout: true).trim()
+                        if (!(env.SOURCE_COMMIT ==~ /[a-f0-9]{40}/)) { error('Invalid source commit') }
+                    }
+                }
+            }
+        }
+        stage('Install, build and strict SSR/SEO checks') {
+            when { expression { params.MODE == 'BUILD_AND_DEPLOY' } }
+            steps {
+                sh '''#!/usr/bin/env bash
+                    set -Eeuo pipefail
+                    "$UPFOREX_CI_TOOLS/launch-build.sh" "$WORKSPACE/ci-runs/$BUILD_NUMBER" 2>&1 | tee "$WORKSPACE/ci-runs/$BUILD_NUMBER/ci-build.log"
+                '''
+            }
+        }
+        stage('Deploy frontend with health checks and rollback') {
+            when { expression { params.MODE == 'BUILD_AND_DEPLOY' } }
+            steps {
+                sh '''
+                    set -eu
+                    test -n "$SOURCE_COMMIT"
+                    sudo -n -u ubuntu env EXPECTED_SOURCE_COMMIT="$SOURCE_COMMIT" /bin/bash "$WORKSPACE/ci-runs/$BUILD_NUMBER/release-bundle/deploy-release.sh"
+                '''
+            }
+        }
+    }
+    post {
+        always {
+            script {
+                sh(script: 'sudo -n systemctl stop "upforex-ci-$BUILD_NUMBER.service" "upforex-ci-$BUILD_NUMBER-verify.service" >/dev/null 2>&1 || true', returnStatus: true)
+                if (fileExists("ci-runs/${env.BUILD_NUMBER}")) {
+                    try {
+                        dir("ci-runs/${env.BUILD_NUMBER}") {
+                            archiveArtifacts(artifacts: 'release-bundle/upforex-frontend-release.tar.gz,release-bundle/RECOVERY_MANIFEST.json,release-bundle/source-commit.txt,release-bundle/SHA256SUMS,tmp/seo-verification.json,tmp/ssr-i18n-verification.json,ci-build.log', allowEmptyArchive: true, fingerprint: true)
+                        }
+                    } finally {
+                        sh(script: '"$FRONTEND_NODE" "$UPFOREX_CI_TOOLS/cleanup-build.cjs" "$WORKSPACE/ci-runs/$BUILD_NUMBER"', returnStatus: true)
+                    }
+                    sh '"$FRONTEND_NODE" "$UPFOREX_CI_TOOLS/cleanup-build.cjs" "$WORKSPACE/ci-runs/$BUILD_NUMBER" --all'
+                }
+            }
+        }
+    }
+}

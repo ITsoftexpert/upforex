@@ -1,0 +1,22 @@
+CURRENT PROJECT: upforex1-main (frontend with Angular SSR)
+
+Open this exact folder in VS Code:
+C:\Users\hp\Desktop\Itsoft\upforex\upforex1-main\upforex1-main
+
+The active home template is now:
+src/app/components/home/home.component.html
+
+Run from this project root:
+npm run build:ssr
+npm run serve:ssr
+Open http://localhost:4000
+For a fresh installation first run: npm ci
+
+Keep server.ts and server/: they implement frontend SSR and its read-only public CMS gateway.
+The original separate backend API configuration is preserved.
+
+Older frontend/backend copies and ZIPs were moved, not deleted:
+C:\Users\hp\Desktop\Itsoft\upforex\upforex-local-backups\frontend-consolidation-20261202
+
+The latest Git history and uncommitted changes were preserved. This cleanup did not push Git or deploy to the live server.
+See README.md for current instructions; earlier release reports are dated historical evidence.

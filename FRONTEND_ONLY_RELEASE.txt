@@ -1,9 +1,9 @@
 FRONTEND-ONLY RELEASE - LOCAL PROJECT
 
 No backend edit, paid API, Git push or deployment is part of this release.
-The prepared sibling backend and old paired ZIP are not prerequisites and are not the current delivery.
+Backend copies and old ZIP packages are archived outside this frontend project; see START_HERE.txt.
 
-FROM THE merged-upforex DIRECTORY
+FROM THE PROJECT ROOT (upforex1-main)
 1. Use Node 24 LTS (the local checks use Node 24.18.0).
 2. npm ci
 3. npm run build  (includes browser + SSR + compressed assets + public CMS snapshot)

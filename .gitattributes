@@ -1,2 +1,5 @@
 # Keep checksummed public audit inputs identical on Windows and Linux.
 scripts/data/release-source/*.json text eol=lf
+
+# The approved Google CSV checksum uses CRLF row endings.
+scripts/data/seo-metadata-sheet.csv text eol=crlf
