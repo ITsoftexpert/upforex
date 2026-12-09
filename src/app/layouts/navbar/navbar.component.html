@@ -68,6 +68,10 @@
           <li class="nav-item mt-1 dropdown">
             <div
               ngbDropdown
+              #productsMenu="ngbDropdown"
+              (pointerenter)="onDropdownPointerEnter($event, productsMenu)"
+              (pointerleave)="onDropdownPointerLeave($event, productsMenu)"
+              (keydown)="onDropdownKeydown($event, productsMenu)"
               class="d-flex !tw-w-full !tw-flex-col tw-justify-center"
             >
               <button
@@ -104,6 +108,10 @@
           <li class="nav-item mt-1 dropdown">
             <div
               ngbDropdown
+              #tradingMenu="ngbDropdown"
+              (pointerenter)="onDropdownPointerEnter($event, tradingMenu)"
+              (pointerleave)="onDropdownPointerLeave($event, tradingMenu)"
+              (keydown)="onDropdownKeydown($event, tradingMenu)"
               class="d-flex !tw-w-full !tw-flex-col tw-justify-center"
             >
               <button
@@ -168,18 +176,22 @@
           <li class="nav-item mt-1 dropdown">
             <div
               ngbDropdown
+              #partnershipMenu="ngbDropdown"
+              (pointerenter)="onDropdownPointerEnter($event, partnershipMenu)"
+              (pointerleave)="onDropdownPointerLeave($event, partnershipMenu)"
+              (keydown)="onDropdownKeydown($event, partnershipMenu)"
               class="d-flex !tw-w-full !tw-flex-col tw-justify-center"
             >
               <button
                 type="button"
                 class="nav-link navbar-link"
-                id="platforms"
+                id="partnerships"
                 [ngClass]="menuName === 'partnerships' ? 'active-route' : ''"
                 ngbDropdownToggle
               >
                 {{ "nav.partnerships" | translate }}
               </button>
-              <div ngbDropdownMenu aria-labelledby="platforms">
+              <div ngbDropdownMenu aria-labelledby="partnerships">
                 <a
                   ngbDropdownItem
                   [routerLink]="menu.routerLink"
@@ -204,18 +216,22 @@
           <li class="nav-item mt-1 dropdown">
             <div
               ngbDropdown
+              #resourcesMenu="ngbDropdown"
+              (pointerenter)="onDropdownPointerEnter($event, resourcesMenu)"
+              (pointerleave)="onDropdownPointerLeave($event, resourcesMenu)"
+              (keydown)="onDropdownKeydown($event, resourcesMenu)"
               class="d-flex !tw-w-full !tw-flex-col tw-justify-center"
             >
               <button
                 type="button"
                 class="nav-link navbar-link"
-                id="platforms"
+                id="resources"
                 [ngClass]="menuName === 'resources' ? 'active-route' : ''"
                 ngbDropdownToggle
               >
                 {{ "nav.resources" | translate }}
               </button>
-              <div ngbDropdownMenu aria-labelledby="platforms">
+              <div ngbDropdownMenu aria-labelledby="resources">
                 <a
                   ngbDropdownItem
                   [routerLink]="menu.routerLink"
@@ -260,6 +276,10 @@
           <li class="nav-item mt-1 dropdown">
             <div
               ngbDropdown
+              #languagesMenu="ngbDropdown"
+              (pointerenter)="onDropdownPointerEnter($event, languagesMenu)"
+              (pointerleave)="onDropdownPointerLeave($event, languagesMenu)"
+              (keydown)="onDropdownKeydown($event, languagesMenu)"
               class="d-flex !tw-w-full !tw-flex-col tw-justify-center notranslate"
             >
               <!-- mark notranslate so external google scripts don't rewrite innerHTML -->

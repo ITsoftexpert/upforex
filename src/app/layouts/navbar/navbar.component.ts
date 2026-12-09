@@ -1,4 +1,5 @@
-import { Component, ViewEncapsulation, OnInit } from '@angular/core';
+import { NgbDropdown } from '@ng-bootstrap/ng-bootstrap';
+import { Component, ViewEncapsulation, OnInit, OnDestroy, QueryList, ViewChildren } from '@angular/core';
 import { ActivatedRoute, NavigationEnd, Router } from '@angular/router';
 import { Store } from 'src/app/Store/store';
 import {
@@ -14,7 +15,7 @@ import { HybridTranslationService } from 'src/app/core/services/hybrid-translati
   styleUrls: ['./navbar.component.scss'],
   encapsulation: ViewEncapsulation.None,
 })
-export class NavbarComponent implements OnInit {
+export class NavbarComponent implements OnInit, OnDestroy {
   s3URL!: string;
   languages: Language[] = [];
   currentLanguage!: Language;
@@ -58,6 +59,46 @@ export class NavbarComponent implements OnInit {
       }
     });
   }
+  @ViewChildren(NgbDropdown) private navDropdowns!: QueryList<NgbDropdown>;
+  private hoverCloseTimer?: ReturnType<typeof setTimeout>;
+  private keyboardDropdown?: NgbDropdown;
+
+  onDropdownPointerEnter(event: PointerEvent, dropdown: NgbDropdown): void {
+    if (!this.isDesktopMouse(event)) return;
+    clearTimeout(this.hoverCloseTimer);
+    this.keyboardDropdown = undefined;
+    this.navDropdowns?.forEach(other => {
+      if (other !== dropdown) other.close();
+    });
+    dropdown.open();
+  }
+
+  onDropdownPointerLeave(event: PointerEvent, dropdown: NgbDropdown): void {
+    if (!this.isDesktopMouse(event)) return;
+    const container = event.currentTarget as HTMLElement;
+    clearTimeout(this.hoverCloseTimer);
+    // Allow crossing the small gap into the menu; keep keyboard focus usable.
+    this.hoverCloseTimer = setTimeout(() => {
+      if (this.keyboardDropdown !== dropdown ||
+          !container.contains(container.ownerDocument.activeElement)) dropdown.close();
+    }, 150);
+  }
+
+  onDropdownKeydown(event: KeyboardEvent, dropdown: NgbDropdown): void {
+    // ng-bootstrap manages the keys; retain a menu while its keyboard user has focus.
+    this.keyboardDropdown = event.key === 'Escape' ? undefined : dropdown;
+  }
+
+  private isDesktopMouse(event: PointerEvent): boolean {
+    const view = (event.currentTarget as HTMLElement)?.ownerDocument?.defaultView;
+    return event.pointerType === 'mouse' &&
+      !!view?.matchMedia('(min-width: 992px) and (hover: hover) and (pointer: fine)').matches;
+  }
+
+  ngOnDestroy(): void {
+    clearTimeout(this.hoverCloseTimer);
+  }
+
   menuName = '';
   subMenuName = '';
   isMenuCollapsed = true;

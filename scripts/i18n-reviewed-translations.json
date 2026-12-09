@@ -4159,6 +4159,16 @@
       "reviewMethod": "assistant-reviewed-form-label",
       "reviewSnapshot": "scripts/i18n-review-snapshots/contact-country-label-20261208.json",
       "reviewSnapshotSha256": "e371c4974ad20d147111cdba45e454268bb3fa9be74c8617be9c01d66d646db3"
+    },
+    "t39516f79d6467395": {
+      "english": "We have multiple options available to choose from Crypto, Bank Wire Transfer & Bank Card.",
+      "translation": "क्रिप्टो, बैंक वायर ट्रांसफर और बैंक कार्ड में से चुनने के लिए हमारे पास कई विकल्प उपलब्ध हैं।",
+      "reviewed": true,
+      "humanReviewed": false,
+      "reviewMethod": "assistant-reviewed-exact-source-payment-options",
+      "reviewSnapshot": "scripts/i18n-review-snapshots/payment-options-20261209.json",
+      "reviewSnapshotSha256": "78b39e7a06c5ea3595ca48a79c292f3ff3e393c83829070472a95bcdc43be69b",
+      "note": "Exact user-supplied payment options; no added offers, methods or financial promises."
     }
   },
   "ar": {
@@ -12263,6 +12273,16 @@
       "reviewMethod": "assistant-reviewed-form-label",
       "reviewSnapshot": "scripts/i18n-review-snapshots/contact-country-label-20261208.json",
       "reviewSnapshotSha256": "e371c4974ad20d147111cdba45e454268bb3fa9be74c8617be9c01d66d646db3"
+    },
+    "t39516f79d6467395": {
+      "english": "We have multiple options available to choose from Crypto, Bank Wire Transfer & Bank Card.",
+      "translation": "لدينا خيارات متعددة للاختيار من بينها، تشمل العملات المشفرة والتحويل البنكي والبطاقة البنكية.",
+      "reviewed": true,
+      "humanReviewed": false,
+      "reviewMethod": "assistant-reviewed-exact-source-payment-options",
+      "reviewSnapshot": "scripts/i18n-review-snapshots/payment-options-20261209.json",
+      "reviewSnapshotSha256": "78b39e7a06c5ea3595ca48a79c292f3ff3e393c83829070472a95bcdc43be69b",
+      "note": "Exact user-supplied payment options; no added offers, methods or financial promises."
     }
   },
   "zh-CN": {
@@ -39008,6 +39028,16 @@
       "reviewMethod": "assistant-reviewed-form-label",
       "reviewSnapshot": "scripts/i18n-review-snapshots/contact-country-label-20261208.json",
       "reviewSnapshotSha256": "e371c4974ad20d147111cdba45e454268bb3fa9be74c8617be9c01d66d646db3"
+    },
+    "t39516f79d6467395": {
+      "english": "We have multiple options available to choose from Crypto, Bank Wire Transfer & Bank Card.",
+      "translation": "我们提供多种可选方式，包括加密货币、银行电汇和银行卡。",
+      "reviewed": true,
+      "humanReviewed": false,
+      "reviewMethod": "assistant-reviewed-exact-source-payment-options",
+      "reviewSnapshot": "scripts/i18n-review-snapshots/payment-options-20261209.json",
+      "reviewSnapshotSha256": "78b39e7a06c5ea3595ca48a79c292f3ff3e393c83829070472a95bcdc43be69b",
+      "note": "Exact user-supplied payment options; no added offers, methods or financial promises."
     }
   },
   "fr": {
@@ -54605,6 +54635,16 @@
       "reviewMethod": "assistant-reviewed-form-label",
       "reviewSnapshot": "scripts/i18n-review-snapshots/contact-country-label-20261208.json",
       "reviewSnapshotSha256": "e371c4974ad20d147111cdba45e454268bb3fa9be74c8617be9c01d66d646db3"
+    },
+    "t39516f79d6467395": {
+      "english": "We have multiple options available to choose from Crypto, Bank Wire Transfer & Bank Card.",
+      "translation": "Nous proposons plusieurs options au choix : cryptomonnaies, virement bancaire et carte bancaire.",
+      "reviewed": true,
+      "humanReviewed": false,
+      "reviewMethod": "assistant-reviewed-exact-source-payment-options",
+      "reviewSnapshot": "scripts/i18n-review-snapshots/payment-options-20261209.json",
+      "reviewSnapshotSha256": "78b39e7a06c5ea3595ca48a79c292f3ff3e393c83829070472a95bcdc43be69b",
+      "note": "Exact user-supplied payment options; no added offers, methods or financial promises."
     }
   },
   "es": {
@@ -77843,6 +77883,16 @@
       "reviewMethod": "assistant-reviewed-form-label",
       "reviewSnapshot": "scripts/i18n-review-snapshots/contact-country-label-20261208.json",
       "reviewSnapshotSha256": "e371c4974ad20d147111cdba45e454268bb3fa9be74c8617be9c01d66d646db3"
+    },
+    "t39516f79d6467395": {
+      "english": "We have multiple options available to choose from Crypto, Bank Wire Transfer & Bank Card.",
+      "translation": "Disponemos de varias opciones para elegir: criptomonedas, transferencia bancaria y tarjeta bancaria.",
+      "reviewed": true,
+      "humanReviewed": false,
+      "reviewMethod": "assistant-reviewed-exact-source-payment-options",
+      "reviewSnapshot": "scripts/i18n-review-snapshots/payment-options-20261209.json",
+      "reviewSnapshotSha256": "78b39e7a06c5ea3595ca48a79c292f3ff3e393c83829070472a95bcdc43be69b",
+      "note": "Exact user-supplied payment options; no added offers, methods or financial promises."
     }
   },
   "de": {
@@ -90170,6 +90220,16 @@
       "reviewMethod": "assistant-reviewed-form-label",
       "reviewSnapshot": "scripts/i18n-review-snapshots/contact-country-label-20261208.json",
       "reviewSnapshotSha256": "e371c4974ad20d147111cdba45e454268bb3fa9be74c8617be9c01d66d646db3"
+    },
+    "t39516f79d6467395": {
+      "english": "We have multiple options available to choose from Crypto, Bank Wire Transfer & Bank Card.",
+      "translation": "Ihnen stehen mehrere Optionen zur Auswahl: Kryptowährungen, Banküberweisung und Bankkarte.",
+      "reviewed": true,
+      "humanReviewed": false,
+      "reviewMethod": "assistant-reviewed-exact-source-payment-options",
+      "reviewSnapshot": "scripts/i18n-review-snapshots/payment-options-20261209.json",
+      "reviewSnapshotSha256": "78b39e7a06c5ea3595ca48a79c292f3ff3e393c83829070472a95bcdc43be69b",
+      "note": "Exact user-supplied payment options; no added offers, methods or financial promises."
     }
   },
   "zh-TW": {
@@ -102766,6 +102826,16 @@
       "reviewMethod": "assistant-reviewed-form-label",
       "reviewSnapshot": "scripts/i18n-review-snapshots/contact-country-label-20261208.json",
       "reviewSnapshotSha256": "e371c4974ad20d147111cdba45e454268bb3fa9be74c8617be9c01d66d646db3"
+    },
+    "t39516f79d6467395": {
+      "english": "We have multiple options available to choose from Crypto, Bank Wire Transfer & Bank Card.",
+      "translation": "我們提供多種可選方式，包括加密貨幣、銀行電匯和銀行卡。",
+      "reviewed": true,
+      "humanReviewed": false,
+      "reviewMethod": "assistant-reviewed-exact-source-payment-options",
+      "reviewSnapshot": "scripts/i18n-review-snapshots/payment-options-20261209.json",
+      "reviewSnapshotSha256": "78b39e7a06c5ea3595ca48a79c292f3ff3e393c83829070472a95bcdc43be69b",
+      "note": "Exact user-supplied payment options; no added offers, methods or financial promises."
     }
   },
   "ja": {
@@ -127507,6 +127577,16 @@
       "reviewMethod": "assistant-reviewed-form-label",
       "reviewSnapshot": "scripts/i18n-review-snapshots/contact-country-label-20261208.json",
       "reviewSnapshotSha256": "e371c4974ad20d147111cdba45e454268bb3fa9be74c8617be9c01d66d646db3"
+    },
+    "t39516f79d6467395": {
+      "english": "We have multiple options available to choose from Crypto, Bank Wire Transfer & Bank Card.",
+      "translation": "暗号資産、銀行送金、銀行カードという複数の選択肢をご用意しています。",
+      "reviewed": true,
+      "humanReviewed": false,
+      "reviewMethod": "assistant-reviewed-exact-source-payment-options",
+      "reviewSnapshot": "scripts/i18n-review-snapshots/payment-options-20261209.json",
+      "reviewSnapshotSha256": "78b39e7a06c5ea3595ca48a79c292f3ff3e393c83829070472a95bcdc43be69b",
+      "note": "Exact user-supplied payment options; no added offers, methods or financial promises."
     }
   },
   "pt": {
@@ -146118,6 +146198,16 @@
       "reviewMethod": "assistant-reviewed-form-label",
       "reviewSnapshot": "scripts/i18n-review-snapshots/contact-country-label-20261208.json",
       "reviewSnapshotSha256": "e371c4974ad20d147111cdba45e454268bb3fa9be74c8617be9c01d66d646db3"
+    },
+    "t39516f79d6467395": {
+      "english": "We have multiple options available to choose from Crypto, Bank Wire Transfer & Bank Card.",
+      "translation": "Temos várias opções disponíveis para escolher: criptomoedas, transferência bancária e cartão bancário.",
+      "reviewed": true,
+      "humanReviewed": false,
+      "reviewMethod": "assistant-reviewed-exact-source-payment-options",
+      "reviewSnapshot": "scripts/i18n-review-snapshots/payment-options-20261209.json",
+      "reviewSnapshotSha256": "78b39e7a06c5ea3595ca48a79c292f3ff3e393c83829070472a95bcdc43be69b",
+      "note": "Exact user-supplied payment options; no added offers, methods or financial promises."
     }
   },
   "ru": {
@@ -159906,6 +159996,16 @@
       "reviewMethod": "assistant-reviewed-form-label",
       "reviewSnapshot": "scripts/i18n-review-snapshots/contact-country-label-20261208.json",
       "reviewSnapshotSha256": "e371c4974ad20d147111cdba45e454268bb3fa9be74c8617be9c01d66d646db3"
+    },
+    "t39516f79d6467395": {
+      "english": "We have multiple options available to choose from Crypto, Bank Wire Transfer & Bank Card.",
+      "translation": "На выбор доступны несколько способов: криптовалюта, банковский перевод и банковская карта.",
+      "reviewed": true,
+      "humanReviewed": false,
+      "reviewMethod": "assistant-reviewed-exact-source-payment-options",
+      "reviewSnapshot": "scripts/i18n-review-snapshots/payment-options-20261209.json",
+      "reviewSnapshotSha256": "78b39e7a06c5ea3595ca48a79c292f3ff3e393c83829070472a95bcdc43be69b",
+      "note": "Exact user-supplied payment options; no added offers, methods or financial promises."
     }
   }
 }

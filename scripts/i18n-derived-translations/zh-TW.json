@@ -2473,14 +2473,6 @@
       "sourceTranslationSha256": "d8f0110828b0280c9ec2311278ba401a27aebe443cab6aa0b2d468d60f7f9769",
       "targetSha256": "014747ea034344126fb4ba16a75eca84ce40a01cb278847d23be5d1e5c6a528a"
     },
-    "t70af040aaa6f5394": {
-      "english": "Experience real-time payouts with multiple payment methods, including Crypto, Bank Transfer, Neteller, and Skrill.",
-      "sourceTranslation": "体验实时提现，支持多种支付方式，包括加密货币、银行转账、Neteller 和 Skrill。",
-      "translation": "體驗實時提現，支持多種支付方式，包括加密貨幣、銀行轉賬、Neteller 和 Skrill。",
-      "sourceSha256": "5e10396c2375ee6e2c6d807d4e9958ab4e5edca07e1ef70ebf2af9ece72118d3",
-      "sourceTranslationSha256": "7db88a8a2ba119174c38d512943525c3502c857f8d4f20570f03780374014fd9",
-      "targetSha256": "6dc69bffd728778fb2aa380114ab9de265165624c57b94e9b137eccd1e68cd7d"
-    },
     "t062c919f9605af0d": {
       "english": "trading view chart on devices",
       "sourceTranslation": "设备上的交易视图图表",
@@ -12601,14 +12593,6 @@
       "sourceTranslationSha256": "5e0a8a2e76767be79fcd65a7938970a269365bbf756dd531898673b438914a45",
       "targetSha256": "33bdbab3c5618d41fc5942fe6485db6e177e06499c34b99681908c4cb9579563"
     },
-    "tce2befb69b94d9b0": {
-      "english": "Receive payments via Crypto, Bank Transfer, Neteller, Skrill, PayPal, and more.",
-      "sourceTranslation": "可通过加密货币、银行转账、Neteller、Skrill、PayPal 等方式收款。",
-      "translation": "可通過加密貨幣、銀行轉賬、Neteller、Skrill、PayPal 等方式收款。",
-      "sourceSha256": "9142cee91225b36a34d2819d9bfcac307cb32ebb58d6c491928687969d3c36b4",
-      "sourceTranslationSha256": "0382b789e23c6d37b36fa050482b15e0efb8f338bf55c3ffe1e1fe214a7e32f5",
-      "targetSha256": "3f9a5d47b76dc040a4d9c807b29ea462f3f57e1bbd30946f6e753ee0138d51ef"
-    },
     "te5cac7016cfdcbff": {
       "english": "Real-Time Commission Payouts",
       "sourceTranslation": "实时佣金支付",
@@ -16088,14 +16072,6 @@
       "sourceSha256": "56817b73b113ba7194311cbe7ea51d1117452574ef2adcf5c0549362553721de",
       "sourceTranslationSha256": "60c7f3fb59f1897159d8e31229a63f4009e44d4312ec6db9d64a5349b541d7fb",
       "targetSha256": "3281c9ae3ffb78e89029fc67c5eead9621ad5693f10ad266aab9c626211fdb9e"
-    },
-    "t7ae8059ec3ab1624": {
-      "english": "Experience fast payments with multiple payment options like Crypto, Bank Transfer, Neteller and Skrill.",
-      "sourceTranslation": "通过多种支付选项（如加密货币、银行转账、Neteller和Skrill）体验快速支付。",
-      "translation": "通過多種支付選項（如加密貨幣、銀行轉賬、Neteller和Skrill）體驗快速支付。",
-      "sourceSha256": "8688fea7ce10485e8971e182076323bc341e782851dba10588a1fc3655e81005",
-      "sourceTranslationSha256": "5224be1ab90d7ed37b3c0492bb2e63e971d6d7bf3a3ca4352a72460d5b2d6988",
-      "targetSha256": "7b878d389772ff084ec02500a566fbf53641b28211a6ba8273eb2824d7dd1bdf"
     },
     "tc3ca09ca6204dd32": {
       "english": "Find your next trade with easy access to a wide range of markets.",

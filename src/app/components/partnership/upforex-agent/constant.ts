@@ -59,7 +59,7 @@ export const upforexAgent = [
   {
     boldText: 'Multiple Payment Methods',
     subText:
-      'Receive payments via Crypto, Bank Transfer, Neteller, Skrill, PayPal, and more.',
+      'We have multiple options available to choose from Crypto, Bank Wire Transfer & Bank Card.',
   },
   {
     boldText: 'Real-Time Commission Payouts',

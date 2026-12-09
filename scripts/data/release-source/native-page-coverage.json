@@ -8,8 +8,6 @@
       "url": "/",
       "language": "en",
       "usedKeys": [
-        "t0a69ae3fec68efc5",
-        "td500f7d1c8190691",
         "tcbc215cfc896d21f",
         "td3739d899d37f1cd",
         "tab0fec6f549524b1",
@@ -49,7 +47,7 @@
         "t11a068edc1c00d39",
         "ta400f1cffead15bf",
         "t37ca47a614e30878",
-        "t70af040aaa6f5394",
+        "t39516f79d6467395",
         "t062c919f9605af0d",
         "t043ad8c8675c48ba",
         "te17c08e4fa0b3adc",
@@ -149,8 +147,6 @@
       ],
       "missingKeys": [],
       "sources": {
-        "t0a69ae3fec68efc5": "UPFOREX | Forex, CFD & Crypto Trading Platform on MT5",
-        "td500f7d1c8190691": "Trade forex, CFDs and crypto on MetaTrader 5 with UPFOREX. Enjoy fast execution, competitive spreads and secure global account access.",
         "tcbc215cfc896d21f": "Best forex trading platform",
         "td3739d899d37f1cd": "upforex logo",
         "tab0fec6f549524b1": "Forex CFDs",
@@ -190,7 +186,7 @@
         "t11a068edc1c00d39": "Negative balance protection:",
         "ta400f1cffead15bf": "Trade safely and securely knowing you’ll never lose more than your deposit.",
         "t37ca47a614e30878": "Instant Deposits & Quick Withdrawals:",
-        "t70af040aaa6f5394": "Experience real-time payouts with multiple payment methods, including Crypto, Bank Transfer, Neteller, and Skrill.",
+        "t39516f79d6467395": "We have multiple options available to choose from Crypto, Bank Wire Transfer & Bank Card.",
         "t062c919f9605af0d": "trading view chart on devices",
         "t043ad8c8675c48ba": "Trade Smarter Across Global Assets",
         "te17c08e4fa0b3adc": "Find your next trade with access to a wide range of markets.",
@@ -288,7 +284,7 @@
         "t7ce4aa0400597378": "OR",
         "t6e08409cf6e07bb4": "Information on this site is not directed at residents in any country or jurisdiction where such distribution or use would be contrary to local law or regulation."
       },
-      "textCharacters": 7984
+      "textCharacters": 7959
     },
     {
       "path": "/about-us",
@@ -6893,8 +6889,6 @@
       "url": "/partnerships/partnership-benefits",
       "language": "en",
       "usedKeys": [
-        "t2dac711795bd444b",
-        "t5292a81ac4edffa4",
         "tcbc215cfc896d21f",
         "td3739d899d37f1cd",
         "tab0fec6f549524b1",
@@ -6958,7 +6952,7 @@
         "t47eec8b46abc717c",
         "t65ca04a77c7eb7dd",
         "t693b5c199cb0db83",
-        "tce2befb69b94d9b0",
+        "t39516f79d6467395",
         "te5cac7016cfdcbff",
         "tbc3e5cd08acc2894",
         "tbe2dd72b031311fb",
@@ -7026,8 +7020,6 @@
       ],
       "missingKeys": [],
       "sources": {
-        "t2dac711795bd444b": "UPFOREX Partnership Program | Benefits & Earnings",
-        "t5292a81ac4edffa4": "Explore the UPFOREX Partnership Program for IBs, money managers, educators and influencers. See the benefits and ways to earn.",
         "tcbc215cfc896d21f": "Best forex trading platform",
         "td3739d899d37f1cd": "upforex logo",
         "tab0fec6f549524b1": "Forex CFDs",
@@ -7091,7 +7083,7 @@
         "t47eec8b46abc717c": "Exclusive Training & Market Insights",
         "t65ca04a77c7eb7dd": "Enhance your knowledge and stay ahead in the forex industry.",
         "t693b5c199cb0db83": "Multiple Payment Methods",
-        "tce2befb69b94d9b0": "Receive payments via Crypto, Bank Transfer, Neteller, Skrill, PayPal, and more.",
+        "t39516f79d6467395": "We have multiple options available to choose from Crypto, Bank Wire Transfer & Bank Card.",
         "te5cac7016cfdcbff": "Real-Time Commission Payouts",
         "tbc3e5cd08acc2894": "Withdraw your earnings instantly, any day, any time.",
         "tbe2dd72b031311fb": "No Hidden Fees",
@@ -7157,7 +7149,7 @@
         "t7ce4aa0400597378": "OR",
         "t6e08409cf6e07bb4": "Information on this site is not directed at residents in any country or jurisdiction where such distribution or use would be contrary to local law or regulation."
       },
-      "textCharacters": 6416
+      "textCharacters": 6426
     },
     {
       "path": "/partnerships/ib-programs",

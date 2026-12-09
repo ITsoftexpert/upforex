@@ -3988,12 +3988,15 @@
       ]
     },
     {
-      "key": "t70af040aaa6f5394",
-      "english": "Experience real-time payouts with multiple payment methods, including Crypto, Bank Transfer, Neteller, and Skrill.",
+      "key": "t39516f79d6467395",
+      "english": "We have multiple options available to choose from Crypto, Bank Wire Transfer & Bank Card.",
       "kind": "text",
       "sources": [
         "src/app/components/home/home.component.html",
-        "SSR:/"
+        "SSR:/",
+        "src/app/components/partnership/upforex-agent/constant.ts#subText",
+        "SSR:/partnerships/partnership-benefits",
+        "src/assets/i18n/en.json.HOME.INSTANT_DEPOSITS_DESC"
       ]
     },
     {
@@ -20507,15 +20510,6 @@
       ]
     },
     {
-      "key": "tce2befb69b94d9b0",
-      "english": "Receive payments via Crypto, Bank Transfer, Neteller, Skrill, PayPal, and more.",
-      "kind": "text",
-      "sources": [
-        "src/app/components/partnership/upforex-agent/constant.ts#subText",
-        "SSR:/partnerships/partnership-benefits"
-      ]
-    },
-    {
       "key": "te5cac7016cfdcbff",
       "english": "Real-Time Commission Payouts",
       "kind": "text",
@@ -26371,14 +26365,6 @@
       "kind": "text",
       "sources": [
         "src/assets/i18n/en.json.HOME.INSTANT_DEPOSITS_TITLE"
-      ]
-    },
-    {
-      "key": "t7ae8059ec3ab1624",
-      "english": "Experience fast payments with multiple payment options like Crypto, Bank Transfer, Neteller and Skrill.",
-      "kind": "text",
-      "sources": [
-        "src/assets/i18n/en.json.HOME.INSTANT_DEPOSITS_DESC"
       ]
     },
     {
