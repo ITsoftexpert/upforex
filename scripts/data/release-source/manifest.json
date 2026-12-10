@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "version": "1ea85f681fbce2318140",
-  "recordedAt": "2026-12-09T04:48:01.948847+00:00",
+  "version": "35fcc825e08166410e19",
+  "recordedAt": "2026-12-10T08:00:45.879766+00:00",
   "scope": "Public English audit inputs for reproducible clean-checkout verification. No credentials, results, production DB or paid API.",
   "files": {
-    "native-content-inventory.json": "75becf466a480450f5065f81353421c92aa047a7eb736ff7861b7c043d40688b",
-    "native-page-coverage.json": "22863d74800bfd0add3ffce4908f0888e77d2eb47438e1e79a5da2fc37a4e03d",
+    "native-content-inventory.json": "6f819263f38af59261c7e4734e9e868422e5c24b695069fc4541734db80098f2",
+    "native-page-coverage.json": "5ecec6dfb8c1a0b48cdb07f832408e822699b22cb38e52d9829534ec18edeb4f",
     "english-blog-api.json": "a3b22b769c8ed4c216cf20390c27ea17bb104c69714770e3a8c4e55a6d1f0543",
-    "i18n-coverage-report.json": "43d8ad6b5e231ddf949565621fe65f6485715ea6c05a7db79e72e65245928d39"
+    "i18n-coverage-report.json": "ff35624c9082f1841ca2a0e550e546bed24fd714ce4944db14399609ac5f4b26"
   }
 }

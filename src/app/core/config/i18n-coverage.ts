@@ -1,5 +1,5 @@
 // Generated offline from validated existing translations and English source requirements.
-export const NATIVE_I18N_VERSION = "1ea85f681fbce2318140";
+export const NATIVE_I18N_VERSION = "35fcc825e08166410e19";
 export const DEFAULT_PUBLIC_KEYWORDS = "Best forex trading platform";
 export const COMPLETED_NATIVE_LANGUAGES: readonly string[] = ["hi","ar","fr","es","de","zh-CN","zh-TW","ja","pt","ru"];
 export const ENGLISH_METADATA_ONLY_PAGES: readonly string[] = [];

@@ -592,3 +592,26 @@ test('English blog listing requires actual CMS cards and full descriptions befor
  assert.throws(()=>verifyEnglishBlogListing(root(loaded.replace('Review the disclosure before trading.','Review')), [article]),/real article description/);
  assert.throws(()=>verifyEnglishBlogListing(root(loaded),Array.from({length:10},()=>article)),/complete first page/);
 });
+
+test('current partnership contact messages have exact-source native catalogs before release',()=>{
+  const fs=require('node:fs'),path=require('node:path'),ts=require('typescript');
+  const source=fs.readFileSync(path.join(u.root,'src/app/components/partnership/partnership-programs/constant.ts'),'utf8');
+  const exported={};
+  new Function('exports',ts.transpileModule(source,{compilerOptions:{module:ts.ModuleKind.CommonJS}}).outputText)(exported);
+  const messages=exported.partnershipPrograms.flatMap(program=>program.headingSecondary)
+    .map(section=>section.text).filter(text=>typeof text==='string'&&/@upforex\.com/.test(text));
+  assert(messages.length>0,'Current partnership contact copy must be inspected');
+  const inventory=new Map(u.read('tmp/native-content-inventory.json').entries.map(row=>[row.key,row]));
+  const validate=require('./verify-native-release.cjs').catalogValidator(inventory);
+  const version=u.coverage().NATIVE_I18N_VERSION;
+  for(const language of ['en',...u.languages]){
+    const catalog=u.read('src/assets/i18n/native/'+version+'/'+language+'/'+u.contentKey('/partnerships')+'.json');
+    assert.equal(catalog?.__nativeI18nVersion,version,language+': active catalog required');
+    for(const message of messages){
+      const english=u.normalizeContent(message),key=u.contentKey(english);
+      assert.equal(inventory.get(key)?.english,english,'Source inventory must match current contact text: '+english);
+      assert(catalog.__nativeSourceKeys.includes(key),language+': contact text changed without updating native source keys');
+      if(language!=='en')assert.deepEqual(validate(key,catalog.COPY[key],language),[],language+': translated contact text must preserve the current email');
+    }
+  }
+});
