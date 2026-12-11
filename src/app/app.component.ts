@@ -82,7 +82,7 @@ export class AppComponent implements OnInit, OnDestroy {
         globals.Tawk_LoadStart = new Date();
         const script = this.document.createElement('script');
         script.async = true;
-        script.src = 'https://embed.tawk.to/67c736fc31a20f190e279ac9/1ilh2titl';
+        script.src = 'https://embed.tawk.to/6b1a8810d2407843c541b4b6/1k9fq717u';
         script.charset = 'UTF-8'; script.crossOrigin = '*';
         script.setAttribute('data-upforex-chat', '');
         this.document.body.appendChild(script);

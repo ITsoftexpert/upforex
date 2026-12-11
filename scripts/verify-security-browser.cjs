@@ -97,7 +97,7 @@ async function main(){
   records.push({check:'Video downloads, visibly fits and advances on scroll, then pauses offscreen',passed:true,video:homeVideo});
   await evaluate("window.dispatchEvent(new Event('pointerdown'))");
   assert.equal(await evaluate("document.querySelectorAll('script[data-upforex-chat]').length"),1,'Chat loads once on interaction');
-  assert.equal(await evaluate("document.querySelector('script[data-upforex-chat]').src"),'https://embed.tawk.to/67c736fc31a20f190e279ac9/1ilh2titl');
+  assert.equal(await evaluate("document.querySelector('script[data-upforex-chat]').src"),'https://embed.tawk.to/6b1a8810d2407843c541b4b6/1k9fq717u');
   records.push({check:'Existing chat loader remains available and loads only once',passed:true,scope:'Loader verified; vendor domain/account availability is external'});
   await evaluate("document.querySelector('#languages').click()");
   await waitFor("document.querySelector('#languages').getAttribute('aria-expanded')==='true'",'ng-bootstrap language dropdown opens');
