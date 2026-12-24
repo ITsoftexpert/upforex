@@ -1,0 +1,138 @@
+{
+  "labels": [
+    "Erste Schritte",
+    "Konten",
+    "Ein- und Auszahlungen",
+    "Handelsbedingungen",
+    "Märkte und Plattform",
+    "Boni und Partner",
+    "Regulierung und Support",
+    "Hilfezentrum",
+    "Wie können wir",
+    "Ihnen helfen?",
+    "Antworten zu Konten, Einzahlungen, Handelsbedingungen und Support an einem Ort.",
+    "Suchen, z. B.: Auszahlung, Hebel, Verifizierung",
+    "Häufige Fragen durchsuchen",
+    "Fragenkategorien",
+    "{0} Frage",
+    "{0} Fragen",
+    "Alle einklappen",
+    "Alle aufklappen",
+    "Link zu dieser Antwort",
+    "Keine passenden Fragen. Versuchen Sie ein anderes Wort oder",
+    "fragen Sie unser Team",
+    "E-Mail senden",
+    "Rufen Sie uns an",
+    "Mo–Sa, 9 Uhr morgens bis 5 Uhr nachmittags",
+    "Live-Chat",
+    "Jetzt mit unserem Team chatten",
+    "Bereit für den Handel?",
+    "Eröffnen Sie in wenigen Minuten ein Konto oder üben Sie zunächst mit einem kostenlosen Demokonto.",
+    "Live-Konto eröffnen",
+    "Kostenloses Demokonto testen",
+    "Risikohinweis:",
+    "CFDs sind komplexe Instrumente und bergen aufgrund der Hebelwirkung ein hohes Risiko, schnell Geld zu verlieren. Prüfen Sie, ob Sie die Funktionsweise von CFDs verstehen und das hohe Risiko eines Verlusts Ihres Geldes tragen können."
+  ],
+  "pairs": [
+    [
+      "Wie eröffne ich ein Konto bei UPFOREX?",
+      "Registrieren Sie sich auf client.upforex.live, bestätigen Sie Ihre E-Mail-Adresse, laden Sie Identitäts- und Adressnachweise hoch, zahlen Sie Geld ein und laden Sie MetaTrader 5 herunter. Unser Team hilft Ihnen bei jedem Schritt."
+    ],
+    [
+      "Welche Dokumente brauche ich zur Kontoverifizierung?",
+      "Einen gültigen Identitätsnachweis und einen aktuellen Adressnachweis. In manchen Fällen bitten wir zusätzlich um Angaben zur Herkunft Ihrer Gelder."
+    ],
+    [
+      "Wie lange dauert die Verifizierung?",
+      "Die Verifizierung ist in der Regel innerhalb von 30 Minuten abgeschlossen. In manchen Fällen kann sie bis zu 24 Stunden dauern."
+    ],
+    [
+      "Kann ich den Handel vor einer Einzahlung testen?",
+      "Ja. Mit einem kostenlosen Demokonto können Sie in MetaTrader 5 mit virtuellem Guthaben üben."
+    ],
+    [
+      "Aus welchen Ländern akzeptieren Sie Kunden?",
+      "Wir begrüßen Kunden weltweit. Unsere Dienste stehen Einwohnern der USA, Kubas, des Irak, Myanmars, Nordkoreas, des Sudan, Russlands und des Iran nicht zur Verfügung. Einige Länder beschränken den CFD-Handel außerdem vor Ort. Bei Unsicherheiten berät Sie unser Team."
+    ],
+    [
+      "Welche Kontotypen bieten Sie an?",
+      "Standard (ab $100, Spreads ab 0.1 Pips, ohne Provision), Pro-ECN (ab $1,000, Spreads ab 0 Pips, $7 Provision je Round-Turn-Lot auf Forex und Metalle) und Elite-ECN (ab $5,000, Spreads ab 0.1 Pips, ohne Provision). Alle Konten werden in USD geführt und nutzen MetaTrader 5."
+    ],
+    [
+      "Kann ich meinen Kontotyp später ändern?",
+      "Ja, mit unserer Zustimmung. Wenden Sie sich einfach an unser Support-Team."
+    ],
+    [
+      "Bieten Sie islamische Konten ohne Swaps an?",
+      "Ja, in berechtigten Fällen sind swapfreie Konten verfügbar. Unser Team bestätigt Ihnen die Voraussetzungen und Bedingungen."
+    ],
+    [
+      "Wie kann ich Geld einzahlen?",
+      "Mit Kryptowährungen, Banküberweisung oder Bankkarte über Ihren persönlichen Bereich. Zahlungen müssen von einem Konto auf Ihren eigenen Namen stammen."
+    ],
+    [
+      "Wie lange dauern Ein- und Auszahlungen?",
+      "Krypto-Einzahlungen werden gewöhnlich innerhalb von 5 bis 15 Minuten gutgeschrieben. Einzahlungen per Banküberweisung und Bankkarte werden in der Regel am selben Tag bearbeitet, wobei Banklaufzeiten variieren können. Krypto-Auszahlungen werden innerhalb von 15 Minuten bearbeitet. Auszahlungen per Banküberweisung hängen von den jeweiligen Bearbeitungszeiten der Banken ab."
+    ],
+    [
+      "Gibt es Ein- oder Auszahlungsgebühren?",
+      "Wir berechnen keine Gebühren für Ein- oder Auszahlungen. Ihre Bank oder das Netzwerk kann jedoch eigene Gebühren erheben."
+    ],
+    [
+      "Kann ich auf das Konto einer anderen Person auszahlen?",
+      "Nein. Zu Ihrer Sicherheit und gemäß den Vorschriften zur Geldwäschebekämpfung sind Zahlungen an und von Dritten nicht erlaubt."
+    ],
+    [
+      "Welchen Hebel bieten Sie an?",
+      "Der Hebel ist dynamisch. Er beträgt maximal bis zu 1:500, der Standardhebel ist 1:100. Indizes, Energien, Aktien-CFDs und Krypto-CFDs haben üblicherweise 1:20 bis 1:50. Rund um wichtige Nachrichten sowie vor Wochenenden und Feiertagen wird der Hebel auf maximal 1:100 reduziert, auch für offene Positionen. Einzelheiten finden Sie in unserer Hebeltabelle. Hebel verstärken sowohl Gewinne als auch Verluste."
+    ],
+    [
+      "Wie hoch ist das Stop-out-Niveau?",
+      "Positionen werden automatisch geschlossen, sobald Ihr Margin-Level 30% erreicht, beginnend mit der Position mit dem größten Verlust. Wir versenden keine Margin-Call-Benachrichtigungen. Überwachen Sie deshalb Ihr Margin-Level in MT5."
+    ],
+    [
+      "Welche Handelsstile sind erlaubt?",
+      "Wir erlauben viele Stile, darunter Expert Advisors, Daytrading und Hedging innerhalb eines Kontos. Trades müssen mindestens fünf Minuten offen bleiben. Hedging über mehrere Konten oder Broker, Arbitrage und weitere in unseren Allgemeinen Bedingungen genannte Praktiken sind nicht zulässig."
+    ],
+    [
+      "Berechnen Sie Swaps?",
+      "Ja. Bei über Nacht gehaltenen Positionen kann ein Swap belastet oder gutgeschrieben werden. Die Swapsätze je Symbol finden Sie in unseren Kontraktspezifikationen."
+    ],
+    [
+      "Was kann ich handeln?",
+      "CFDs auf Forex, Gold und andere Edelmetalle, Indizes, Energien wie Öl und Erdgas, Aktien und Kryptowährungen, alles über ein MetaTrader 5-Konto."
+    ],
+    [
+      "Wie kann ich Gold handeln?",
+      "Eröffnen und finanzieren Sie ein Konto, um Gold (XAU/USD) als CFD in MetaTrader 5 zu handeln. Sie können Long- oder Short-Positionen eingehen, ohne physisches Gold zu besitzen. Gold ist ein gehebeltes Produkt, dessen Preise sich schnell ändern können."
+    ],
+    [
+      "Welche Plattform verwenden Sie?",
+      "MetaTrader 5 für Windows, Mac, iOS, Android und das Web. Sie bietet 80+ Indikatoren, 21 Zeitrahmen, Markttiefe, Ein-Klick-Handel und Expert Advisors."
+    ],
+    [
+      "Bieten Sie Boni an?",
+      "Wir bieten gelegentlich Trading-Bonus-Aktionen an, die zusätzliche Handelsmargin bereitstellen. Der Bonus selbst ist nicht auszahlbar, Handelsgewinne jedoch schon, sofern die Angebotsbedingungen erfüllt sind. Die Bonusbedingungen werden während jeder Aktion an Ihre registrierte E-Mail-Adresse geschickt."
+    ],
+    [
+      "Wie kann ich Partner werden?",
+      "Wir bieten flexible Partnerschaftsmodelle für Introducing Broker, Affiliates und andere Partner. Kontaktieren Sie support@upforex.com. Unser Team bespricht einen passenden Plan mit Ihnen."
+    ],
+    [
+      "Ist UPFOREX reguliert?",
+      "UPFOREX ist die Marke von UP Global Markets Ltd, lizenziert von der Financial Services Commission (FSC) von Mauritius als Investment Dealer (Full Service Dealer, ohne Übernahme von Emissionen), Lizenznummer GB25204570. Unser verbundener Partner in den VAE, UPFOREX Financial Services LLC, ist von der Kapitalmarktaufsicht der VAE unter Lizenznummer 20200000350 ausschließlich für Vermittlungsdienste lizenziert."
+    ],
+    [
+      "Bieten Sie Anlageberatung an?",
+      "Nein. Wir bieten ausschließlich Ausführungsdienste; alle Handelsentscheidungen treffen Sie selbst. Unsere kostenlosen Tools und Marktinformationen können Ihre eigene Analyse unterstützen."
+    ],
+    [
+      "Wie kann ich Sie kontaktieren?",
+      "Schreiben Sie an support@upforex.com, rufen Sie +230 5500 4578 an oder nutzen Sie den Live-Chat. Unser Team ist montags bis samstags von 9 Uhr morgens bis 5 Uhr nachmittags erreichbar."
+    ],
+    [
+      "Wie reiche ich eine Beschwerde ein?",
+      "Kontaktieren Sie zuerst support@upforex.com. Wenn Sie nicht zufrieden sind, schreiben Sie an compliance@upforex.com: Wir bestätigen den Eingang innerhalb von 2 Arbeitstagen und geben in der Regel innerhalb von 10 Arbeitstagen eine abschließende Antwort. Danach können Sie sich an die FSC Mauritius oder das Büro der Ombudsperson für Finanzdienstleistungen wenden. Siehe unsere Richtlinie zur Beschwerdebearbeitung."
+    ]
+  ]
+}

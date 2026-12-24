@@ -1,0 +1,138 @@
+{
+  "labels": [
+    "Primeiros passos",
+    "Contas",
+    "Depósitos e levantamentos",
+    "Condições de negociação",
+    "Mercados e plataforma",
+    "Bónus e parceiros",
+    "Regulação e apoio",
+    "Centro de ajuda",
+    "Como podemos",
+    "ajudá-lo?",
+    "Respostas sobre contas, financiamento, condições de negociação e apoio, num só lugar.",
+    "Pesquise, por exemplo: levantamento, alavancagem, verificação",
+    "Pesquisar perguntas frequentes",
+    "Categorias de perguntas",
+    "{0} pergunta",
+    "{0} perguntas",
+    "Recolher tudo",
+    "Expandir tudo",
+    "Ligação para esta resposta",
+    "Nenhuma pergunta corresponde. Experimente outra palavra ou",
+    "contacte a nossa equipa",
+    "Envie-nos um e-mail",
+    "Ligue-nos",
+    "Seg–sáb, das 9 da manhã às 5 da tarde",
+    "Chat em direto",
+    "Fale agora com a nossa equipa",
+    "Pronto para começar a negociar?",
+    "Abra uma conta em minutos ou pratique primeiro numa demonstração gratuita.",
+    "Abrir conta real",
+    "Experimentar demonstração gratuita",
+    "Aviso de risco:",
+    "Os CFD são instrumentos complexos e apresentam um risco elevado de perder dinheiro rapidamente devido à alavancagem. Considere se compreende o funcionamento dos CFD e se pode suportar o risco elevado de perder o seu dinheiro."
+  ],
+  "pairs": [
+    [
+      "Como abro uma conta na UPFOREX?",
+      "Registe-se em client.upforex.live, verifique o seu e-mail, carregue um documento de identificação e um comprovativo de morada, deposite fundos e descarregue o MetaTrader 5. A nossa equipa pode ajudá-lo em qualquer etapa."
+    ],
+    [
+      "Que documentos preciso para verificar a conta?",
+      "Um documento de identificação válido e um comprovativo de morada recente. Em alguns casos, podemos também solicitar informações sobre a origem dos fundos."
+    ],
+    [
+      "Quanto tempo demora a verificação?",
+      "A verificação é geralmente concluída em 30 minutos. Em alguns casos, pode demorar até 24 horas."
+    ],
+    [
+      "Posso experimentar a negociação antes de depositar?",
+      "Sim. Uma conta de demonstração gratuita permite praticar no MetaTrader 5 com fundos virtuais."
+    ],
+    [
+      "De que países aceitam clientes?",
+      "Aceitamos clientes de todo o mundo. Os nossos serviços não estão disponíveis para residentes dos Estados Unidos, Cuba, Iraque, Myanmar, Coreia do Norte, Sudão, Rússia ou Irão. Alguns países também restringem localmente a negociação de CFD. Em caso de dúvida, a nossa equipa pode aconselhá-lo."
+    ],
+    [
+      "Que tipos de conta oferecem?",
+      "Standard (a partir de $100, spreads a partir de 0.1 pips, sem comissão), Pro-ECN (a partir de $1,000, spreads a partir de 0 pips, comissão de $7 por lote completo de ida e volta em forex e metais) e Elite-ECN (a partir de $5,000, spreads a partir de 0.1 pips, sem comissão). Todas as contas são em USD e utilizam o MetaTrader 5."
+    ],
+    [
+      "Posso alterar o tipo de conta mais tarde?",
+      "Sim, mediante a nossa aprovação. Basta contactar a equipa de apoio."
+    ],
+    [
+      "Oferecem contas islâmicas sem swaps?",
+      "Sim, estão disponíveis contas sem swaps nos casos elegíveis. A nossa equipa pode confirmar a elegibilidade e as condições."
+    ],
+    [
+      "Como posso depositar fundos?",
+      "Com criptomoedas, transferência bancária ou cartão bancário através da Área pessoal. Os pagamentos têm de vir de uma conta em seu nome."
+    ],
+    [
+      "Quanto tempo demoram os depósitos e levantamentos?",
+      "Os depósitos em criptomoedas são normalmente creditados em 5 a 15 minutos. Os depósitos por transferência e cartão bancário são geralmente processados no próprio dia, embora os prazos bancários possam variar. Os levantamentos em criptomoedas são processados em 15 minutos. Os levantamentos por transferência dependem dos prazos de processamento do banco, que podem variar."
+    ],
+    [
+      "Existem taxas de depósito ou levantamento?",
+      "Não cobramos taxas por depósitos ou levantamentos. No entanto, o seu banco ou a rede podem cobrar taxas próprias."
+    ],
+    [
+      "Posso levantar para a conta de outra pessoa?",
+      "Não. Para sua segurança e em conformidade com as regras de prevenção do branqueamento de capitais, não são permitidos pagamentos de ou para terceiros."
+    ],
+    [
+      "Que alavancagem oferecem?",
+      "A alavancagem é dinâmica. O máximo é de até 1:500 e a alavancagem padrão é 1:100. Índices, energias, CFD sobre ações e criptomoedas têm normalmente entre 1:20 e 1:50. A alavancagem é reduzida para um máximo de 1:100 em torno de notícias importantes e antes dos fins de semana e feriados, incluindo posições abertas. Consulte a Tabela de alavancagem para obter todos os detalhes. A alavancagem amplia tanto os lucros como as perdas."
+    ],
+    [
+      "Qual é o nível de stop-out?",
+      "As posições são fechadas automaticamente quando o nível de margem atinge 30%, começando pela posição com a maior perda. Não enviamos notificações de chamada de margem, pelo que deve acompanhar o nível de margem no MT5."
+    ],
+    [
+      "Que estilos de negociação são permitidos?",
+      "Aceitamos vários estilos, incluindo Expert Advisors, negociação intradiária e cobertura dentro da mesma conta. As operações devem permanecer abertas durante pelo menos cinco minutos. Não são permitidas coberturas entre contas ou corretoras, arbitragem nem outras práticas indicadas nas nossas Condições gerais."
+    ],
+    [
+      "Cobram swaps?",
+      "Sim. As posições mantidas durante a noite podem gerar um débito ou crédito de swap. As taxas por símbolo encontram-se nas Especificações dos contratos."
+    ],
+    [
+      "O que posso negociar?",
+      "CFD sobre forex, ouro e outros metais preciosos, índices, energias como petróleo e gás natural, ações e criptomoedas, tudo através de uma conta MetaTrader 5."
+    ],
+    [
+      "Como posso negociar ouro?",
+      "Abra uma conta e deposite fundos, depois negocie ouro (XAU/USD) como CFD no MetaTrader 5. Pode abrir posições longas ou curtas sem possuir ouro físico. O ouro é um produto alavancado e os preços podem variar rapidamente."
+    ],
+    [
+      "Que plataforma utilizam?",
+      "MetaTrader 5 para Windows, Mac, iOS, Android e web. Oferece 80+ indicadores, 21 períodos temporais, profundidade de mercado, negociação com um clique e Expert Advisors."
+    ],
+    [
+      "Oferecem bónus?",
+      "Ocasionalmente realizamos promoções de bónus de negociação, que proporcionam margem adicional. O bónus em si não pode ser levantado, mas os lucros da negociação podem, sujeitos às condições da oferta. Os termos do bónus são enviados para o e-mail registado durante cada promoção."
+    ],
+    [
+      "Como posso tornar-me parceiro?",
+      "Oferecemos planos flexíveis para corretores introdutores, afiliados e outros parceiros. Contacte support@upforex.com e a nossa equipa discutirá consigo um plano."
+    ],
+    [
+      "A UPFOREX é regulada?",
+      "UPFOREX é a marca da UP Global Markets Ltd, licenciada pela Financial Services Commission (FSC) das Maurícias como Investment Dealer (intermediário de serviço completo, excluindo a tomada firme), licença GB25204570. O nosso parceiro afiliado nos EAU, UPFOREX Financial Services LLC, é licenciado pela Autoridade do Mercado de Capitais dos EAU, licença 20200000350, apenas para serviços de apresentação de clientes."
+    ],
+    [
+      "Prestam aconselhamento de investimento?",
+      "Não. Prestamos apenas serviços de execução, pelo que todas as decisões de negociação são suas. As nossas ferramentas gratuitas e recursos de mercado podem apoiar a sua própria análise."
+    ],
+    [
+      "Como posso contactar-vos?",
+      "Envie um e-mail para support@upforex.com, ligue para +230 5500 4578 ou utilize o chat em direto. A nossa equipa está disponível de segunda-feira a sábado, das 9 da manhã às 5 da tarde."
+    ],
+    [
+      "Como apresento uma reclamação?",
+      "Contacte primeiro support@upforex.com. Se não estiver satisfeito, envie um e-mail para compliance@upforex.com: confirmamos a receção em 2 dias úteis e geralmente damos uma resposta final em 10 dias úteis. Poderá depois remeter o assunto à FSC Mauritius ou ao Gabinete do Provedor dos Serviços Financeiros. Consulte a nossa Política de tratamento de reclamações."
+    ]
+  ]
+}

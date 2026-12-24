@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "version": "35fcc825e08166410e19",
-  "recordedAt": "2026-12-10T08:00:45.879766+00:00",
+  "recordedAt": "2026-12-24T12:23:17.944Z",
   "scope": "Public English audit inputs for reproducible clean-checkout verification. No credentials, results, production DB or paid API.",
   "files": {
-    "native-content-inventory.json": "6f819263f38af59261c7e4734e9e868422e5c24b695069fc4541734db80098f2",
-    "native-page-coverage.json": "5ecec6dfb8c1a0b48cdb07f832408e822699b22cb38e52d9829534ec18edeb4f",
+    "native-content-inventory.json": "7f1d4c1323a5d3e03bbc1b77fec54e232b5e36e123121dfd0d1403951a93a938",
+    "native-page-coverage.json": "9dab5d354e7b114141d4e485d3514bbbc955ef3d1dc1be9e85390623c7fee9ce",
     "english-blog-api.json": "a3b22b769c8ed4c216cf20390c27ea17bb104c69714770e3a8c4e55a6d1f0543",
     "i18n-coverage-report.json": "ff35624c9082f1841ca2a0e550e546bed24fd714ce4944db14399609ac5f4b26"
   }

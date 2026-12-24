@@ -24286,7 +24286,8 @@
         "SSR:/blogs/why-starting-with-a-demo-is-key-a-beginner",
         "SSR:/blogs/how-to-start-forex-trading-for-beginners",
         "SSR:/blogs/forex-trading",
-        "SSR:/blogs/trump-tariff"
+        "SSR:/blogs/trump-tariff",
+        "src/app/components/resources/faq/faq.data.ts"
       ]
     },
     {
@@ -88604,6 +88605,654 @@
       "kind": "text",
       "sources": [
         "src/app/components/contact-us/contact-us.component.html"
+      ]
+    },
+    {
+      "key": "tc050521e2ea8c726",
+      "english": "Getting started",
+      "kind": "text",
+      "sources": [
+        "src/app/components/resources/faq/faq.data.ts"
+      ]
+    },
+    {
+      "key": "t622eeefc8b8491dc",
+      "english": "Deposits & withdrawals",
+      "kind": "text",
+      "sources": [
+        "src/app/components/resources/faq/faq.data.ts"
+      ]
+    },
+    {
+      "key": "t2a82802886524026",
+      "english": "Trading conditions",
+      "kind": "text",
+      "sources": [
+        "src/app/components/resources/faq/faq.data.ts"
+      ]
+    },
+    {
+      "key": "t9cd47a671d0fe76b",
+      "english": "Markets & platform",
+      "kind": "text",
+      "sources": [
+        "src/app/components/resources/faq/faq.data.ts"
+      ]
+    },
+    {
+      "key": "tf1287f99740f1b6d",
+      "english": "Bonuses & partners",
+      "kind": "text",
+      "sources": [
+        "src/app/components/resources/faq/faq.data.ts"
+      ]
+    },
+    {
+      "key": "tf89bf6d0eb7b9d58",
+      "english": "Regulation & support",
+      "kind": "text",
+      "sources": [
+        "src/app/components/resources/faq/faq.data.ts"
+      ]
+    },
+    {
+      "key": "td0d8f89584ad861f",
+      "english": "Help Centre",
+      "kind": "text",
+      "sources": [
+        "src/app/components/resources/faq/faq.data.ts"
+      ]
+    },
+    {
+      "key": "tb50d18d598393a8b",
+      "english": "How can we",
+      "kind": "text",
+      "sources": [
+        "src/app/components/resources/faq/faq.data.ts"
+      ]
+    },
+    {
+      "key": "t677e531ae1355628",
+      "english": "help you?",
+      "kind": "text",
+      "sources": [
+        "src/app/components/resources/faq/faq.data.ts"
+      ]
+    },
+    {
+      "key": "t83cda2730c6f1ed1",
+      "english": "Answers about accounts, funding, trading conditions and support, in one place.",
+      "kind": "text",
+      "sources": [
+        "src/app/components/resources/faq/faq.data.ts"
+      ]
+    },
+    {
+      "key": "t1e98f0c8267ecad4",
+      "english": "Search e.g. withdrawal, leverage, verification",
+      "kind": "text",
+      "sources": [
+        "src/app/components/resources/faq/faq.data.ts"
+      ]
+    },
+    {
+      "key": "t6f79f2aee3c63b4e",
+      "english": "Search FAQs",
+      "kind": "text",
+      "sources": [
+        "src/app/components/resources/faq/faq.data.ts"
+      ]
+    },
+    {
+      "key": "t6a5303d1927804a5",
+      "english": "FAQ categories",
+      "kind": "text",
+      "sources": [
+        "src/app/components/resources/faq/faq.data.ts"
+      ]
+    },
+    {
+      "key": "t39c250df3d56cdbd",
+      "english": "{0} question",
+      "kind": "text",
+      "sources": [
+        "src/app/components/resources/faq/faq.data.ts"
+      ]
+    },
+    {
+      "key": "t98e4fec4e830852e",
+      "english": "{0} questions",
+      "kind": "text",
+      "sources": [
+        "src/app/components/resources/faq/faq.data.ts"
+      ]
+    },
+    {
+      "key": "tcaf8f5a1f33f484f",
+      "english": "Collapse all",
+      "kind": "text",
+      "sources": [
+        "src/app/components/resources/faq/faq.data.ts"
+      ]
+    },
+    {
+      "key": "t71c52e06ecb5c982",
+      "english": "Expand all",
+      "kind": "text",
+      "sources": [
+        "src/app/components/resources/faq/faq.data.ts"
+      ]
+    },
+    {
+      "key": "te7c3d280a9c257a4",
+      "english": "Link to this answer",
+      "kind": "text",
+      "sources": [
+        "src/app/components/resources/faq/faq.data.ts"
+      ]
+    },
+    {
+      "key": "t43e602f975c6b30f",
+      "english": "No matching questions. Try another word, or",
+      "kind": "text",
+      "sources": [
+        "src/app/components/resources/faq/faq.data.ts"
+      ]
+    },
+    {
+      "key": "t050d080114ec1609",
+      "english": "ask our team",
+      "kind": "text",
+      "sources": [
+        "src/app/components/resources/faq/faq.data.ts"
+      ]
+    },
+    {
+      "key": "t236bdcd93f3d130f",
+      "english": "Email us",
+      "kind": "text",
+      "sources": [
+        "src/app/components/resources/faq/faq.data.ts"
+      ]
+    },
+    {
+      "key": "t9e05644bdedd80a1",
+      "english": "Call us",
+      "kind": "text",
+      "sources": [
+        "src/app/components/resources/faq/faq.data.ts"
+      ]
+    },
+    {
+      "key": "t0159240802585a9e",
+      "english": "Mon–Sat, 9 AM–5 PM",
+      "kind": "text",
+      "sources": [
+        "src/app/components/resources/faq/faq.data.ts"
+      ]
+    },
+    {
+      "key": "t91ef57b39e046f6d",
+      "english": "Live chat",
+      "kind": "text",
+      "sources": [
+        "src/app/components/resources/faq/faq.data.ts"
+      ]
+    },
+    {
+      "key": "te1b2310cae96493a",
+      "english": "Chat with our team now",
+      "kind": "text",
+      "sources": [
+        "src/app/components/resources/faq/faq.data.ts"
+      ]
+    },
+    {
+      "key": "t584d71715e9a6f49",
+      "english": "Ready to start trading?",
+      "kind": "text",
+      "sources": [
+        "src/app/components/resources/faq/faq.data.ts"
+      ]
+    },
+    {
+      "key": "te24d5cfeda580b5c",
+      "english": "Open an account in minutes, or practise first on a free demo.",
+      "kind": "text",
+      "sources": [
+        "src/app/components/resources/faq/faq.data.ts"
+      ]
+    },
+    {
+      "key": "tc76fdd1e4569d8e6",
+      "english": "Open live account",
+      "kind": "text",
+      "sources": [
+        "src/app/components/resources/faq/faq.data.ts"
+      ]
+    },
+    {
+      "key": "t12053170c3f98fec",
+      "english": "Try a free demo",
+      "kind": "text",
+      "sources": [
+        "src/app/components/resources/faq/faq.data.ts"
+      ]
+    },
+    {
+      "key": "t87836c1897952c96",
+      "english": "Risk warning:",
+      "kind": "text",
+      "sources": [
+        "src/app/components/resources/faq/faq.data.ts"
+      ]
+    },
+    {
+      "key": "tc99f7d754549fa0f",
+      "english": "CFDs are complex instruments and come with a high risk of losing money rapidly due to leverage. Consider whether you understand how CFDs work and whether you can afford to take the high risk of losing your money.",
+      "kind": "text",
+      "sources": [
+        "src/app/components/resources/faq/faq.data.ts"
+      ]
+    },
+    {
+      "key": "t3284813b0ba39af3",
+      "english": "How do I open an account with UPFOREX?",
+      "kind": "text",
+      "sources": [
+        "src/app/components/resources/faq/faq.data.ts"
+      ]
+    },
+    {
+      "key": "t84c73df069736892",
+      "english": "Register at <span data-i18n-slot=\"0\">client.upforex.live</span>, verify your email, upload proof of identity and proof of address, then fund your account and download MetaTrader 5. Our team is happy to guide you at any step.",
+      "kind": "html",
+      "sources": [
+        "src/app/components/resources/faq/faq.data.ts"
+      ]
+    },
+    {
+      "key": "t8193a50a5397f9ca",
+      "english": "Which documents do I need to verify my account?",
+      "kind": "text",
+      "sources": [
+        "src/app/components/resources/faq/faq.data.ts"
+      ]
+    },
+    {
+      "key": "t8cbdd47dbf4f10dd",
+      "english": "A valid proof of identity and a recent proof of address. In some cases we may also ask for information about your source of funds.",
+      "kind": "text",
+      "sources": [
+        "src/app/components/resources/faq/faq.data.ts"
+      ]
+    },
+    {
+      "key": "t412625e9f8126cdf",
+      "english": "How long does verification take?",
+      "kind": "text",
+      "sources": [
+        "src/app/components/resources/faq/faq.data.ts"
+      ]
+    },
+    {
+      "key": "t9433ca47e5110a9f",
+      "english": "Verification is generally completed within 30 minutes. In some cases it may take up to 24 hours.",
+      "kind": "text",
+      "sources": [
+        "src/app/components/resources/faq/faq.data.ts"
+      ]
+    },
+    {
+      "key": "tbe26afe1fe8b46a3",
+      "english": "Can I try trading before I deposit?",
+      "kind": "text",
+      "sources": [
+        "src/app/components/resources/faq/faq.data.ts"
+      ]
+    },
+    {
+      "key": "tdb0c01370dd7ab0f",
+      "english": "Yes. A free demo account lets you practise on MetaTrader 5 with virtual funds.",
+      "kind": "text",
+      "sources": [
+        "src/app/components/resources/faq/faq.data.ts"
+      ]
+    },
+    {
+      "key": "tecfc2cd31a6afb7d",
+      "english": "Which countries do you accept clients from?",
+      "kind": "text",
+      "sources": [
+        "src/app/components/resources/faq/faq.data.ts"
+      ]
+    },
+    {
+      "key": "tcc0498cde53c6f35",
+      "english": "We welcome clients globally. Our services are not available to residents of the United States, Cuba, Iraq, Myanmar, North Korea, Sudan, Russia or Iran, and some countries restrict CFD trading locally. If you're unsure, our team will gladly advise you.",
+      "kind": "text",
+      "sources": [
+        "src/app/components/resources/faq/faq.data.ts"
+      ]
+    },
+    {
+      "key": "tb0dc6c08686cf4aa",
+      "english": "What account types do you offer?",
+      "kind": "text",
+      "sources": [
+        "src/app/components/resources/faq/faq.data.ts"
+      ]
+    },
+    {
+      "key": "tf014e937e397238f",
+      "english": "Standard (from $100, spreads from 0.1 pips, no commission), Pro-ECN (from $1,000, spreads from 0 pips, $7 commission per round lot on forex and metals) and Elite-ECN (from $5,000, spreads from 0.1 pips, no commission). All accounts are in USD and trade on MetaTrader 5.",
+      "kind": "text",
+      "sources": [
+        "src/app/components/resources/faq/faq.data.ts"
+      ]
+    },
+    {
+      "key": "t4e6dabbc6c3f0bba",
+      "english": "Can I change my account type later?",
+      "kind": "text",
+      "sources": [
+        "src/app/components/resources/faq/faq.data.ts"
+      ]
+    },
+    {
+      "key": "tc39d883905ac7649",
+      "english": "Yes, with our approval. Just contact our support team.",
+      "kind": "text",
+      "sources": [
+        "src/app/components/resources/faq/faq.data.ts"
+      ]
+    },
+    {
+      "key": "t4cdbdc253c9f2d45",
+      "english": "Do you offer Islamic (swap-free) accounts?",
+      "kind": "text",
+      "sources": [
+        "src/app/components/resources/faq/faq.data.ts"
+      ]
+    },
+    {
+      "key": "t3afd081c67371fbe",
+      "english": "Yes, swap-free accounts are available in eligible cases. Our team can confirm the eligibility and conditions for you.",
+      "kind": "text",
+      "sources": [
+        "src/app/components/resources/faq/faq.data.ts"
+      ]
+    },
+    {
+      "key": "tf88aa2757aea0663",
+      "english": "How can I fund my account?",
+      "kind": "text",
+      "sources": [
+        "src/app/components/resources/faq/faq.data.ts"
+      ]
+    },
+    {
+      "key": "t69a273a67083c07e",
+      "english": "By crypto, bank wire transfer or bank card, through your Personal Area. Payments must come from an account in your own name.",
+      "kind": "text",
+      "sources": [
+        "src/app/components/resources/faq/faq.data.ts"
+      ]
+    },
+    {
+      "key": "t228f9b007df764c4",
+      "english": "How long do deposits and withdrawals take?",
+      "kind": "text",
+      "sources": [
+        "src/app/components/resources/faq/faq.data.ts"
+      ]
+    },
+    {
+      "key": "tb1dd7d4d97800ddd",
+      "english": "Crypto deposits are usually credited within 5 to 15 minutes. Bank wire and bank card deposits are generally processed the same day, although bank processing times may vary. Crypto withdrawals are processed within 15 minutes, while bank wire withdrawals depend on bank processing times, which can vary.",
+      "kind": "text",
+      "sources": [
+        "src/app/components/resources/faq/faq.data.ts"
+      ]
+    },
+    {
+      "key": "t890b6bc545adb623",
+      "english": "Are there any deposit or withdrawal fees?",
+      "kind": "text",
+      "sources": [
+        "src/app/components/resources/faq/faq.data.ts"
+      ]
+    },
+    {
+      "key": "tef73b8dd61876ac3",
+      "english": "We don't charge fees on deposits or withdrawals. However, your bank or network may charge its own fees.",
+      "kind": "text",
+      "sources": [
+        "src/app/components/resources/faq/faq.data.ts"
+      ]
+    },
+    {
+      "key": "tc06f2e54f0db89dc",
+      "english": "Can I withdraw to someone else's account?",
+      "kind": "text",
+      "sources": [
+        "src/app/components/resources/faq/faq.data.ts"
+      ]
+    },
+    {
+      "key": "tea87b99a5b4f2fc8",
+      "english": "No. For your security and under anti-money-laundering rules, payments to and from third parties are not permitted.",
+      "kind": "text",
+      "sources": [
+        "src/app/components/resources/faq/faq.data.ts"
+      ]
+    },
+    {
+      "key": "t58bd828379eec0cb",
+      "english": "What leverage do you offer?",
+      "kind": "text",
+      "sources": [
+        "src/app/components/resources/faq/faq.data.ts"
+      ]
+    },
+    {
+      "key": "t40033a5d8c8b9e93",
+      "english": "Leverage is dynamic. The maximum is up to 1:500 and standard leverage is 1:100. Indices, energies, share CFDs and crypto CFDs typically have 1:20 to 1:50. Leverage is reduced to a maximum of 1:100 around major news releases and before weekends and holidays, including on open positions. Full details are in our Leverage Schedule. Leverage magnifies both profits and losses.",
+      "kind": "text",
+      "sources": [
+        "src/app/components/resources/faq/faq.data.ts"
+      ]
+    },
+    {
+      "key": "tba03d0dab0faacbe",
+      "english": "What is the stop-out level?",
+      "kind": "text",
+      "sources": [
+        "src/app/components/resources/faq/faq.data.ts"
+      ]
+    },
+    {
+      "key": "t6972d8b2f0f1d0b8",
+      "english": "Positions are closed automatically when your margin level reaches 30%, starting with the position with the largest loss. We don't send margin call notifications, so please monitor your margin level in MT5.",
+      "kind": "text",
+      "sources": [
+        "src/app/components/resources/faq/faq.data.ts"
+      ]
+    },
+    {
+      "key": "t262e7402a935a9ae",
+      "english": "Which trading styles are allowed?",
+      "kind": "text",
+      "sources": [
+        "src/app/components/resources/faq/faq.data.ts"
+      ]
+    },
+    {
+      "key": "tc74f26e8b3aa385a",
+      "english": "We welcome a wide range of styles, including Expert Advisors, day trading and hedging within one account. Trades must stay open for at least five minutes. Hedging across accounts or brokers, arbitrage and other practices listed in our General Terms are not permitted.",
+      "kind": "text",
+      "sources": [
+        "src/app/components/resources/faq/faq.data.ts"
+      ]
+    },
+    {
+      "key": "t0d07c00620893b8e",
+      "english": "Do you charge swaps?",
+      "kind": "text",
+      "sources": [
+        "src/app/components/resources/faq/faq.data.ts"
+      ]
+    },
+    {
+      "key": "td6f821576fd98f53",
+      "english": "Yes. Positions held overnight may be charged or credited a swap. Swap rates per symbol are listed in our Contract Specifications.",
+      "kind": "text",
+      "sources": [
+        "src/app/components/resources/faq/faq.data.ts"
+      ]
+    },
+    {
+      "key": "tc1673a890fe84a93",
+      "english": "What can I trade?",
+      "kind": "text",
+      "sources": [
+        "src/app/components/resources/faq/faq.data.ts"
+      ]
+    },
+    {
+      "key": "td1ed8c9772494211",
+      "english": "CFDs on forex, gold and other precious metals, indices, energies such as oil and natural gas, share CFDs and crypto CFDs, all from one MetaTrader 5 account.",
+      "kind": "text",
+      "sources": [
+        "src/app/components/resources/faq/faq.data.ts"
+      ]
+    },
+    {
+      "key": "tc94cbc2ddd86c869",
+      "english": "How can I trade gold?",
+      "kind": "text",
+      "sources": [
+        "src/app/components/resources/faq/faq.data.ts"
+      ]
+    },
+    {
+      "key": "t71a6456fe543dd3b",
+      "english": "Open and fund an account, then trade gold (XAU/USD) as a CFD on MetaTrader 5. You can go long or short without owning physical gold. Gold is a leveraged product and prices can move quickly.",
+      "kind": "text",
+      "sources": [
+        "src/app/components/resources/faq/faq.data.ts"
+      ]
+    },
+    {
+      "key": "t5bac2bf745b94d33",
+      "english": "Which platform do you use?",
+      "kind": "text",
+      "sources": [
+        "src/app/components/resources/faq/faq.data.ts"
+      ]
+    },
+    {
+      "key": "t3b5174d511896671",
+      "english": "MetaTrader 5, on Windows, Mac, iOS, Android and the web. It offers 80+ indicators, 21 timeframes, depth of market, one-click trading and Expert Advisors.",
+      "kind": "text",
+      "sources": [
+        "src/app/components/resources/faq/faq.data.ts"
+      ]
+    },
+    {
+      "key": "tc37e29d73d4440b9",
+      "english": "Do you offer bonuses?",
+      "kind": "text",
+      "sources": [
+        "src/app/components/resources/faq/faq.data.ts"
+      ]
+    },
+    {
+      "key": "tcb5562d032fcf55a",
+      "english": "From time to time we run Trading Bonus promotions, which give extra margin to trade with. The bonus itself can't be withdrawn but trading profits can, subject to the offer terms. The Bonus Terms and Conditions are sent to your registered email during each promotion.",
+      "kind": "text",
+      "sources": [
+        "src/app/components/resources/faq/faq.data.ts"
+      ]
+    },
+    {
+      "key": "t89c4a3757f70c3c3",
+      "english": "How can I become a partner?",
+      "kind": "text",
+      "sources": [
+        "src/app/components/resources/faq/faq.data.ts"
+      ]
+    },
+    {
+      "key": "tf4c22aa469a39d62",
+      "english": "We offer flexible partnership plans for introducing brokers, affiliates and other partners. Contact us at <span data-i18n-slot=\"0\">support@upforex.com</span> and our team will discuss a plan with you.",
+      "kind": "html",
+      "sources": [
+        "src/app/components/resources/faq/faq.data.ts"
+      ]
+    },
+    {
+      "key": "t77f1a0a4e446abbe",
+      "english": "Is UPFOREX regulated?",
+      "kind": "text",
+      "sources": [
+        "src/app/components/resources/faq/faq.data.ts"
+      ]
+    },
+    {
+      "key": "t69815ace9bc8da1c",
+      "english": "UPFOREX is the brand of UP Global Markets Ltd, licensed by the Financial Services Commission (FSC) of Mauritius as an Investment Dealer (Full Service Dealer, Excluding Underwriting), licence no. GB25204570. Our affiliated partner in the UAE, UPFOREX Financial Services LLC, is licensed by the UAE Capital Market Authority (licence no. 20200000350) for introduction services.",
+      "kind": "text",
+      "sources": [
+        "src/app/components/resources/faq/faq.data.ts"
+      ]
+    },
+    {
+      "key": "t9324f4f813d24f72",
+      "english": "Do you give investment advice?",
+      "kind": "text",
+      "sources": [
+        "src/app/components/resources/faq/faq.data.ts"
+      ]
+    },
+    {
+      "key": "td24f08bed80aaebc",
+      "english": "No. We provide execution-only services, so all trading decisions are yours. Our free tools and market resources can support your own analysis.",
+      "kind": "text",
+      "sources": [
+        "src/app/components/resources/faq/faq.data.ts"
+      ]
+    },
+    {
+      "key": "te7cff157863447ab",
+      "english": "How do I contact you?",
+      "kind": "text",
+      "sources": [
+        "src/app/components/resources/faq/faq.data.ts"
+      ]
+    },
+    {
+      "key": "tcd00fdcbfce51761",
+      "english": "Email <span data-i18n-slot=\"0\">support@upforex.com</span>, call <span data-i18n-slot=\"1\">+230 5500 4578</span>, or use live chat. Our team is available Monday to Saturday, 9 AM to 5 PM.",
+      "kind": "html",
+      "sources": [
+        "src/app/components/resources/faq/faq.data.ts"
+      ]
+    },
+    {
+      "key": "tc047ede8cf6d20e4",
+      "english": "How do I make a complaint?",
+      "kind": "text",
+      "sources": [
+        "src/app/components/resources/faq/faq.data.ts"
+      ]
+    },
+    {
+      "key": "t6ea1a1929df57ed0",
+      "english": "Contact <span data-i18n-slot=\"0\">support@upforex.com</span> first. If you're not satisfied, email <span data-i18n-slot=\"1\">compliance@upforex.com</span>: we acknowledge within 2 working days and usually give a final response within 10 working days. You may then refer the matter to the FSC Mauritius or the Office of the Ombudsperson for Financial Services. See our Complaints Handling Policy.",
+      "kind": "html",
+      "sources": [
+        "src/app/components/resources/faq/faq.data.ts"
       ]
     }
   ]

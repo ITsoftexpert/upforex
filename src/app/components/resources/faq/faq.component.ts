@@ -1,88 +1,82 @@
-import { Component } from '@angular/core';
+﻿import { DOCUMENT, isPlatformBrowser } from '@angular/common';
+import { AfterViewInit, Component, Inject, OnDestroy, OnInit, PLATFORM_ID, ViewEncapsulation } from '@angular/core';
+import { ActivatedRoute, Router } from '@angular/router';
+import { TranslateService } from '@ngx-translate/core';
+import { Subscription } from 'rxjs';
+import { NativeTranslationService } from '../../../core/services/native-translation.service';
+import { FAQ_CATEGORIES, FAQ_ITEMS } from './faq.data';
 
-@Component({
-  standalone: false,
-  selector: 'app-faq',
-  templateUrl: './faq.component.html',
-  styleUrls: ['./faq.component.scss']
-})
-export class FaqComponent {
-  faqs = [
-    {
-      question: 'Q1: How does online trading work in the UAE?',
-      answer: 'Online trading in the UAE allows investors to buy and sell financial instruments such as forex, stocks, commodities, and cryptocurrencies using regulated platforms. Traders simply need to open an online account, deposit funds, and start executing trades through advanced platforms like MetaTrader 5.'
-    },
-    {
-      question: 'Q2: What are online trading brokers, and why are they important?',
-      answer: 'Online trading brokers act as intermediaries, giving traders access to forex and global markets through digital platforms. A trusted and regulated broker ensures fair pricing, fast execution, and secure fund management.'
-    },
-    {
-      question: 'Q3: What is advanced forex trading?',
-      answer: 'Advanced forex trading involves using professional strategies, high leverage, and analytical tools to maximize profits. Traders often rely on features like automated trading, expert advisors, and market analysis tools offered by platforms like MT5.'
-    },
-    {
-      question: 'Q4: What is the benefit of opening an online trading account?',
-      answer: 'Opening an online trading account gives you access to multiple markets such as forex, commodities, indices, and crypto CFDs. It allows real-time order execution, instant deposits/withdrawals, and the flexibility to trade anytime from anywhere.'
-    },
-    {
-      question: 'Q5: Why should I choose a regulated forex broker?',
-      answer: 'A regulated forex broker is licensed by financial authorities, ensuring secure transactions, transparency, and protection of client funds. Trading with a regulated broker like Upforex minimizes risk and builds trader confidence.'
-    },
-    {
-      question: 'Q6: How can I trade gold in the UAE?',
-      answer: 'To trade gold in the UAE, open an account with a regulated broker like Upforex, deposit funds, and access platforms such as MT5. You can trade gold CFDs with leverage and real-time price updates, making it easier to capitalize on market movements.'
-    },
-    {
-      question: 'Q7: What is Forex CFD trading for precious metals?',
-      answer: 'Forex CFD trading for precious metals allows traders to speculate on the price movements of assets like gold, silver, and platinum without owning them physically. CFDs (Contracts for Difference) give you the flexibility to trade rising or falling markets.'
-    },
-    {
-      question: 'Q8: What are the advantages of online gold and silver trading?',
-      answer: 'Online gold and silver trading provides flexibility, liquidity, and portfolio diversification. Unlike physical gold, CFD trading allows you to profit from both rising and falling prices with lower capital requirements.'
-    },
-    {
-      question: 'Q9: What is CFD Bitcoin trading?',
-      answer: 'CFD Bitcoin trading allows you to speculate on the price movement of Bitcoin without owning the cryptocurrency itself. With Upforex, you can go long or short on Bitcoin CFDs and trade with leverage to maximize potential profits.'
-    },
-    {
-      question: 'Q10: How does live Bitcoin trading work?',
-      answer: 'Live Bitcoin trading means executing real-time buy and sell orders on Bitcoin prices through a trading platform like MetaTrader 5. Traders benefit from instant execution, price transparency, and real-time market charts.'
-    },
-    {
-      question: 'Q11: What is CFD crypto trading, and why choose it?',
-      answer: 'CFD crypto trading lets you trade cryptocurrencies like Bitcoin, Ethereum, and others without owning them. It allows traders to benefit from both rising and falling prices, use leverage, and diversify their portfolios alongside other assets.'
-    },
-    {
-      question: 'Q12: What features does the MT5 platform offer?',
-      answer: 'MT5 includes advanced charting tools, multiple timeframes, built-in indicators, market depth, automated trading, and is available on desktop, mobile, and web.'
-    },
-    {
-      question: 'Q13: What makes MT5 a multi-asset trading platform?',
-      answer: 'It supports trading across Forex, indices, stocks, commodities, and cryptocurrencies—allowing traders to diversify portfolios seamlessly.'
-    },
-    {
-      question: 'Q14: Can I trade oil online through UpForex?',
-      answer: 'Yes, you can trade oil with real-time pricing, deep liquidity, and fast execution on the UpForex platform.'
-    },
-    {
-      question: 'Q15: Can I trade gas and power CFDs on UpForex?',
-      answer: 'Yes, natural gas CFDs are available along with oil-based instruments.'
-    },
-    {
-      question: 'Q16: Why trade index CFDs instead of physical indices?',
-      answer: 'Index CFDs provide leverage, the ability to go long or short, and lower capital requirements compared to trading physical indices.'
-    },
-    {
-      question: 'Q17: Which stocks can I trade as CFDs?',
-      answer: 'You can trade popular stocks like Apple, Tesla, Amazon, Microsoft, and Google.'
-    },
-    {
-      question: 'Q18: Are there commission charges for stock CFD trading?',
-      answer: 'UpForex offers transparent pricing with zero commissions on selected stock CFDs.'
-    },
-    {
-      question: 'Q19: How fast is stock CFD execution at UpForex?',
-      answer: 'UpForex provides real-time execution with deep liquidity to minimize slippage.'
+@Component({ standalone: false, selector: 'app-faq', templateUrl: './faq.component.html', styleUrls: ['./faq.component.scss'], encapsulation: ViewEncapsulation.None })
+export class FaqComponent implements OnInit, AfterViewInit, OnDestroy {
+  readonly faqs = FAQ_ITEMS;
+  readonly categories = FAQ_CATEGORIES;
+  search = '';
+  selectedCategory = 'all';
+  private readonly opened = new Set<string>();
+  private readonly subscriptions = new Subscription();
+  private readonly answerCache = new Map<string, string>();
+  private readonly schemaId = 'upforex-faq-schema';
+
+  constructor(public readonly native: NativeTranslationService, private translations: TranslateService,
+    @Inject(DOCUMENT) private document: Document, @Inject(PLATFORM_ID) private platform: Object,
+    private route: ActivatedRoute, private router: Router) {}
+
+  ngOnInit(): void {
+    this.writeSchema();
+    this.subscriptions.add(this.translations.onLangChange.subscribe(() => { this.answerCache.clear(); this.writeSchema(); }));
+  }
+  ngAfterViewInit(): void {
+    if (!isPlatformBrowser(this.platform)) return;
+    this.subscriptions.add(this.route.fragment.subscribe(fragment => {
+      if (!fragment || !this.faqs.some(faq => faq.id === fragment)) return;
+      this.search = ''; this.selectedCategory = 'all'; this.opened.add(fragment);
+      this.document.defaultView?.setTimeout(() => this.document.getElementById(fragment)?.scrollIntoView({ block: 'center', behavior: this.document.defaultView?.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }), 0);
+    }));
+  }
+  ngOnDestroy(): void { this.subscriptions.unsubscribe(); this.document.getElementById(this.schemaId)?.remove(); }
+  categoryCount(id: string): number { return this.faqs.filter(faq => faq.category === id).length; }
+  categoryVisible(id: string): boolean { return this.faqs.some(faq => faq.category === id && this.matches(faq)); }
+  get visibleCount(): number { return this.faqs.filter(faq => this.matches(faq)).length; }
+  get allExpanded(): boolean { const visible = this.faqs.filter(faq => this.matches(faq)); return !!visible.length && visible.every(faq => this.isOpen(faq.id)); }
+  isOpen(id: string): boolean { return this.opened.has(id); }
+  toggle(id: string): void { this.isOpen(id) ? this.opened.delete(id) : this.opened.add(id); }
+  toggleAll(): void { const expand = !this.allExpanded; for (const faq of this.faqs.filter(faq => this.matches(faq))) expand ? this.opened.add(faq.id) : this.opened.delete(faq.id); }
+  selectCategory(id: string): void { this.selectedCategory = this.selectedCategory === id ? 'all' : id; this.expandSearchResults(); }
+  updateSearch(event: Event): void { this.search = (event.target as HTMLInputElement).value; this.answerCache.clear(); this.expandSearchResults(); }
+  private expandSearchResults(): void { if (this.search.trim()) for (const faq of this.faqs.filter(faq => this.matches(faq))) this.opened.add(faq.id); }
+  matches(faq: typeof FAQ_ITEMS[number]): boolean {
+    if (this.selectedCategory !== 'all' && this.selectedCategory !== faq.category) return false;
+    const query = this.search.trim().toLocaleLowerCase();
+    return !query || (this.native.translate(faq.question) + ' ' + this.plain(this.native.translate(faq.answer))).toLocaleLowerCase().includes(query);
+  }
+  private plain(html: string): string { const element = this.document.createElement('div'); element.innerHTML = html; return (element.textContent || '').replace(/\s+/g, ' ').trim(); }
+  highlight(text: string): string {
+    const safe = (value: string) => value.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+    const query = this.search.trim(); if (!query) return safe(text);
+    const expression = new RegExp(query.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'gi');
+    let result = '', start = 0; for (const match of text.matchAll(expression)) { const at = match.index!; result += safe(text.slice(start, at)) + '<mark>' + safe(match[0]) + '</mark>'; start = at + match[0].length; }
+    return result + safe(text.slice(start));
+  }
+  answer(faq: typeof FAQ_ITEMS[number]): string {
+    const key = (this.translations.currentLang || 'en') + ':' + faq.id + ':' + this.search;
+    const cached = this.answerCache.get(key); if (cached !== undefined) return cached;
+    const html = this.native.translate(faq.answer); if (!this.search.trim()) { this.answerCache.set(key, html); return html; }
+    const element = this.document.createElement('div'); element.innerHTML = html;
+    const texts: Node[] = []; const visit = (node: Node) => { if (node.nodeType === 3) texts.push(node); else Array.from(node.childNodes).forEach(visit); }; visit(element);
+    for (const node of texts) { const span = this.document.createElement('span'); span.innerHTML = this.highlight(node.textContent || ''); node.parentNode?.replaceChild(span, node); }
+    this.answerCache.set(key, element.innerHTML); return element.innerHTML;
+  }
+  openChat(): void {
+    const win = this.document.defaultView as (Window & { Tawk_API?: { maximize?: () => void } }) | null;
+    if (win?.Tawk_API?.maximize) win.Tawk_API.maximize(); else {
+      const prefix = this.router.url.match(/^\/(hi|ar|fr|es|de|zh-cn|zh-tw|ja|pt|ru)(?:\/|$)/)?.[1];
+      void this.router.navigateByUrl((prefix ? '/' + prefix : '') + '/contact-us');
     }
-  ];
+  }
+  private writeSchema(): void {
+    const schema = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: this.faqs.map(faq => ({ '@type': 'Question', name: this.native.translate(faq.question), acceptedAnswer: { '@type': 'Answer', text: this.plain(this.native.translate(faq.answer)) } })) };
+    let script = this.document.getElementById(this.schemaId) as HTMLScriptElement | null;
+    if (!script) { script = this.document.createElement('script'); script.id = this.schemaId; script.type = 'application/ld+json'; this.document.head.appendChild(script); }
+    script.textContent = JSON.stringify(schema).replace(/</g, '\\u003c');
+  }
 }

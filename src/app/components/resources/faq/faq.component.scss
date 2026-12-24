@@ -1,34 +1,115 @@
-.faq-container {
-  max-width: 1320px;
-  margin: 2rem auto;
-  padding: 0 1rem;
 
-  .faq-title {
-    text-align: center;
-    color: #ffffff;
-    margin-bottom: 2rem;
-    font-size: 2.5rem;
-  }
+.upx{--g:#3cff19;--bg:#0d0d0d;--card:#141414;--line:rgba(255,255,255,.08);--mut:#a8a8a8;background:var(--bg);color:#fff;font-family:inherit;line-height:1.6}
+.upx *{box-sizing:border-box}
+.upx .hero{position:relative;text-align:center;padding:72px 20px 40px;overflow:hidden}
+.upx .hero:before{content:"";position:absolute;inset:-40% 20% auto;height:420px;background:radial-gradient(closest-side,rgba(60,255,25,.18),transparent);pointer-events:none}
+.upx .eyebrow{display:inline-block;color:var(--g);border:1px solid rgba(60,255,25,.35);border-radius:999px;padding:4px 14px;font-size:12px;letter-spacing:.12em;text-transform:uppercase;margin-bottom:18px}
+.upx h1{font-size:clamp(30px,5vw,52px);line-height:1.1;margin:0 0 14px;font-weight:800}
+.upx h1 em{font-style:normal;color:var(--g)}
+.upx .sub{color:var(--mut);max-width:620px;margin:0 auto 28px;font-size:17px}
+.upx .search{display:block;position:relative;max-width:620px;margin:0 auto}
+.upx .search input{width:100%;background:var(--card);border:1px solid var(--line);color:#fff;border-radius:14px;padding:16px 18px 16px 50px;font-size:16px;outline:none;transition:border-color .2s,box-shadow .2s}
+.upx .search input:focus{border-color:var(--g);box-shadow:0 0 0 4px rgba(60,255,25,.12)}
+.upx .search svg{position:absolute;left:18px;top:50%;transform:translateY(-50%);width:20px;height:20px;stroke:var(--mut);fill:none;stroke-width:2}
+.upx .wrap{max-width:1000px;margin:0 auto;padding:0 20px}
+.upx .chips{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:28px 0 8px}
+.upx .chip{display:inline-flex;align-items:center;gap:8px;background:var(--card);border:1px solid var(--line);color:#ddd;border-radius:999px;padding:9px 16px;font-size:14px;cursor:pointer;font-family:inherit;transition:all .2s}
+.upx .chip svg,.upx h2 svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.upx .chip span{background:rgba(255,255,255,.08);border-radius:999px;padding:0 8px;font-size:12px}
+.upx .chip:hover{border-color:rgba(60,255,25,.5);color:#fff}
+.upx .chip.on{background:var(--g);color:#071200;border-color:var(--g);font-weight:600}
+.upx .chip.on span{background:rgba(0,0,0,.15)}
+.upx .tools{display:flex;justify-content:space-between;align-items:center;margin:26px 0 6px;color:var(--mut);font-size:14px}
+.upx .tools button{background:none;border:0;color:var(--g);cursor:pointer;font:inherit}
+.upx .grp{margin:26px 0 8px}
+.upx .grp h2{display:flex;align-items:center;gap:10px;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--g);margin:0 0 12px;font-weight:700}
+.upx .qa{background:var(--card);border:1px solid var(--line);border-radius:14px;margin:0 0 10px;transition:border-color .2s,transform .2s}
+.upx .qa:hover,.upx .qa.open{border-color:rgba(60,255,25,.35)}
+.upx .q{all:unset;box-sizing:border-box;display:flex;gap:16px;align-items:center;width:100%;padding:18px 20px;cursor:pointer;font-weight:600;font-size:17px;color:#fff}
+.upx .q:focus-visible{outline:2px solid var(--g);outline-offset:2px;border-radius:14px}
+.upx .num{color:var(--g);font-variant-numeric:tabular-nums;font-size:13px;opacity:.85;min-width:22px}
+.upx .qt{flex:1}
+.upx .pm{position:relative;width:28px;height:28px;border-radius:50%;border:1px solid var(--line);flex:none;transition:transform .3s,background .2s}
+.upx .pm:before,.upx .pm:after{content:"";position:absolute;left:50%;top:50%;width:11px;height:2px;background:var(--g);transform:translate(-50%,-50%)}
+.upx .pm:after{transform:translate(-50%,-50%) rotate(90deg);transition:transform .3s}
+.upx .qa.open .pm{background:rgba(60,255,25,.1)}
+.upx .qa.open .pm:after{transform:translate(-50%,-50%) rotate(0)}
+.upx .a{display:grid;grid-template-rows:0fr;transition:grid-template-rows .3s ease}
+.upx .qa.open .a{grid-template-rows:1fr}
+.upx .ai{overflow:hidden;padding:0 20px 0 58px}
+.upx .qa.open .ai{padding-bottom:18px}
+.upx .a p{margin:0;color:#d6d6d6;font-size:15.5px}
+.upx .a a{color:var(--g);text-decoration:none}.upx .a a:hover{text-decoration:underline}
+.upx .share{display:inline-block;margin-top:10px;font-size:12.5px;opacity:.7}
+.upx mark{background:rgba(60,255,25,.25);color:#fff;border-radius:2px;padding:0}
+.upx .empty{display:none;text-align:center;color:var(--mut);padding:30px 0}
+.upx .help{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:48px 0 18px}
+.upx .card{background:linear-gradient(180deg,#171717,#111);border:1px solid var(--line);border-radius:16px;padding:22px;text-decoration:none;color:#fff;transition:transform .2s,border-color .2s}
+.upx .card:hover{transform:translateY(-3px);border-color:rgba(60,255,25,.45)}
+.upx .card b{display:block;font-size:17px;margin:10px 0 4px}
+.upx .card small{color:var(--mut);font-size:14px}
+.upx .card .ic{width:40px;height:40px;border-radius:12px;background:rgba(60,255,25,.12);display:grid;place-items:center}
+.upx .card .ic svg{width:20px;height:20px;stroke:var(--g);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.upx .cta{display:flex;flex-wrap:wrap;gap:18px;align-items:center;justify-content:space-between;background:radial-gradient(120% 140% at 0% 0%,rgba(60,255,25,.22),transparent 60%),#121212;border:1px solid rgba(60,255,25,.3);border-radius:20px;padding:30px;margin:10px 0 28px}
+.upx .cta h3{margin:0 0 4px;font-size:24px}.upx .cta p{margin:0;color:var(--mut)}
+.upx .btns{display:flex;gap:10px;flex-wrap:wrap}
+.upx .btn{display:inline-block;padding:13px 22px;border-radius:12px;font-weight:700;text-decoration:none;font-size:15px}
+.upx .btn.p{background:var(--g);color:#071200}.upx .btn.p:hover{filter:brightness(1.08)}
+.upx .btn.s{border:1px solid rgba(255,255,255,.25);color:#fff}.upx .btn.s:hover{border-color:var(--g)}
+.upx .risk{font-size:13px;color:#9a9a9a;border-top:1px solid var(--line);padding:22px 0 56px;margin:0}
+.upx .risk b{color:#d6d6d6}
+@media(max-width:760px){.upx .chips{flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;padding-bottom:6px;scrollbar-width:none}.upx .chip{flex:none}.upx .help{grid-template-columns:1fr}.upx .ai{padding-left:20px}.upx .q{font-size:16px;padding:16px}.upx .num{display:none}}
 
-  .faq-list {
-    .faq-item {
-      background: #ffffff00;
-      border-radius: 8px;
-      margin-bottom: 0rem;
-      padding: 1.5rem;
+.upx .hero{isolation:isolate}
+.upx .hero:before{display:none}
+@keyframes upxGlow{from{opacity:.55;transform:scale(.92)}to{opacity:1;transform:scale(1.08)}}
+.upx .hero>*:not(.fx){animation:upxUp .8s cubic-bezier(.2,.7,.2,1) both}
+.upx .hero .eyebrow{animation-delay:.05s}.upx .hero h1{animation-delay:.15s}.upx .hero .sub{animation-delay:.28s}.upx .hero .search{animation-delay:.4s}
+@keyframes upxUp{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+.upx h1 em{background:linear-gradient(90deg,#3cff19,#b6ff9e,#3cff19);background-size:200% auto;-webkit-background-clip:text;background-clip:text;color:transparent;animation:upxShine 4s linear infinite}
+@keyframes upxShine{to{background-position:200% center}}
+.upx .eyebrow:before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--g);margin-right:8px;vertical-align:1px;animation:upxPulse 1.8s infinite}
+@keyframes upxPulse{0%{box-shadow:0 0 0 0 rgba(60,255,25,.6)}70%{box-shadow:0 0 0 8px rgba(60,255,25,0)}100%{box-shadow:0 0 0 0 rgba(60,255,25,0)}}
+.upx.js .rv{opacity:0;transform:translateY(24px);transition:opacity .6s ease,transform .6s cubic-bezier(.2,.7,.2,1),border-color .2s}
+.upx.js .rv.in{opacity:1;transform:none}
+.upx .chip{transition:all .2s,transform .2s}.upx .chip:hover{transform:translateY(-2px)}
+.upx .chip.on{animation:upxPop .35s ease}
+@keyframes upxPop{50%{transform:scale(1.07)}}
+.upx .qa{position:relative;overflow:hidden}
+.upx .qa:before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:var(--g);transform:scaleY(0);transform-origin:top;transition:transform .35s ease}
+.upx .qa.open:before{transform:scaleY(1)}
+.upx .qa:hover{transform:translateX(3px)}
+.upx .qa.flash{animation:upxFlash 1.6s ease}
+@keyframes upxFlash{0%,100%{box-shadow:none}30%{box-shadow:0 0 0 3px rgba(60,255,25,.5),0 0 30px rgba(60,255,25,.25)}}
+.upx .ai p{opacity:0;transform:translateY(-6px);transition:opacity .35s .08s,transform .35s .08s}
+.upx .qa.open .ai p{opacity:1;transform:none}
+.upx .card .ic{transition:transform .3s}.upx .card:hover .ic{transform:rotate(-8deg) scale(1.1)}
+.upx .btn.p{position:relative;overflow:hidden}
+.upx .btn.p:after{content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.55),transparent);transform:skewX(-20deg);animation:upxSweep 3.5s 1.5s infinite}
+@keyframes upxSweep{0%{left:-60%}30%,100%{left:130%}}
+.upx .cta{background-size:160% 160%;animation:upxBg 8s ease-in-out infinite alternate}
+@keyframes upxBg{to{background-position:100% 100%}}
 
-      .faq-question {
-        color: #ffffff;
-        font-size: 1.5rem;
-        margin-bottom: 1.2rem;
-        font-weight: 700;
-      }
+.upx .hero{padding-top:88px;padding-bottom:64px}
+.upx .fx{position:absolute;inset:0;z-index:-1;overflow:hidden;pointer-events:none}
+.upx .fx .grid{position:absolute;inset:-60px;background-image:linear-gradient(rgba(60,255,25,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(60,255,25,.07) 1px,transparent 1px);background-size:56px 56px;-webkit-mask-image:radial-gradient(ellipse 70% 75% at 50% 45%,#000 30%,transparent 75%);mask-image:radial-gradient(ellipse 70% 75% at 50% 45%,#000 30%,transparent 75%);animation:upxGrid 14s linear infinite}
+@keyframes upxGrid{to{transform:translate(56px,56px)}}
+.upx .fx .blob{position:absolute;border-radius:50%;filter:blur(70px);opacity:.55}
+.upx .fx .b1{width:520px;height:520px;background:#3cff19;opacity:.16;left:8%;top:-220px;animation:upxB1 16s ease-in-out infinite alternate}
+.upx .fx .b2{width:440px;height:440px;background:#0da3a1;opacity:.18;right:6%;top:-120px;animation:upxB2 19s ease-in-out infinite alternate}
+.upx .fx .b3{width:360px;height:360px;background:#3cff19;opacity:.10;left:40%;top:60px;animation:upxB3 22s ease-in-out infinite alternate}
+@keyframes upxB1{to{transform:translate(260px,120px) scale(1.15)}}
+@keyframes upxB2{to{transform:translate(-280px,140px) scale(.9)}}
+@keyframes upxB3{to{transform:translate(-200px,-80px) scale(1.2)}}
+.upx .fx i{position:absolute;bottom:-10px;width:3px;height:3px;border-radius:50%;background:#3cff19;box-shadow:0 0 8px #3cff19;opacity:0;animation:upxRise linear infinite}
+@keyframes upxRise{0%{transform:translateY(0);opacity:0}15%{opacity:.8}85%{opacity:.5}100%{transform:translateY(-460px);opacity:0}}
+.upx .fx .scan{position:absolute;left:0;right:0;height:1px;top:0;background:linear-gradient(90deg,transparent,rgba(60,255,25,.55),transparent);animation:upxScan 7s ease-in-out infinite}
+@keyframes upxScan{0%{top:0;opacity:0}10%{opacity:1}90%{opacity:1}100%{top:100%;opacity:0}}
+.upx .search input{background:rgba(20,20,20,.85);backdrop-filter:blur(6px)}
+@media(prefers-reduced-motion:reduce){.upx *,.upx *:before,.upx *:after{transition:none!important;animation:none!important}.upx.js .rv{opacity:1;transform:none}}
 
-      .faq-answer {
-        color: #ffffff;
-        line-height: 1.6;
-        margin: 0;
-      }
-    }
-  }
-}
+.upx [hidden]{display:none!important}.upx .q{margin:0}.upx .q .qt{overflow-wrap:anywhere}.upx .chip:focus-visible,.upx .tools button:focus-visible,.upx a:focus-visible{outline:2px solid var(--g);outline-offset:3px}.upx .share{margin-bottom:2px}.upx .qa{scroll-margin-top:150px}.upx .help .card{min-width:0}.upx .ai{min-width:0}.upx .a p{overflow-wrap:anywhere}.upx .chat-card{text-align:left;font:inherit;cursor:pointer}.upx .fx{contain:paint}
+
+.upx .search input{padding-inline-start:50px;padding-inline-end:18px}.upx .search svg{left:auto;inset-inline-start:18px}.upx .ai{padding-inline-start:58px;padding-inline-end:20px}.upx .chat-card{text-align:start}@media(max-width:760px){.upx .ai{padding-inline-start:20px}}
+
+.upx .eyebrow:before{margin-right:0;margin-inline-end:8px}

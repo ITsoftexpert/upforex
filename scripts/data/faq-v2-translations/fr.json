@@ -1,0 +1,138 @@
+{
+  "labels": [
+    "Premiers pas",
+    "Comptes",
+    "Dépôts et retraits",
+    "Conditions de trading",
+    "Marchés et plateforme",
+    "Bonus et partenaires",
+    "Réglementation et assistance",
+    "Centre d’aide",
+    "Comment pouvons-nous",
+    "vous aider ?",
+    "Les réponses sur les comptes, le financement, les conditions de trading et l’assistance, au même endroit.",
+    "Rechercher : retrait, effet de levier, vérification",
+    "Rechercher dans les FAQ",
+    "Catégories de FAQ",
+    "{0} question affichée",
+    "{0} questions affichées",
+    "Tout réduire",
+    "Tout développer",
+    "Lien vers cette réponse",
+    "Aucune question correspondante. Essayez un autre mot ou",
+    "contactez notre équipe",
+    "Envoyez-nous un e-mail",
+    "Appelez-nous",
+    "Lun–sam, de 9 h du matin à 5 h de l’après-midi",
+    "Chat en direct",
+    "Discutez avec notre équipe",
+    "Prêt à commencer à trader ?",
+    "Ouvrez un compte en quelques minutes ou entraînez-vous d’abord avec une démo gratuite.",
+    "Ouvrir un compte réel",
+    "Essayer une démo gratuite",
+    "Avertissement sur les risques :",
+    "Les CFD sont des instruments complexes et présentent un risque élevé de perte rapide d’argent en raison de l’effet de levier. Assurez-vous de comprendre leur fonctionnement et de pouvoir supporter le risque élevé de perdre votre argent."
+  ],
+  "pairs": [
+    [
+      "Comment ouvrir un compte chez UPFOREX ?",
+      "Inscrivez-vous sur client.upforex.live, vérifiez votre adresse e-mail, téléversez un justificatif d’identité et de domicile, puis approvisionnez votre compte et téléchargez MetaTrader 5. Notre équipe vous accompagnera à chaque étape."
+    ],
+    [
+      "Quels documents faut-il pour vérifier mon compte ?",
+      "Un justificatif d’identité valide et un justificatif de domicile récent. Dans certains cas, nous pouvons aussi demander des informations sur l’origine de vos fonds."
+    ],
+    [
+      "Combien de temps prend la vérification ?",
+      "La vérification est généralement effectuée en 30 minutes. Dans certains cas, elle peut prendre jusqu’à 24 heures."
+    ],
+    [
+      "Puis-je essayer le trading avant de déposer des fonds ?",
+      "Oui. Un compte démo gratuit vous permet de vous entraîner sur MetaTrader 5 avec des fonds virtuels."
+    ],
+    [
+      "De quels pays acceptez-vous les clients ?",
+      "Nous accueillons des clients du monde entier. Nos services ne sont pas accessibles aux résidents des États-Unis, de Cuba, d’Irak, du Myanmar, de Corée du Nord, du Soudan, de Russie ou d’Iran ; certains pays restreignent également le trading de CFD localement. En cas de doute, notre équipe vous conseillera."
+    ],
+    [
+      "Quels types de comptes proposez-vous ?",
+      "Standard (à partir de $100, spreads à partir de 0.1 pip, sans commission), Pro-ECN (à partir de $1,000, spreads à partir de 0 pip, commission de $7 par lot aller-retour sur le forex et les métaux) et Elite-ECN (à partir de $5,000, spreads à partir de 0.1 pip, sans commission). Tous les comptes sont libellés en USD et utilisent MetaTrader 5."
+    ],
+    [
+      "Puis-je changer de type de compte ultérieurement ?",
+      "Oui, avec notre accord. Contactez simplement notre équipe d’assistance."
+    ],
+    [
+      "Proposez-vous des comptes islamiques sans swap ?",
+      "Oui, des comptes sans swap sont disponibles dans les cas admissibles. Notre équipe peut vous confirmer les critères d’admissibilité et les conditions."
+    ],
+    [
+      "Comment approvisionner mon compte ?",
+      "Par cryptomonnaie, virement bancaire ou carte bancaire, depuis votre Espace personnel. Les paiements doivent provenir d’un compte à votre nom."
+    ],
+    [
+      "Quels sont les délais des dépôts et retraits ?",
+      "Les dépôts en cryptomonnaie sont généralement crédités sous 5 à 15 minutes. Les dépôts par virement bancaire ou carte bancaire sont généralement traités le jour même, mais les délais bancaires peuvent varier. Les retraits en cryptomonnaie sont traités sous 15 minutes ; les retraits par virement dépendent des délais de traitement des banques, qui peuvent varier."
+    ],
+    [
+      "Y a-t-il des frais de dépôt ou de retrait ?",
+      "Nous ne facturons pas de frais sur les dépôts ni les retraits. Votre banque ou le réseau peut toutefois appliquer ses propres frais."
+    ],
+    [
+      "Puis-je retirer vers le compte d’une autre personne ?",
+      "Non. Pour votre sécurité et conformément aux règles de lutte contre le blanchiment d’argent, les paiements vers ou depuis des tiers ne sont pas autorisés."
+    ],
+    [
+      "Quel effet de levier proposez-vous ?",
+      "L’effet de levier est dynamique. Le maximum peut atteindre 1:500 et l’effet de levier standard est de 1:100. Les indices, les énergies, les CFD sur actions et les CFD sur cryptomonnaies ont généralement un effet de levier de 1:20 à 1:50. Celui-ci est ramené à un maximum de 1:100 lors des grandes annonces économiques et avant les week-ends et jours fériés, y compris sur les positions ouvertes. Consultez notre Barème d’effet de levier pour tous les détails. L’effet de levier amplifie les gains comme les pertes."
+    ],
+    [
+      "Quel est le niveau de stop-out ?",
+      "Les positions sont clôturées automatiquement lorsque votre niveau de marge atteint 30%, en commençant par celle qui présente la perte la plus importante. Nous n’envoyons pas de notifications d’appel de marge : veuillez surveiller votre niveau de marge dans MT5."
+    ],
+    [
+      "Quels styles de trading sont autorisés ?",
+      "Nous acceptons de nombreux styles, notamment les Expert Advisors, le day trading et la couverture au sein d’un même compte. Les transactions doivent rester ouvertes pendant au moins cinq minutes. La couverture entre comptes ou courtiers, l’arbitrage et les autres pratiques énumérées dans nos Conditions générales ne sont pas autorisés."
+    ],
+    [
+      "Appliquez-vous des swaps ?",
+      "Oui. Les positions conservées pendant la nuit peuvent entraîner un débit ou un crédit de swap. Les taux par instrument figurent dans nos Spécifications des contrats."
+    ],
+    [
+      "Quels instruments puis-je trader ?",
+      "Des CFD sur le forex, l’or et les autres métaux précieux, les indices, les énergies telles que le pétrole et le gaz naturel, les actions et les cryptomonnaies, depuis un seul compte MetaTrader 5."
+    ],
+    [
+      "Comment trader l’or ?",
+      "Ouvrez et approvisionnez un compte, puis négociez l’or (XAU/USD) sous forme de CFD sur MetaTrader 5. Vous pouvez prendre une position acheteuse ou vendeuse sans détenir d’or physique. L’or est un produit à effet de levier dont le prix peut évoluer rapidement."
+    ],
+    [
+      "Quelle plateforme utilisez-vous ?",
+      "MetaTrader 5, sur Windows, Mac, iOS, Android et le web. Elle propose 80+ indicateurs, 21 unités de temps, la profondeur de marché, le trading en un clic et les Expert Advisors."
+    ],
+    [
+      "Proposez-vous des bonus ?",
+      "Nous organisons ponctuellement des promotions de bonus de trading offrant une marge supplémentaire. Le bonus lui-même ne peut pas être retiré, mais les bénéfices de trading peuvent l’être, sous réserve des conditions de l’offre. Les conditions du bonus sont envoyées à votre adresse e-mail enregistrée lors de chaque promotion."
+    ],
+    [
+      "Comment devenir partenaire ?",
+      "Nous proposons des programmes de partenariat souples pour les courtiers introducteurs, les affiliés et d’autres partenaires. Contactez-nous à support@upforex.com et notre équipe étudiera un programme avec vous."
+    ],
+    [
+      "UPFOREX est-il réglementé ?",
+      "UPFOREX est la marque de UP Global Markets Ltd, agréée par la Financial Services Commission (FSC) de Maurice en tant qu’Investment Dealer (courtier de plein exercice, hors prise ferme), licence GB25204570. Notre partenaire affilié aux Émirats arabes unis, UPFOREX Financial Services LLC, est agréé par l’Autorité des marchés de capitaux des Émirats arabes unis, licence 20200000350, uniquement pour les services de mise en relation."
+    ],
+    [
+      "Donnez-vous des conseils en investissement ?",
+      "Non. Nous fournissons uniquement des services d’exécution ; toutes les décisions de trading vous appartiennent. Nos outils gratuits et ressources de marché peuvent vous aider dans votre propre analyse."
+    ],
+    [
+      "Comment vous contacter ?",
+      "Écrivez à support@upforex.com, appelez le +230 5500 4578 ou utilisez le chat en direct. Notre équipe est disponible du lundi au samedi, de 9 h du matin à 5 h de l’après-midi."
+    ],
+    [
+      "Comment déposer une réclamation ?",
+      "Contactez d’abord support@upforex.com. Si vous n’êtes pas satisfait, écrivez à compliance@upforex.com : nous accusons réception sous 2 jours ouvrés et apportons généralement une réponse finale sous 10 jours ouvrés. Vous pouvez ensuite saisir la FSC Mauritius ou le Bureau du médiateur des services financiers. Consultez notre Politique de traitement des réclamations."
+    ]
+  ]
+}
