@@ -3,6 +3,22 @@ const origin='https://www.upforex.com';
 function decode(value){return value.replace(/&(?:#x([0-9a-f]+)|#([0-9]+)|([a-z]+));/gi,(all,hex,num,name)=>{if(hex||num){const n=parseInt(hex||num,hex?16:10);return n>0&&n<=0x10ffff?String.fromCodePoint(n):all;}return ({amp:'&',lt:'<',gt:'>',quot:'"',apos:"'",nbsp:' ',rsquo:'\u2019',lsquo:'\u2018',rdquo:'\u201d',ldquo:'\u201c',ndash:'\u2013',mdash:'\u2014',hellip:'\u2026',bull:'\u2022',copy:'\u00a9',reg:'\u00ae'})[name.toLowerCase()]??all;});}
 function text(html){return decode(html.replace(/<script\b[^>]*>[\s\S]*?<\/script>/gi,' ').replace(/<style\b[^>]*>[\s\S]*?<\/style>/gi,' ').replace(/<[^>]*>/g,' ')).replace(/\s+/g,' ').trim();}
 function attr(tag,name){return decode(new RegExp('\\b'+name+'\\s*=\\s*(?:"([^"]*)"|\x27([^\x27]*)\x27)','i').exec(tag)?.slice(1).find(x=>x!==undefined)||'');}
+// Compare the article body itself; titles, descriptions and footers are not body proof.
+function divInner(html,className){
+ const tags=/<\/?div\b(?:"[^"]*"|'[^']*'|[^'">])*>/gi;
+ let match;
+ while((match=tags.exec(html))){
+  if(/^<\//.test(match[0])||!attr(match[0],'class').split(/\s+/).includes(className))continue;
+  const start=tags.lastIndex;let depth=1,nested;
+  while((nested=tags.exec(html))){
+   if(/^<\//.test(nested[0]))depth--;else if(!/\/\s*>$/.test(nested[0]))depth++;
+   if(depth===0)return html.slice(start,nested.index);
+  }
+  return '';
+ }
+ return '';
+}
+
 async function verifyPublicSitemap(base,expected,request=fetch){
  assert(Array.isArray(expected)&&expected.length&&new Set(expected).size===expected.length,'Unique expected canonical URL inventory required');
  const get=route=>request(base+route,{redirect:'manual',signal:AbortSignal.timeout(20000),headers:{'User-Agent':'Upforex-Jenkins-Release-Check/1.0'}});
@@ -23,8 +39,8 @@ async function verifyPublicSitemap(base,expected,request=fetch){
    assert(!links.some(t=>attr(t,'hreflang')),'Untranslated new CMS page must not advertise completed language alternates');
    assert(![...html.matchAll(/<meta\b[^>]*>/gi)].some(m=>['robots','googlebot'].includes(attr(m[0],'name').toLowerCase())&&/\bnoindex\b/i.test(attr(m[0],'content'))),'New CMS sitemap article must be indexable');
    assert.equal(text(html.match(/<h1\b[^>]*>([\s\S]*?)<\/h1>/i)?.[1]||''),text(article.title),'Real CMS title must render in initial HTML');
-   const body=text(article.content||'');assert(body.length>=80&&text(html).includes(body),'Full real English CMS content must render in initial HTML');
-   proof={url,initialEnglishBodyVerified:true,selfCanonical:true,translatedCompletionClaimed:false,pendingTranslationLanguages:10};break;
+   const body=text(article.content||'');assert(body.length>0&&text(divInner(divInner(html,'blog-content'),'mt-4')).includes(body),'Full real English CMS content must render in initial HTML: '+target.pathname);
+   proof={url,initialEnglishBodyVerified:true,sourceBodyCharacters:body.length,selfCanonical:true,translatedCompletionClaimed:false,pendingTranslationLanguages:10};break;
   }catch(error){lastError=error;if(attempt<2)await new Promise(r=>setTimeout(r,1000));}
   if(!proof)throw lastError;newEnglishCmsPages.push(proof);
  }

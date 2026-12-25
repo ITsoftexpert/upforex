@@ -615,3 +615,15 @@ test('current partnership contact messages have exact-source native catalogs bef
     }
   }
 });
+
+test('public sitemap omits dot traversal paths and preserves routable opaque CMS identifiers',()=>{
+ const slugs=['../../../unroutable','section/../unroutable','section/./unroutable','..\\..\\unroutable','ordinary..title','/opaque:slug,&-name',"cape-town's-business-markets",'/what-is-a-forex-currency-pair'];
+ const escape=value=>value.replace(/&/g,'&amp;');
+ const xml='<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+slugs.map(slug=>'<url><loc>https://www.upforex.com/blogs/'+escape(encodeURIComponent(slug))+'</loc></url>').join('')+'</urlset>';
+ const locations=sitemapLocations(sitemap.buildPublicSitemap(xml,[],[],{}));
+ assert.equal(locations.length,4);
+ assert(locations.some(url=>url.endsWith('/ordinary..title')));
+ assert(locations.some(url=>url.endsWith('/what-is-a-forex-currency-pair')));
+ assert(locations.some(url=>url.includes('opaque:slug,&-name')));
+ assert(!locations.some(url=>url.includes('unroutable')));
+});

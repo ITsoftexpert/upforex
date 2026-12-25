@@ -27,6 +27,9 @@ function cmsEntries(xml: string): SitemapEntry[] {
       // leading slash, commas and other reserved characters when encoding it.
       const permalink = decodeURIComponent(url.pathname.slice('/blogs/'.length));
       if (!permalink || /[\u0000-\u001f\u007f]/.test(permalink)) continue;
+      // The public proxy rejects dot path segments, including encoded separators.
+      // Preserve other opaque CMS identifiers and omit these unroutable entries.
+      if (/(?:^|[\\/])\.{1,2}(?:[\\/]|$)/.test(permalink)) continue;
       const segment = encodeURIComponent(permalink)
         .replace(/%(?:40|3A|24|2C|26)/gi, decodeURIComponent)
         .replace(/\(/g, '%28').replace(/\)/g, '%29');
